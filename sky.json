@@ -1,135 +1,120 @@
 {
   "brief": {
     "calendar": {
-      "state": "events",
-      "summary": "Black Friday — and nothing else on the calendar.",
-      "entries": [
-        {
-          "title": "Black Friday",
-          "startLabel": "All day"
-        }
-      ]
+      "state": "clear",
+      "summary": "Nothing on the calendar — clear day, do what you want with it.",
+      "entries": []
     },
     "flags": {
-      "state": "urgent",
-      "text": "GitHub asked to verify a sign-in from Chrome on Windows at 5:55 AM — check it was you. The Photon password-reset link already expired.",
+      "state": "none",
+      "text": "Nothing urgent today — next flag: the Sunday soaker, 63°/39° with ~0.65 in of rain and thunder possible.",
       "nextFlag": {
-        "label": "GitHub device verification",
-        "targetDate": "2026-11-27",
-        "detail": "Chrome on Windows sign-in, 5:55 AM"
+        "label": "Sunday soaker",
+        "targetDate": "2026-11-29",
+        "detail": "63°/39°, ~0.65 in rain, thunder possible"
       }
     },
     "inbox": {
       "state": "signals",
-      "summary": "Gmail is back — and three things need your eyes.",
-      "detail": "GitHub device verification (Chrome on Windows, 5:55 AM), a Photon Engine password-reset link that already expired, and a Google security alert that's just your own Muse access grant. Plus Unity sign-ins and a doc share from Evan.",
+      "summary": "Two Meta Horizon receipts overnight — Gilla add-ons, $20.50 total.",
+      "detail": "GILLA: Pickaxe Monster ($12.95, 11:36 PM) and GILLA: Size Menu ($7.55, 1:52 AM), both on the Visa ending 7002. Everything else was TikTok notifications and Black Friday promo.",
       "rows": [
         {
-          "label": "GitHub — verify your device",
-          "detail": "Sign-in attempt from Chrome on Windows, 5:55 AM. If it wasn't you, your password may be compromised.",
-          "severity": "attention"
-        },
-        {
-          "label": "Photon Engine — password update",
-          "detail": "Reset link sent 5:24 AM, expired after 10 minutes.",
-          "severity": "attention"
-        },
-        {
-          "label": "Google — Security alert",
-          "detail": "You allowed Muse access to your Google Account data — your own reconnect, nothing to do.",
+          "label": "Meta Horizon — GILLA: Pickaxe Monster",
+          "detail": "$11.99 + $0.96 tax = $12.95, receipt 11:36 PM.",
           "severity": "info"
         },
         {
-          "label": "Evan shared a Google Doc",
-          "detail": "com.unity.xr.interaction.toolkit, shared 4:52 AM.",
+          "label": "Meta Horizon — GILLA: Size Menu",
+          "detail": "$6.99 + $0.56 tax = $7.55, receipt 1:52 AM.",
           "severity": "info"
         }
       ]
     },
     "lookingAhead": {
-      "headline": "Clearing out today, warm Saturday — then a soaker Sunday.",
-      "detail": "Fri clearing 49°/30°, Sat mostly sunny 63°/46°, Sun rain 62°/36° (~0.50 in, thunder possible), Mon mostly sunny 52°/28°, Tue mostly sunny 59°/35°.",
+      "headline": "Sunny and warm today — then a soaker Sunday.",
+      "detail": "Sat mostly sunny 62°/45°, Sun rain 63°/39° (~0.65 in, thunder possible), Mon partly cloudy 52°/30°, Tue partly cloudy 58°/37°, Wed mostly sunny 62°/43°.",
       "entries": [
         {
-          "day": "Fri Nov 27",
-          "high": 49,
-          "low": 30,
-          "note": "AM clouds, PM sun"
-        },
-        {
           "day": "Sat Nov 28",
-          "high": 63,
-          "low": 46,
+          "high": 62,
+          "low": 45,
           "note": "Mostly sunny and dry"
         },
         {
           "day": "Sun Nov 29",
-          "high": 62,
-          "low": 36,
-          "note": "Rain, ~0.50 in, thunder possible"
+          "high": 63,
+          "low": 39,
+          "note": "Rain, ~0.65 in, thunder possible"
         },
         {
           "day": "Mon Nov 30",
           "high": 52,
-          "low": 28,
-          "note": "Mostly sunny"
+          "low": 30,
+          "note": "Partly cloudy"
         },
         {
           "day": "Tue Dec 1",
-          "high": 59,
-          "low": 35,
-          "note": "Mostly sunny, dry"
+          "high": 58,
+          "low": 37,
+          "note": "Partly cloudy"
+        },
+        {
+          "day": "Wed Dec 2",
+          "high": 62,
+          "low": 43,
+          "note": "Mostly sunny"
         }
       ]
     },
     "weather": {
       "place": "HAZEL GREEN, AL",
-      "tempNow": 38,
-      "condition": "Cloudy",
-      "high": 49,
-      "low": 30,
+      "tempNow": 33,
+      "condition": "Sunny",
+      "high": 62,
+      "low": 45,
       "hourly": [
         {
           "label": "NOW",
-          "temp": 38
+          "temp": 33
         },
         {
           "label": "9 AM",
-          "temp": 40
+          "temp": 42
         },
         {
           "label": "12 PM",
-          "temp": 44
+          "temp": 57
         },
         {
           "label": "3 PM",
-          "temp": 48
+          "temp": 60
         },
         {
           "label": "6 PM",
-          "temp": 41
+          "temp": 50
         },
         {
           "label": "9 PM",
-          "temp": 37
+          "temp": 47
         }
       ],
       "rainChanceTodayPct": 0,
       "rainChanceTonightPct": 10,
-      "tonightCondition": "Partly cloudy"
+      "tonightCondition": "Cloudy"
     }
   },
   "clusters": {
     "deepsky": {
       "nodes": [
         {
-          "body": "Partly cloudy — low ~30°. Rain ~10%.",
+          "body": "Cloudy — low ~45°. Rain ~10%.",
           "id": "tonight",
           "statusDot": "default",
           "title": "Tonight"
         },
         {
-          "body": "Today AM clouds/PM sun 49/30. Sat mostly sunny 63/46, Sun rain 62/36. Black Friday is today.",
+          "body": "Today mostly sunny 62/45. Sun rain 63/39, ~0.65 in. Mon 52/30, Tue 58/37, Wed 62/43.",
           "id": "the-week",
           "statusDot": "default",
           "title": "The Week"
@@ -240,7 +225,7 @@
           "title": "Minecraft"
         },
         {
-          "body": "Gilla VR is the new peak — brutal horror monkey-movement game, 'Be the Monster' mode, Backrooms, chainsaw monster. Nightclub Simulator champion ('too good at the game'); Drunken Bar Fight for chair-throwing physics.",
+          "body": "Gilla VR is the new peak — brutal horror monkey-movement game, 'Be the Monster' mode, Backrooms, chainsaw monster. Nightclub Simulator champion ('too good at the game'); Drunken Bar Fight for chair-throwing physics. Bought two Gilla add-ons overnight: Pickaxe Monster ($11.99) and Size Menu ($6.99).",
           "id": "vr",
           "statusDot": "default",
           "title": "VR"
@@ -324,9 +309,9 @@
     "time": {
       "nodes": [
         {
-          "badge": "28 days",
+          "badge": "27 days",
           "badgeTone": "cluster",
-          "body": "28 days to Fri Dec 25 — also iPhone 18 Pro Max day.",
+          "body": "27 days to Fri Dec 25 — also iPhone 18 Pro Max day.",
           "countdown": {
             "dateLabel": "Fri Dec 25",
             "targetDate": "2026-12-25"
@@ -336,9 +321,9 @@
           "title": "Christmas"
         },
         {
-          "badge": "124 days",
+          "badge": "123 days",
           "badgeTone": "cluster",
-          "body": "March 31 — 124 days out.",
+          "body": "March 31 — 123 days out.",
           "countdown": {
             "dateLabel": "March 31",
             "targetDate": "2027-03-31"
@@ -413,78 +398,69 @@
   },
   "meta": {
     "schemaVersion": 1,
-    "pourVersion": 13,
-    "pouredAt": "2026-11-27T07:55:00-06:00",
-    "pourLabel": "Poured Friday, Nov 27 — morning",
+    "pourVersion": 14,
+    "pouredAt": "2026-11-28T07:56:00-06:00",
+    "pourLabel": "Poured Saturday, Nov 28 — morning",
     "displayDate": {
-      "weekday": "Friday",
-      "monthDay": "Nov 27"
+      "weekday": "Saturday",
+      "monthDay": "Nov 28"
     }
   },
   "world": {
     "stories": [
       {
-        "id": "dram-prices-halve-2028-jeff-pu",
+        "id": "gta-6-53m-first-week",
+        "category": "gaming",
+        "categoryLabel": "Gaming",
+        "headline": "GTA 6 sold an estimated 53 million copies in its first week",
+        "summary": "Alinea Analytics estimates 53M copies and $4.7B in week one, 75.7% of it on PS5 — already past Pokémon Red & Blue's lifetime total. Take-Two's own confirmed figure is smaller: 32.5M pre-release copies and $3.79B on day one.",
+        "source": "Polygon",
+        "url": "https://www.polygon.com/gta-6-how-much-sold-week-one-rockstar-games/"
+      },
+      {
+        "id": "silksong-sea-of-sorrow-dec-11",
+        "category": "gaming",
+        "categoryLabel": "Gaming",
+        "headline": "Silksong's free Sea of Sorrow expansion lands December 11",
+        "summary": "Team Cherry dated it at its Cherry Time showcase on Nov 27 — free for all players, on every Silksong platform at once. The showcase also launched Team Cherry Presents, a publishing label for three games from friends of the studio.",
+        "source": "The Escapist",
+        "url": "https://www.escapistmagazine.com/silksongs-free-sea-of-sorrow-expansion-lands-december-11-as-team-cherry-starts-publishing/"
+      },
+      {
+        "id": "iphone-18-production-delayed-january",
         "category": "tech",
         "categoryLabel": "Tech",
-        "headline": "RAM prices could halve by 2028, but don't expect cheaper memory next year",
-        "summary": "GF Securities' Jeff Pu cut every quarter of his 2027 DRAM forecast and, for the first time, sketched 2028: base case $8/GB vs $16 in 2027 — a halving — with a bear case back at pre-AI pricing. Prices still climb through mid-2027 though, and supply stays short.",
-        "source": "WCCFTech",
-        "url": "https://wccftech.com/analyst-jeff-pu-says-dram-prices-could-halve-in-2028-as-the-ai-memory-boom-cools-but-cheaper-ram-isnt-coming-next-year/"
+        "headline": "iPhone 18 and 18e production reportedly delayed to January",
+        "summary": "Weibo leaker Fixed Focus Digital says neither cheap iPhone 18 model has entered mass production yet; the start has slipped a second time, now to around New Year's Day 2027. The Feb–Mar launch window is still expected — just with a much tighter stock runway.",
+        "source": "PhoneArena",
+        "url": "https://www.phonearena.com/news/iphone-18-and-iphone-18e-production-is-reportedly-months-behind-schedule_id185184"
       },
       {
-        "id": "gta-6-pc-modded-multiplayer-30fps",
-        "category": "gaming",
-        "categoryLabel": "Gaming",
-        "headline": "GTA 6's unofficial PC port now runs modded multiplayer at 25–30 FPS",
-        "summary": "French dev TeK got two Jason Duvals synced in the same Leonida instance with proximity voice chat, verified by PortWatch on Nov 26. Single-player AMD builds hit ~22 FPS. Nothing is publicly downloadable — any \"launcher\" is a scam.",
-        "source": "Pro-Gamer",
-        "url": "https://pro-gamer.gg/gta-6-pc-modded-multiplayer-25-30-fps-french-dev-tek-portwatch/"
-      },
-      {
-        "id": "rockstar-union-vote-fails-75-percent",
-        "category": "gaming",
-        "categoryLabel": "Gaming",
-        "headline": "Rockstar's union vote fails — 75% vote against recognition",
-        "summary": "Rockstar's UK staff voted 1,163 to 381 against formally recognizing the IWGB Game Workers Union, on 93.2% turnout. The union says it will keep fighting; the vote ran Nov 12–26, right through GTA 6's launch.",
-        "source": "Kotaku",
-        "url": "https://kotaku.com/rockstar-games-union-vote-fails-as-75-percent-of-devs-vote-no-2001000621"
-      },
-      {
-        "id": "team-cherry-cherry-time-silksong-sea-of-sorrow",
-        "category": "gaming",
-        "categoryLabel": "Gaming",
-        "headline": "Team Cherry's 'Cherry Time' airs today with a Silksong Sea of Sorrow update",
-        "summary": "The special presentation premieres on YouTube today at 9 AM Central, promising \"a bunch of exciting announcements\" plus an update on the free nautical expansion, which was given a 2026 window. Release date, shadow drop, or delay — nobody knows yet.",
-        "source": "GameWatcher",
-        "url": "https://www.gamewatcher.com/team-cherry-announces-cherry-time-showcase-with-silksong-sea-of-sorrow-update-news"
-      },
-      {
-        "id": "fortnite-doki-doki-literature-club-outfits",
+        "id": "fortnite-ddlc-outfits",
         "category": "culture",
         "categoryLabel": "Culture",
-        "headline": "Fortnite x Doki Doki Literature Club outfits hit the Item Shop today",
-        "summary": "Monika, Sayori, Yuri and Natsuki arrive in cel-shaded anime style after days of speculation from encrypted files. No V-Bucks pricing announced yet; shop refreshes 7 PM ET.",
-        "source": "Pro-Gamer",
-        "url": "https://pro-gamer.gg/fortnite-doki-doki-literature-club-outfits-monika-sayori-yuri-natsuki-release-date/"
+        "headline": "Doki Doki Literature Club outfits are live in Fortnite",
+        "summary": "Sayori, Natsuki, Yuri and Monika are in the Item Shop at 1,200 V-Bucks each, or 1,800 for the three-outfit bundle — Monika is free if you own DDLC Plus. In the shop through Dec 4.",
+        "source": "Bleeding Cool",
+        "url": "https://bleedingcool.com/games/doki-doki-literature-club-has-been-added-to-fortnite/"
       },
       {
-        "id": "south-korea-apple-iphone-16-ai-ads-case",
+        "id": "nvidia-blackwell-chips-china-data-center",
         "category": "tech",
         "categoryLabel": "Tech",
-        "headline": "South Korea moves ahead with case over Apple's misleading iPhone 16 AI ads",
-        "summary": "The Fair Trade Commission opened formal proceedings: Apple advertised Apple Intelligence features — including personal-context Siri — as available when they weren't, some landing ~18 months late. Fines could reach ~$36–43M.",
-        "source": "9to5Mac",
-        "url": "https://9to5mac.com/2026/11/26/south-korea-proceeds-with-case-over-allegedly-misleading-apple-intelligence-ads/"
+        "headline": "Nvidia's advanced AI chips found at a data center in China",
+        "summary": "Bloomberg traced GB300 and GB200 Blackwell racks at Shanghai's Yangtze River Delta Project through Chinese regulatory filings — hardware pledged as loan collateral, linked to Alice Huang's Megaspeed orbit. Jensen Huang testifies to Congress on export controls Dec 3.",
+        "source": "Gizmodo",
+        "url": "https://gizmodo.com/nvidias-advanced-ai-chips-being-used-at-chinese-data-center-tied-to-alice-huang-2000846169"
       },
       {
-        "id": "steam-discounts-page-overhaul-black-friday",
+        "id": "bioshock-renamed-xbox-store",
         "category": "gaming",
         "categoryLabel": "Gaming",
-        "headline": "Steam overhauls its discounts page for Black Friday — 10x more deals surfaced",
-        "summary": "Valve replaced fixed promo slots with a permanent personalized hub blending your tastes with what's trending, launching with Black Friday theming through Nov 30. No official Black Friday fest, but the new layout stays for good.",
-        "source": "Pro-Gamer",
-        "url": "https://pro-gamer.gg/steam-discounts-events-page-overhaul-black-friday-personalized-deals/"
+        "headline": "Original BioShock quietly renamed \"BioShock (XBOX 360)\" on the Xbox Store, sparking remake speculation",
+        "summary": "The 2007 game's listing carried just \"BioShock\" since at least 2021 per Wayback snapshots — and it's the only Xbox catalog entry with a platform tag. Schreier reported a remake was shelved, not cancelled, so fans are reading into it.",
+        "source": "Twisted Voxel",
+        "url": "https://twistedvoxel.com/bioshock-remake-xbox-store-listing/"
       }
     ]
   }
