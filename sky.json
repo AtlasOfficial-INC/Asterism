@@ -6,115 +6,120 @@
       "entries": []
     },
     "flags": {
-      "state": "none",
-      "text": "Nothing urgent today — next flag: the Sunday soaker, 63°/39° with ~0.65 in of rain and thunder possible.",
+      "state": "urgent",
+      "text": "Rain all day — ~1 in of rain, thunderstorms late afternoon, wind advisory until 6 PM.",
       "nextFlag": {
-        "label": "Sunday soaker",
+        "label": "Today's soaker",
         "targetDate": "2026-11-29",
-        "detail": "63°/39°, ~0.65 in rain, thunder possible"
+        "detail": "~1.03 in rain, thunder, wind advisory to 6 PM"
       }
     },
     "inbox": {
       "state": "signals",
-      "summary": "Two Meta Horizon receipts overnight — Gilla add-ons, $20.50 total.",
-      "detail": "GILLA: Pickaxe Monster ($12.95, 11:36 PM) and GILLA: Size Menu ($7.55, 1:52 AM), both on the Visa ending 7002. Everything else was TikTok notifications and Black Friday promo.",
+      "summary": "Two more Gilla add-ons bought — and three Sketchfab sign-ins overnight.",
+      "detail": "GILLA: CRUSH Monster ($10.79, 8:44 AM) and GILLA: Cowboy Bundle ($9.71, 8:41 AM), both on the Visa ending 7002 — that's four Gilla add-ons now, $41.00 total. Google also logged three Sign in with Google notices for Sketchfab (4:16–4:20 AM). Everything else was TikTok, Play Points, and Apple promo.",
       "rows": [
         {
-          "label": "Meta Horizon — GILLA: Pickaxe Monster",
-          "detail": "$11.99 + $0.96 tax = $12.95, receipt 11:36 PM.",
+          "label": "Meta Horizon — GILLA: CRUSH Monster",
+          "detail": "$9.99 + $0.80 tax = $10.79, receipt 8:44 AM.",
           "severity": "info"
         },
         {
-          "label": "Meta Horizon — GILLA: Size Menu",
-          "detail": "$6.99 + $0.56 tax = $7.55, receipt 1:52 AM.",
+          "label": "Meta Horizon — GILLA: Cowboy Bundle",
+          "detail": "$8.99 + $0.72 tax = $9.71, receipt 8:41 AM.",
+          "severity": "info"
+        },
+        {
+          "label": "Google — Sketchfab sign-in (x3)",
+          "detail": "Sign in with Google to Sketchfab, 4:16, 4:18 and 4:20 AM. If that was you, nothing to do.",
           "severity": "info"
         }
       ]
     },
     "lookingAhead": {
-      "headline": "Sunny and warm today — then a soaker Sunday.",
-      "detail": "Sat mostly sunny 62°/45°, Sun rain 63°/39° (~0.65 in, thunder possible), Mon partly cloudy 52°/30°, Tue partly cloudy 58°/37°, Wed mostly sunny 62°/43°.",
+      "headline": "A soaker today — then a dry, cool stretch into December.",
+      "detail": "Sun rain 62°/40° (~1.03 in, thunder, wind advisory to 6 PM), Mon partly sunny 52°/29°, Tue mostly sunny 59°/36°, Wed mostly sunny 63°/42°, Thu partly sunny 66°/54° (rain showers late, storms likely overnight).",
       "entries": [
         {
-          "day": "Sat Nov 28",
-          "high": 62,
-          "low": 45,
-          "note": "Mostly sunny and dry"
-        },
-        {
           "day": "Sun Nov 29",
-          "high": 63,
-          "low": 39,
-          "note": "Rain, ~0.65 in, thunder possible"
+          "high": 62,
+          "low": 40,
+          "note": "Rain, ~1.03 in, thunder, wind advisory"
         },
         {
           "day": "Mon Nov 30",
           "high": 52,
-          "low": 30,
-          "note": "Partly cloudy"
+          "low": 29,
+          "note": "Partly sunny"
         },
         {
           "day": "Tue Dec 1",
-          "high": 58,
-          "low": 37,
-          "note": "Partly cloudy"
+          "high": 59,
+          "low": 36,
+          "note": "Mostly sunny"
         },
         {
           "day": "Wed Dec 2",
-          "high": 62,
-          "low": 43,
+          "high": 63,
+          "low": 42,
           "note": "Mostly sunny"
+        },
+        {
+          "day": "Thu Dec 3",
+          "high": 66,
+          "low": 54,
+          "note": "Partly sunny, rain showers late"
         }
       ]
     },
     "weather": {
       "place": "HAZEL GREEN, AL",
-      "tempNow": 33,
-      "condition": "Sunny",
+      "tempNow": 53,
+      "condition": "Rain",
       "high": 62,
-      "low": 45,
+      "low": 40,
       "hourly": [
         {
           "label": "NOW",
-          "temp": 33
+          "temp": 53
         },
         {
           "label": "9 AM",
-          "temp": 42
+          "temp": 53
         },
         {
           "label": "12 PM",
-          "temp": 57
+          "temp": 54
         },
         {
           "label": "3 PM",
-          "temp": 60
+          "temp": 61
         },
         {
           "label": "6 PM",
-          "temp": 50
+          "temp": 58
         },
         {
           "label": "9 PM",
-          "temp": 47
+          "temp": 51
         }
       ],
-      "rainChanceTodayPct": 0,
-      "rainChanceTonightPct": 10,
-      "tonightCondition": "Cloudy"
+      "rainChanceTodayPct": 100,
+      "rainChanceTonightPct": 15,
+      "tonightCondition": "Mostly cloudy"
     }
   },
   "clusters": {
     "deepsky": {
       "nodes": [
         {
-          "body": "Cloudy — low ~45°. Rain ~10%.",
+          "body": "Mostly cloudy — low ~40°. Rain ~15%.",
           "id": "tonight",
           "statusDot": "default",
           "title": "Tonight"
         },
         {
-          "body": "Today mostly sunny 62/45. Sun rain 63/39, ~0.65 in. Mon 52/30, Tue 58/37, Wed 62/43.",
+          "body": "Today rain 62/40, ~1.03 in, thunder. Mon 52/29, Tue 59/36, Wed 63/42, Thu 66/54 with late showers.",
           "id": "the-week",
           "statusDot": "default",
           "title": "The Week"
@@ -225,7 +230,7 @@
           "title": "Minecraft"
         },
         {
-          "body": "Gilla VR is the new peak — brutal horror monkey-movement game, 'Be the Monster' mode, Backrooms, chainsaw monster. Nightclub Simulator champion ('too good at the game'); Drunken Bar Fight for chair-throwing physics. Bought two Gilla add-ons overnight: Pickaxe Monster ($11.99) and Size Menu ($6.99).",
+          "body": "Gilla VR is the new peak — brutal horror monkey-movement game, 'Be the Monster' mode, Backrooms, chainsaw monster. Nightclub Simulator champion ('too good at the game'); Drunken Bar Fight for chair-throwing physics. Four Gilla add-ons bought now: Pickaxe Monster ($11.99), Size Menu ($6.99), CRUSH Monster ($9.99), Cowboy Bundle ($8.99) — $41.00 total.",
           "id": "vr",
           "statusDot": "default",
           "title": "VR"
@@ -309,9 +314,9 @@
     "time": {
       "nodes": [
         {
-          "badge": "27 days",
+          "badge": "26 days",
           "badgeTone": "cluster",
-          "body": "27 days to Fri Dec 25 — also iPhone 18 Pro Max day.",
+          "body": "26 days to Fri Dec 25 — also iPhone 18 Pro Max day.",
           "countdown": {
             "dateLabel": "Fri Dec 25",
             "targetDate": "2026-12-25"
@@ -321,9 +326,9 @@
           "title": "Christmas"
         },
         {
-          "badge": "123 days",
+          "badge": "122 days",
           "badgeTone": "cluster",
-          "body": "March 31 — 123 days out.",
+          "body": "March 31 — 122 days out.",
           "countdown": {
             "dateLabel": "March 31",
             "targetDate": "2027-03-31"
@@ -398,69 +403,78 @@
   },
   "meta": {
     "schemaVersion": 1,
-    "pourVersion": 14,
-    "pouredAt": "2026-11-28T07:56:00-06:00",
-    "pourLabel": "Poured Saturday, Nov 28 — morning",
+    "pourVersion": 15,
+    "pouredAt": "2026-11-29T07:56:00-06:00",
+    "pourLabel": "Poured Sunday, Nov 29 — morning",
     "displayDate": {
-      "weekday": "Saturday",
-      "monthDay": "Nov 28"
+      "weekday": "Sunday",
+      "monthDay": "Nov 29"
     }
   },
   "world": {
     "stories": [
       {
-        "id": "gta-6-53m-first-week",
+        "id": "gta-6-100-percent-nine-days-mythic",
         "category": "gaming",
         "categoryLabel": "Gaming",
-        "headline": "GTA 6 sold an estimated 53 million copies in its first week",
-        "summary": "Alinea Analytics estimates 53M copies and $4.7B in week one, 75.7% of it on PS5 — already past Pokémon Red & Blue's lifetime total. Take-Two's own confirmed figure is smaller: 32.5M pre-release copies and $3.79B on day one.",
-        "source": "Polygon",
-        "url": "https://www.polygon.com/gta-6-how-much-sold-week-one-rockstar-games/"
+        "headline": "A GTA 6 player 100% completed the game in nine days, unlocking the rare Mythic achievement",
+        "summary": "Xbox player 'Mr_Dishyy' is the first reported 100% completion — full story plus all 100 Option tasks, 39 gang operations, 22 bank jobs, seven Payday loan jobs, 34 Smash 'N Grabs and 50 Stick Ups, capped by the 'A Long Road' achievement.",
+        "source": "GamingBible",
+        "url": "https://www.gamingbible.com/news/gta-6-complete-game-mythic-achievement-115049-20261129"
       },
       {
-        "id": "silksong-sea-of-sorrow-dec-11",
+        "id": "gta-6-unofficial-pc-ports-takedowns",
         "category": "gaming",
         "categoryLabel": "Gaming",
-        "headline": "Silksong's free Sea of Sorrow expansion lands December 11",
-        "summary": "Team Cherry dated it at its Cherry Time showcase on Nov 27 — free for all players, on every Silksong platform at once. The showcase also launched Team Cherry Presents, a publishing label for three games from friends of the studio.",
-        "source": "The Escapist",
-        "url": "https://www.escapistmagazine.com/silksongs-free-sea-of-sorrow-expansion-lands-december-11-as-team-cherry-starts-publishing/"
+        "headline": "Unofficial GTA 6 PC ports are moving fast after an Xbox build leak — and Take-Two is trying to stop them",
+        "summary": "Fan-made PC versions went from untextured scenes to 4K ray tracing within days, with a working multiplayer build reported; Take-Two has already taken down at least one project, and fake 'launchers' are circulating as malware.",
+        "source": "Xarmo, via TechRadar",
+        "url": "https://xarmo.com/news/unofficial-gta-6-pc-ports-are-moving-fast-after-an-xbox-build-leak-and-take-two-is-trying-to-stop-them/"
       },
       {
-        "id": "iphone-18-production-delayed-january",
+        "id": "gta-6-dualsense-battery-drain",
+        "category": "gaming",
+        "categoryLabel": "Gaming",
+        "headline": "GTA 6 drains a DualSense twice as fast as other games, testing finds",
+        "summary": "A full charge lasts about 4 hours 30 minutes on a standard DualSense (3h 40m on the Edge) — roughly half what Phantom Blade 0 manages — because GTA 6 leans on haptics, adaptive triggers and the speaker constantly. Keep a USB-C cable handy.",
+        "source": "Game Informer",
+        "url": "https://gameinformer.com/psa/2026/11/26/is-your-dualsense-running-low-playing-gta-vi"
+      },
+      {
+        "id": "openai-countersues-apple-trade-secrets",
         "category": "tech",
         "categoryLabel": "Tech",
-        "headline": "iPhone 18 and 18e production reportedly delayed to January",
-        "summary": "Weibo leaker Fixed Focus Digital says neither cheap iPhone 18 model has entered mass production yet; the start has slipped a second time, now to around New Year's Day 2027. The Feb–Mar launch window is still expected — just with a much tighter stock runway.",
-        "source": "PhoneArena",
-        "url": "https://www.phonearena.com/news/iphone-18-and-iphone-18e-production-is-reportedly-months-behind-schedule_id185184"
+        "headline": "OpenAI countersues Apple over trade secrets, accusing it of pressuring suppliers",
+        "summary": "OpenAI filed counterclaims Friday alleging Apple stole its trade secrets through a rehired ex-employee (100+ confidential files) and threatened suppliers working on its AI devices. Apple calls it a distraction; trial in the original July case is set for July 19, 2027.",
+        "source": "9to5Mac",
+        "url": "https://9to5mac.com/2026/11/27/openai-countersues-apple-alleging-trade-secret-theft-and-supplier-threats/?extended-comments=1"
       },
       {
-        "id": "fortnite-ddlc-outfits",
+        "id": "nvidia-pauses-server-shipments-se-asia",
+        "category": "tech",
+        "categoryLabel": "Tech",
+        "headline": "Nvidia reportedly pauses server shipments to four Southeast Asian markets",
+        "summary": "Nvidia told manufacturing partners including Dell and Super Micro to pause server shipments to Malaysia, Singapore, Thailand and Indonesia for an unspecified period, TechCrunch reported, citing the Wall Street Journal.",
+        "source": "Malpass",
+        "url": "https://malpass.co/top-ai-stories-2026-11-29/"
+      },
+      {
+        "id": "dreamhack-stockholm-finals-day",
+        "category": "gaming",
+        "categoryLabel": "Gaming",
+        "headline": "DreamHack Stockholm wraps today with a stacked finals day",
+        "summary": "The final day is all esports finals: the Marvel Rivals IGNITE Grand Finals ($1M prize pool), the Delta Force Invitational ($500K), the SNK World Championship and THE FINALS Grand Major, all watchable on site until 8 PM local. Pokemon Regionals hit Las Vegas Dec 4-6 and PAX Unplugged lands in Philly the same weekend.",
+        "source": "Medium",
+        "url": "https://medium.com/@soobinfan.gamelab/this-week-in-game-events-pok%C3%A9mon-regionals-in-las-vegas-koreas-agf-and-dreamhack-s-final-day-3ea366ad6fa3"
+      },
+      {
+        "id": "soul-train-awards-tyla-chaka-khan",
         "category": "culture",
         "categoryLabel": "Culture",
-        "headline": "Doki Doki Literature Club outfits are live in Fortnite",
-        "summary": "Sayori, Natsuki, Yuri and Monika are in the Item Shop at 1,200 V-Bucks each, or 1,800 for the three-outfit bundle — Monika is free if you own DDLC Plus. In the shop through Dec 4.",
-        "source": "Bleeding Cool",
-        "url": "https://bleedingcool.com/games/doki-doki-literature-club-has-been-added-to-fortnite/"
-      },
-      {
-        "id": "nvidia-blackwell-chips-china-data-center",
-        "category": "tech",
-        "categoryLabel": "Tech",
-        "headline": "Nvidia's advanced AI chips found at a data center in China",
-        "summary": "Bloomberg traced GB300 and GB200 Blackwell racks at Shanghai's Yangtze River Delta Project through Chinese regulatory filings — hardware pledged as loan collateral, linked to Alice Huang's Megaspeed orbit. Jensen Huang testifies to Congress on export controls Dec 3.",
-        "source": "Gizmodo",
-        "url": "https://gizmodo.com/nvidias-advanced-ai-chips-being-used-at-chinese-data-center-tied-to-alice-huang-2000846169"
-      },
-      {
-        "id": "bioshock-renamed-xbox-store",
-        "category": "gaming",
-        "categoryLabel": "Gaming",
-        "headline": "Original BioShock quietly renamed \"BioShock (XBOX 360)\" on the Xbox Store, sparking remake speculation",
-        "summary": "The 2007 game's listing carried just \"BioShock\" since at least 2021 per Wayback snapshots — and it's the only Xbox catalog entry with a platform tag. Schreier reported a remake was shelved, not cancelled, so fans are reading into it.",
-        "source": "Twisted Voxel",
-        "url": "https://twistedvoxel.com/bioshock-remake-xbox-store-listing/"
+        "headline": "Tyla and Chaka Khan honored at the Soul Train Awards",
+        "summary": "The Soul Train Awards in Chicago celebrated Tyla, Chaka Khan and PARTYNEXTDOOR on Friday night. Take That also took their 10th UK No. 1 album with Dreamers.",
+        "source": "One Turn",
+        "url": "https://oneturn.news/topic/culture/"
       }
     ]
   }
