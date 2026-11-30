@@ -6,120 +6,104 @@
       "entries": []
     },
     "flags": {
-      "state": "urgent",
-      "text": "Rain all day — ~1 in of rain, thunderstorms late afternoon, wind advisory until 6 PM.",
+      "state": "none",
+      "text": "Nothing urgent today — next flag: Friday's soaker, ~1.5 in of rain.",
       "nextFlag": {
-        "label": "Today's soaker",
-        "targetDate": "2026-11-29",
-        "detail": "~1.03 in rain, thunder, wind advisory to 6 PM"
+        "label": "Friday's soaker",
+        "targetDate": "2026-12-04",
+        "detail": "~1.54 in rain, 92% chance"
       }
     },
     "inbox": {
-      "state": "signals",
-      "summary": "Two more Gilla add-ons bought — and three Sketchfab sign-ins overnight.",
-      "detail": "GILLA: CRUSH Monster ($10.79, 8:44 AM) and GILLA: Cowboy Bundle ($9.71, 8:41 AM), both on the Visa ending 7002 — that's four Gilla add-ons now, $41.00 total. Google also logged three Sign in with Google notices for Sketchfab (4:16–4:20 AM). Everything else was TikTok, Play Points, and Apple promo.",
-      "rows": [
-        {
-          "label": "Meta Horizon — GILLA: CRUSH Monster",
-          "detail": "$9.99 + $0.80 tax = $10.79, receipt 8:44 AM.",
-          "severity": "info"
-        },
-        {
-          "label": "Meta Horizon — GILLA: Cowboy Bundle",
-          "detail": "$8.99 + $0.72 tax = $9.71, receipt 8:41 AM.",
-          "severity": "info"
-        },
-        {
-          "label": "Google — Sketchfab sign-in (x3)",
-          "detail": "Sign in with Google to Sketchfab, 4:16, 4:18 and 4:20 AM. If that was you, nothing to do.",
-          "severity": "info"
-        }
-      ]
+      "state": "quiet",
+      "summary": "Quiet — nothing new in the inbox needs you.",
+      "detail": "Only TikTok notifications and an Apple promo since yesterday — the Sketchfab sign-ins were already flagged.",
+      "rows": []
     },
     "lookingAhead": {
-      "headline": "A soaker today — then a dry, cool stretch into December.",
-      "detail": "Sun rain 62°/40° (~1.03 in, thunder, wind advisory to 6 PM), Mon partly sunny 52°/29°, Tue mostly sunny 59°/36°, Wed mostly sunny 63°/42°, Thu partly sunny 66°/54° (rain showers late, storms likely overnight).",
+      "headline": "Dry and cool to start December — then a soaker Friday.",
+      "detail": "Mon overcast 48°/38°, Tue overcast 55°/34°, Wed overcast 62°/42°, Thu rain showers late 64°/46° (~0.15 in), Fri heavy rain 62°/56° (~1.54 in, 92%).",
       "entries": [
         {
-          "day": "Sun Nov 29",
-          "high": 62,
-          "low": 40,
-          "note": "Rain, ~1.03 in, thunder, wind advisory"
-        },
-        {
           "day": "Mon Nov 30",
-          "high": 52,
-          "low": 29,
-          "note": "Partly sunny"
+          "high": 48,
+          "low": 38,
+          "note": "Overcast"
         },
         {
           "day": "Tue Dec 1",
-          "high": 59,
-          "low": 36,
-          "note": "Mostly sunny"
+          "high": 55,
+          "low": 34,
+          "note": "Overcast"
         },
         {
           "day": "Wed Dec 2",
-          "high": 63,
+          "high": 62,
           "low": 42,
-          "note": "Mostly sunny"
+          "note": "Overcast"
         },
         {
           "day": "Thu Dec 3",
-          "high": 66,
-          "low": 54,
-          "note": "Partly sunny, rain showers late"
+          "high": 64,
+          "low": 46,
+          "note": "Rain showers late, ~0.15 in"
+        },
+        {
+          "day": "Fri Dec 4",
+          "high": 62,
+          "low": 56,
+          "note": "Heavy rain, ~1.54 in, 92%"
         }
       ]
     },
     "weather": {
       "place": "HAZEL GREEN, AL",
-      "tempNow": 53,
-      "condition": "Rain",
-      "high": 62,
-      "low": 40,
+      "tempNow": 45,
+      "condition": "Overcast",
+      "high": 48,
+      "low": 38,
       "hourly": [
         {
           "label": "NOW",
-          "temp": 53
+          "temp": 45
         },
         {
           "label": "9 AM",
-          "temp": 53
+          "temp": 45
         },
         {
           "label": "12 PM",
-          "temp": 54
+          "temp": 46
         },
         {
           "label": "3 PM",
-          "temp": 61
+          "temp": 47
         },
         {
           "label": "6 PM",
-          "temp": 58
+          "temp": 43
         },
         {
           "label": "9 PM",
-          "temp": 51
+          "temp": 44
         }
       ],
-      "rainChanceTodayPct": 100,
-      "rainChanceTonightPct": 15,
-      "tonightCondition": "Mostly cloudy"
+      "rainChanceTodayPct": 0,
+      "rainChanceTonightPct": 0,
+      "tonightCondition": "Overcast"
     }
   },
   "clusters": {
     "deepsky": {
       "nodes": [
         {
-          "body": "Mostly cloudy — low ~40°. Rain ~15%.",
+          "body": "Overcast — low ~38°. Rain 0%.",
           "id": "tonight",
           "statusDot": "default",
           "title": "Tonight"
         },
         {
-          "body": "Today rain 62/40, ~1.03 in, thunder. Mon 52/29, Tue 59/36, Wed 63/42, Thu 66/54 with late showers.",
+          "body": "Today overcast 48/38, dry. Tue 55/34, Wed 62/42, Thu 64/46 with late showers, Fri 62/56 with ~1.5 in of rain.",
           "id": "the-week",
           "statusDot": "default",
           "title": "The Week"
@@ -314,9 +298,9 @@
     "time": {
       "nodes": [
         {
-          "badge": "26 days",
+          "badge": "25 days",
           "badgeTone": "cluster",
-          "body": "26 days to Fri Dec 25 — also iPhone 18 Pro Max day.",
+          "body": "25 days to Fri Dec 25 — also iPhone 18 Pro Max day.",
           "countdown": {
             "dateLabel": "Fri Dec 25",
             "targetDate": "2026-12-25"
@@ -326,9 +310,9 @@
           "title": "Christmas"
         },
         {
-          "badge": "122 days",
+          "badge": "121 days",
           "badgeTone": "cluster",
-          "body": "March 31 — 122 days out.",
+          "body": "March 31 — 121 days out.",
           "countdown": {
             "dateLabel": "March 31",
             "targetDate": "2027-03-31"
@@ -403,78 +387,78 @@
   },
   "meta": {
     "schemaVersion": 1,
-    "pourVersion": 15,
-    "pouredAt": "2026-11-29T07:56:00-06:00",
-    "pourLabel": "Poured Sunday, Nov 29 — morning",
+    "pourVersion": 16,
+    "pouredAt": "2026-11-30T07:52:00-06:00",
+    "pourLabel": "Poured Monday, Nov 30 — morning",
     "displayDate": {
-      "weekday": "Sunday",
-      "monthDay": "Nov 29"
+      "weekday": "Monday",
+      "monthDay": "Nov 30"
     }
   },
   "world": {
     "stories": [
       {
-        "id": "gta-6-100-percent-nine-days-mythic",
+        "id": "gta-6-title-update-930-087-001",
         "category": "gaming",
         "categoryLabel": "Gaming",
-        "headline": "A GTA 6 player 100% completed the game in nine days, unlocking the rare Mythic achievement",
-        "summary": "Xbox player 'Mr_Dishyy' is the first reported 100% completion — full story plus all 100 Option tasks, 39 gang operations, 22 bank jobs, seven Payday loan jobs, 34 Smash 'N Grabs and 50 Stick Ups, capped by the 'A Long Road' achievement.",
-        "source": "GamingBible",
-        "url": "https://www.gamingbible.com/news/gta-6-complete-game-mythic-achievement-115049-20261129"
+        "headline": "GTA 6 title update 930.087.001 fixes crashes, graphics bugs and stuck missions",
+        "summary": "Rockstar's biggest GTA 6 patch yet: 117 fixes across all chapters, including black screens, stuck optional missions, the Catering Truck glitch and an Xbox framerate issue — but it also patches out the first-person and 60 FPS glitches. 1.18 GB on PS5, 2.34 GB on Xbox.",
+        "source": "Dot Esports",
+        "url": "https://dotesports.com/gta/news/gta-6-title-update-930-087-001"
       },
       {
-        "id": "gta-6-unofficial-pc-ports-takedowns",
+        "id": "swamp-gaming-win-marvel-rivals-ignite-2026",
         "category": "gaming",
         "categoryLabel": "Gaming",
-        "headline": "Unofficial GTA 6 PC ports are moving fast after an Xbox build leak — and Take-Two is trying to stop them",
-        "summary": "Fan-made PC versions went from untextured scenes to 4K ray tracing within days, with a working multiplayer build reported; Take-Two has already taken down at least one project, and fake 'launchers' are circulating as malware.",
-        "source": "Xarmo, via TechRadar",
-        "url": "https://xarmo.com/news/unofficial-gta-6-pc-ports-are-moving-fast-after-an-xbox-build-leak-and-take-two-is-trying-to-stop-them/"
+        "headline": "Swamp Gaming beat FlyQuest 4-3 to win Marvel Rivals IGNITE 2026",
+        "summary": "Swamp Gaming took the Marvel Rivals IGNITE 2026 Grand Final in Stockholm in a deciding Map 7, winning $320,000 from the $1M prize pool. Valentina Eve was named Grand Finals MVP.",
+        "source": "RG",
+        "url": "https://rg.org/news/esports/swamp-gaming-win-marvel-rivals-ignite-2026-grand-finals"
       },
       {
-        "id": "gta-6-dualsense-battery-drain",
-        "category": "gaming",
-        "categoryLabel": "Gaming",
-        "headline": "GTA 6 drains a DualSense twice as fast as other games, testing finds",
-        "summary": "A full charge lasts about 4 hours 30 minutes on a standard DualSense (3h 40m on the Edge) — roughly half what Phantom Blade 0 manages — because GTA 6 leans on haptics, adaptive triggers and the speaker constantly. Keep a USB-C cable handy.",
-        "source": "Game Informer",
-        "url": "https://gameinformer.com/psa/2026/11/26/is-your-dualsense-running-low-playing-gta-vi"
+        "id": "spain-conservatives-win-election-vox",
+        "category": "world",
+        "categoryLabel": "World",
+        "headline": "Spain's conservatives win election, can govern with far-right Vox",
+        "summary": "Spain's People's Party won Sunday's snap election with 132 seats; with Vox's 52 it clears the 176 needed for a majority. Sánchez resigned as Socialist Party leader. Also today: Duterte pleaded not guilty as his ICC trial opened, and a third tanker hit a mine in the Strait of Hormuz.",
+        "source": "One Turn",
+        "url": "https://oneturn.news/news/"
       },
       {
-        "id": "openai-countersues-apple-trade-secrets",
+        "id": "us-destroys-iranian-sea-drone-hormuz",
+        "category": "world",
+        "categoryLabel": "World",
+        "headline": "US destroys Iranian sea drone laying mines in the Strait of Hormuz",
+        "summary": "A U.S. military aircraft destroyed an Iranian sea drone Sunday as it attempted to lay mines in the Strait of Hormuz, per CENTCOM. Also: Russian drone attacks killed at least 10 civilians across Ukraine on Saturday, and Hamas said Monday it wants a real ceasefire in Gaza.",
+        "source": "The American Legion",
+        "url": "https://www.legion.org/information-center/news/security/2026/november/five-things-to-know-nov-30-2026"
+      },
+      {
+        "id": "apple-fiscal-2026-revenue-478-billion",
         "category": "tech",
         "categoryLabel": "Tech",
-        "headline": "OpenAI countersues Apple over trade secrets, accusing it of pressuring suppliers",
-        "summary": "OpenAI filed counterclaims Friday alleging Apple stole its trade secrets through a rehired ex-employee (100+ confidential files) and threatened suppliers working on its AI devices. Apple calls it a distraction; trial in the original July case is set for July 19, 2027.",
-        "source": "9to5Mac",
-        "url": "https://9to5mac.com/2026/11/27/openai-countersues-apple-alleging-trade-secret-theft-and-supplier-threats/?extended-comments=1"
+        "headline": "Apple's fiscal 2026 revenue hit $478.8B, up 15% — but margins are easing",
+        "summary": "Apple reported fiscal 2026 revenue of $478.8 billion, up 15%, with free cash flow up nearly 38% — but forecast gross margins of 45–46%, down from 47.9%, citing memory costs. Its U.S. smartphone share rose to 57% in Q3. The OpenAI–Apple trial is set for July 2027.",
+        "source": "TradingView",
+        "url": "https://www.tradingview.com/news/tradingview:268caa5e3c849:0-weekly-recap-apple-revenue-growth-and-openai-legal-dispute/"
       },
       {
-        "id": "nvidia-pauses-server-shipments-se-asia",
+        "id": "cyber-monday-2026-deals-live",
         "category": "tech",
         "categoryLabel": "Tech",
-        "headline": "Nvidia reportedly pauses server shipments to four Southeast Asian markets",
-        "summary": "Nvidia told manufacturing partners including Dell and Super Micro to pause server shipments to Malaysia, Singapore, Thailand and Indonesia for an unspecified period, TechCrunch reported, citing the Wall Street Journal.",
-        "source": "Malpass",
-        "url": "https://malpass.co/top-ai-stories-2026-11-29/"
+        "headline": "Cyber Monday is live — Amazon, Walmart and Best Buy's biggest deals of the year",
+        "summary": "Cyber Monday's here: Amazon's 99 best deals include AirPods Pro 3 $100 off and the Apple Watch Series 12 $100 off; Walmart has the Switch 2 Mario Kart bundle at $499 and a DualSense 28% off; Best Buy's flash sale has AirPods Pro 3 at $149.",
+        "source": "CNN Underscored",
+        "url": "https://www.cnn.com/cnn-underscored/deals/amazon-cyber-monday-2026-11-30?cid=external-feeds_iluminar_meta"
       },
       {
-        "id": "dreamhack-stockholm-finals-day",
-        "category": "gaming",
-        "categoryLabel": "Gaming",
-        "headline": "DreamHack Stockholm wraps today with a stacked finals day",
-        "summary": "The final day is all esports finals: the Marvel Rivals IGNITE Grand Finals ($1M prize pool), the Delta Force Invitational ($500K), the SNK World Championship and THE FINALS Grand Major, all watchable on site until 8 PM local. Pokemon Regionals hit Las Vegas Dec 4-6 and PAX Unplugged lands in Philly the same weekend.",
-        "source": "Medium",
-        "url": "https://medium.com/@soobinfan.gamelab/this-week-in-game-events-pok%C3%A9mon-regionals-in-las-vegas-koreas-agf-and-dreamhack-s-final-day-3ea366ad6fa3"
-      },
-      {
-        "id": "soul-train-awards-tyla-chaka-khan",
+        "id": "beach-boys-mike-love-dies-85",
         "category": "culture",
         "categoryLabel": "Culture",
-        "headline": "Tyla and Chaka Khan honored at the Soul Train Awards",
-        "summary": "The Soul Train Awards in Chicago celebrated Tyla, Chaka Khan and PARTYNEXTDOOR on Friday night. Take That also took their 10th UK No. 1 album with Dreamers.",
-        "source": "One Turn",
-        "url": "https://oneturn.news/topic/culture/"
+        "headline": "Beach Boys co-founder Mike Love dies at 85",
+        "summary": "Mike Love, the Beach Boys' co-founder and voice behind \"I Get Around,\" \"California Girls\" and \"Good Vibrations,\" died Saturday, Nov. 28, of cardiac arrest. He was 85. Al Jardine is now the last surviving member of the original lineup.",
+        "source": "USA Today",
+        "url": "https://www.usatoday.com/story/entertainment/music/2026/11/28/mike-love-beach-boys-cofounder-dies-at-85/92339985007/"
       }
     ]
   }
