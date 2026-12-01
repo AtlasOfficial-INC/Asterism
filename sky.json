@@ -6,104 +6,110 @@
       "entries": []
     },
     "flags": {
-      "state": "none",
-      "text": "Nothing urgent today — next flag: Friday's soaker, ~1.5 in of rain.",
+      "state": "urgent",
+      "text": "Authy: a new Android device was added to your account Mon Nov 30, 3:08 PM, from Hyattsville, Maryland — if that wasn't you, check it. Next flag: Thursday night's storms, ~0.7 in of rain.",
       "nextFlag": {
-        "label": "Friday's soaker",
-        "targetDate": "2026-12-04",
-        "detail": "~1.54 in rain, 92% chance"
+        "label": "Thursday night's storms",
+        "targetDate": "2026-12-03",
+        "detail": "~0.73 in rain overnight, thunderstorms late"
       }
     },
     "inbox": {
-      "state": "quiet",
-      "summary": "Quiet — nothing new in the inbox needs you.",
-      "detail": "Only TikTok notifications and an Apple promo since yesterday — the Sketchfab sign-ins were already flagged.",
-      "rows": []
+      "state": "signals",
+      "summary": "One security alert needs a look: a new device was added to your Authy account.",
+      "detail": "Authy: new Android device added Mon Nov 30, 3:08 PM, from Hyattsville, Maryland. If that wasn't you, your Authy account may be compromised. Everything else was Cyber Monday promos, TikTok, and newsletters. No order or delivery confirmations.",
+      "rows": [
+        {
+          "label": "Authy — new device added",
+          "detail": "Android device added Mon Nov 30, 3:08 PM, Hyattsville, Maryland. If that wasn't you, check your Authy account.",
+          "severity": "attention"
+        }
+      ]
     },
     "lookingAhead": {
-      "headline": "Dry and cool to start December — then a soaker Friday.",
-      "detail": "Mon overcast 48°/38°, Tue overcast 55°/34°, Wed overcast 62°/42°, Thu rain showers late 64°/46° (~0.15 in), Fri heavy rain 62°/56° (~1.54 in, 92%).",
+      "headline": "Sunny and warming into midweek — then storms roll in Thu night.",
+      "detail": "Tue sunny 61°/35°, Wed mostly sunny 64°/42°, Thu cloudy 65°/53° (thunderstorms late, ~0.73 in overnight), Fri thunderstorms 68°/57° (~0.67 in), Sat AM fog/PM clouds 72°/54° (showers late).",
       "entries": [
         {
-          "day": "Mon Nov 30",
-          "high": 48,
-          "low": 38,
-          "note": "Overcast"
-        },
-        {
           "day": "Tue Dec 1",
-          "high": 55,
-          "low": 34,
-          "note": "Overcast"
+          "high": 61,
+          "low": 35,
+          "note": "Sunny, freezing fog until 8 AM"
         },
         {
           "day": "Wed Dec 2",
-          "high": 62,
+          "high": 64,
           "low": 42,
-          "note": "Overcast"
+          "note": "Mostly sunny"
         },
         {
           "day": "Thu Dec 3",
-          "high": 64,
-          "low": 46,
-          "note": "Rain showers late, ~0.15 in"
+          "high": 65,
+          "low": 53,
+          "note": "Cloudy, thunderstorms late, ~0.73 in"
         },
         {
           "day": "Fri Dec 4",
-          "high": 62,
-          "low": 56,
-          "note": "Heavy rain, ~1.54 in, 92%"
+          "high": 68,
+          "low": 57,
+          "note": "Thunderstorms, ~0.67 in"
+        },
+        {
+          "day": "Sat Dec 5",
+          "high": 72,
+          "low": 54,
+          "note": "AM fog/PM clouds, showers late"
         }
       ]
     },
     "weather": {
       "place": "HAZEL GREEN, AL",
-      "tempNow": 45,
-      "condition": "Overcast",
-      "high": 48,
-      "low": 38,
+      "tempNow": 32,
+      "condition": "Sunny",
+      "high": 61,
+      "low": 35,
       "hourly": [
         {
           "label": "NOW",
-          "temp": 45
+          "temp": 32
         },
         {
           "label": "9 AM",
-          "temp": 45
+          "temp": 40
         },
         {
           "label": "12 PM",
-          "temp": 46
+          "temp": 56
         },
         {
           "label": "3 PM",
-          "temp": 47
+          "temp": 59
         },
         {
           "label": "6 PM",
-          "temp": 43
+          "temp": 47
         },
         {
           "label": "9 PM",
-          "temp": 44
+          "temp": 41
         }
       ],
       "rainChanceTodayPct": 0,
-      "rainChanceTonightPct": 0,
-      "tonightCondition": "Overcast"
+      "rainChanceTonightPct": 10,
+      "tonightCondition": "Mostly clear"
     }
   },
   "clusters": {
     "deepsky": {
       "nodes": [
         {
-          "body": "Overcast — low ~38°. Rain 0%.",
+          "body": "Mostly clear — low ~35°. Rain ~0%.",
           "id": "tonight",
           "statusDot": "default",
           "title": "Tonight"
         },
         {
-          "body": "Today overcast 48/38, dry. Tue 55/34, Wed 62/42, Thu 64/46 with late showers, Fri 62/56 with ~1.5 in of rain.",
+          "body": "Today sunny 61/35. Wed 64/42, Thu 65/53 with storms late, Fri 68/57 thunderstorms, Sat 72/54.",
           "id": "the-week",
           "statusDot": "default",
           "title": "The Week"
@@ -298,9 +304,9 @@
     "time": {
       "nodes": [
         {
-          "badge": "25 days",
+          "badge": "24 days",
           "badgeTone": "cluster",
-          "body": "25 days to Fri Dec 25 — also iPhone 18 Pro Max day.",
+          "body": "24 days to Fri Dec 25 — also iPhone 18 Pro Max day.",
           "countdown": {
             "dateLabel": "Fri Dec 25",
             "targetDate": "2026-12-25"
@@ -310,9 +316,9 @@
           "title": "Christmas"
         },
         {
-          "badge": "121 days",
+          "badge": "120 days",
           "badgeTone": "cluster",
-          "body": "March 31 — 121 days out.",
+          "body": "March 31 — 120 days out.",
           "countdown": {
             "dateLabel": "March 31",
             "targetDate": "2027-03-31"
@@ -387,78 +393,78 @@
   },
   "meta": {
     "schemaVersion": 1,
-    "pourVersion": 16,
-    "pouredAt": "2026-11-30T07:52:00-06:00",
-    "pourLabel": "Poured Monday, Nov 30 — morning",
+    "pourVersion": 17,
+    "pouredAt": "2026-12-01T07:56:00-06:00",
+    "pourLabel": "Poured Tuesday, Dec 1 — morning",
     "displayDate": {
-      "weekday": "Monday",
-      "monthDay": "Nov 30"
+      "weekday": "Tuesday",
+      "monthDay": "Dec 1"
     }
   },
   "world": {
     "stories": [
       {
-        "id": "gta-6-title-update-930-087-001",
+        "id": "gta-6-sideways-expansion-schreier",
         "category": "gaming",
         "categoryLabel": "Gaming",
-        "headline": "GTA 6 title update 930.087.001 fixes crashes, graphics bugs and stuck missions",
-        "summary": "Rockstar's biggest GTA 6 patch yet: 117 fixes across all chapters, including black screens, stuck optional missions, the Catering Truck glitch and an Xbox framerate issue — but it also patches out the first-person and 60 FPS glitches. 1.18 GB on PS5, 2.34 GB on Xbox.",
-        "source": "Dot Esports",
-        "url": "https://dotesports.com/gta/news/gta-6-title-update-930-087-001"
+        "headline": "Rockstar plans 'sideways expansion' to add GTA 6 content faster, Bloomberg's Jason Schreier says",
+        "summary": "Rockstar told Schreier its GTA 6 tech, team and pipeline mean more content, faster — and compared it to Vice City following GTA III within a year. No DLC or online mode is announced yet.",
+        "source": "GTA6Map, via Bloomberg",
+        "url": "https://www.gta6map.net/news"
       },
       {
-        "id": "swamp-gaming-win-marvel-rivals-ignite-2026",
+        "id": "gta-6-first-person-glitch-back",
         "category": "gaming",
         "categoryLabel": "Gaming",
-        "headline": "Swamp Gaming beat FlyQuest 4-3 to win Marvel Rivals IGNITE 2026",
-        "summary": "Swamp Gaming took the Marvel Rivals IGNITE 2026 Grand Final in Stockholm in a deciding Map 7, winning $320,000 from the $1M prize pool. Valentina Eve was named Grand Finals MVP.",
-        "source": "RG",
-        "url": "https://rg.org/news/esports/swamp-gaming-win-marvel-rivals-ignite-2026-grand-finals"
+        "headline": "Worry not, GTA 6 first-person fans — players have immediately found a new glitch",
+        "summary": "Rockstar's big patch killed the trick that let players force first-person mode — but a new method is already out: two personal vehicles, one in a garage, phone out, drive out, and the camera sticks in first-person. It'll probably get patched within a week.",
+        "source": "Kotaku",
+        "url": "https://kotaku.com/?p=2001002056"
       },
       {
-        "id": "spain-conservatives-win-election-vox",
-        "category": "world",
-        "categoryLabel": "World",
-        "headline": "Spain's conservatives win election, can govern with far-right Vox",
-        "summary": "Spain's People's Party won Sunday's snap election with 132 seats; with Vox's 52 it clears the 176 needed for a majority. Sánchez resigned as Socialist Party leader. Also today: Duterte pleaded not guilty as his ICC trial opened, and a third tanker hit a mine in the Strait of Hormuz.",
-        "source": "One Turn",
-        "url": "https://oneturn.news/news/"
-      },
-      {
-        "id": "us-destroys-iranian-sea-drone-hormuz",
-        "category": "world",
-        "categoryLabel": "World",
-        "headline": "US destroys Iranian sea drone laying mines in the Strait of Hormuz",
-        "summary": "A U.S. military aircraft destroyed an Iranian sea drone Sunday as it attempted to lay mines in the Strait of Hormuz, per CENTCOM. Also: Russian drone attacks killed at least 10 civilians across Ukraine on Saturday, and Hamas said Monday it wants a real ceasefire in Gaza.",
-        "source": "The American Legion",
-        "url": "https://www.legion.org/information-center/news/security/2026/november/five-things-to-know-nov-30-2026"
-      },
-      {
-        "id": "apple-fiscal-2026-revenue-478-billion",
+        "id": "trump-nvidia-stake-anthropic-stumble",
         "category": "tech",
         "categoryLabel": "Tech",
-        "headline": "Apple's fiscal 2026 revenue hit $478.8B, up 15% — but margins are easing",
-        "summary": "Apple reported fiscal 2026 revenue of $478.8 billion, up 15%, with free cash flow up nearly 38% — but forecast gross margins of 45–46%, down from 47.9%, citing memory costs. Its U.S. smartphone share rose to 57% in Q3. The OpenAI–Apple trial is set for July 2027.",
-        "source": "TradingView",
-        "url": "https://www.tradingview.com/news/tradingview:268caa5e3c849:0-weekly-recap-apple-revenue-growth-and-openai-legal-dispute/"
+        "headline": "Trump reportedly eyes a stake in Nvidia; Anthropic shares stumble",
+        "summary": "Stock futures point higher on the first trading day of December. Trump is reportedly considering a federal stake in Nvidia, which also announced orbital data centers with SpaceX; Anthropic shares slipped after the AI lab flagged issues with tools used to encrypt Claude data.",
+        "source": "Investopedia",
+        "url": "https://www.investopedia.com/5-things-to-know-stock-market-december-01-2026-12288905"
       },
       {
-        "id": "cyber-monday-2026-deals-live",
+        "id": "nothing-ai-native-screenless-device-dec-8",
         "category": "tech",
         "categoryLabel": "Tech",
-        "headline": "Cyber Monday is live — Amazon, Walmart and Best Buy's biggest deals of the year",
-        "summary": "Cyber Monday's here: Amazon's 99 best deals include AirPods Pro 3 $100 off and the Apple Watch Series 12 $100 off; Walmart has the Switch 2 Mario Kart bundle at $499 and a DualSense 28% off; Best Buy's flash sale has AirPods Pro 3 at $149.",
-        "source": "CNN Underscored",
-        "url": "https://www.cnn.com/cnn-underscored/deals/amazon-cyber-monday-2026-11-30?cid=external-feeds_iluminar_meta"
+        "headline": "Nothing teases its first 'AI-native' device — screenless, launching December 8",
+        "summary": "Nothing will launch its first AI-native product on December 8, founder Carl Pei announced — a screen-free design, mapping the company's evolution in consumer tech.",
+        "source": "Gadgets 360",
+        "url": "https://turbo.gadgets360.com/en/ai/nothing-ai-device-launch-teased-screenless-design-12285754?utm_source=website&utm_medium=content&utm_campaign=gadgets360turbo"
       },
       {
-        "id": "beach-boys-mike-love-dies-85",
+        "id": "amazon-ai-office-apps-quick-docs",
+        "category": "tech",
+        "categoryLabel": "Tech",
+        "headline": "Amazon launches AI-native office apps to challenge Microsoft and Google",
+        "summary": "AWS announced Quick Docs, Quick Sheets and Quick Slides — AI agents that track edits, update files and leave comments. Quick Docs enters preview this month; Sheets and Slides follow in January 2027. AWS re:Invent's CEO keynote also landed today, pitching the 'agentic era' of cloud.",
+        "source": "The CODEW, via The Verge",
+        "url": "https://www.thecodew.com/2026/12/daily-tech-briefing-december1.html"
+      },
+      {
+        "id": "israel-foreign-troops-gaza-assad-aide-arrested",
+        "category": "world",
+        "categoryLabel": "World",
+        "headline": "Israel clears first foreign troops into Gaza; Assad aide arrested in Lebanon over 2013 gas attack",
+        "summary": "Israel approved an initial deployment of a US-backed international force in Gaza, with peacekeepers expected as soon as January. Also today: Lebanon arrested former Syrian general Bassam al-Hassan under a French warrant over the 2013 sarin attacks, and Kim Jong Un arrived in Beijing for his first state visit to China.",
+        "source": "Capitol Wire Daily",
+        "url": "https://capitol.annogames.net/"
+      },
+      {
+        "id": "december-stacked-dune-avengers-hunger-games-harry-potter",
         "category": "culture",
         "categoryLabel": "Culture",
-        "headline": "Beach Boys co-founder Mike Love dies at 85",
-        "summary": "Mike Love, the Beach Boys' co-founder and voice behind \"I Get Around,\" \"California Girls\" and \"Good Vibrations,\" died Saturday, Nov. 28, of cardiac arrest. He was 85. Al Jardine is now the last surviving member of the original lineup.",
-        "source": "USA Today",
-        "url": "https://www.usatoday.com/story/entertainment/music/2026/11/28/mike-love-beach-boys-cofounder-dies-at-85/92339985007/"
+        "headline": "December is stacked: Dune: Part Three, Avengers: Doomsday, a Hunger Games prequel and the Harry Potter reboot",
+        "summary": "December brings Dune: Part Three and Avengers: Doomsday on the 18th, Violent Night 2 on the 4th, the Hunger Games prequel Sunrise on the Reaping on the 29th, and HBO's Harry Potter reboot on Christmas Day — plus the GTA 6 original score on Dec 11.",
+        "source": "Brit Brief",
+        "url": "https://britbrief.co.uk/entertainment/cinema/dune-3-hunger-games-prequel-harry-potter-reboot-due.html"
       }
     ]
   }
