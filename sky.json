@@ -7,69 +7,80 @@
     },
     "flags": {
       "state": "none",
-      "text": "Nothing urgent today — next flag: Thursday night's storms, ~0.34 in of rain overnight.",
+      "text": "Nothing urgent today — next flag: tonight's thunderstorms, ~0.63 in of rain overnight.",
       "nextFlag": {
-        "label": "Thursday night's storms",
+        "label": "Tonight's thunderstorms",
         "targetDate": "2026-12-03",
-        "detail": "~0.34 in rain overnight, thundershowers"
+        "detail": "~0.63 in rain overnight, 90% chance"
       }
     },
     "inbox": {
-      "state": "quiet",
-      "summary": "Quiet — nothing in the inbox needs you.",
-      "detail": "Cyber Week promos (Samsung, Best Buy, HP), Xbox and TikTok notifications, a Depop terms update, and a Google Play Points correction — all skippable. No security alerts, no order or delivery confirmations.",
-      "rows": []
-    },
-    "lookingAhead": {
-      "headline": "Sunny today, then the storms roll in Thu night.",
-      "detail": "Wed mostly sunny 64°/42°, Thu mostly cloudy 62°/55° (thundershowers overnight, ~0.34 in), Fri thunderstorms 70°/60° (~0.59 in), Sat AM clouds/PM sun 72°/59° (showers late), Sun thunderstorms 69°/48° (~1.20 in, severe possible).",
-      "entries": [
+      "state": "signals",
+      "summary": "Two security alerts need a look — the rest is skippable.",
+      "detail": "Google alert (Dec 2, 3 PM): Discord was allowed access to some of his Google Account data. Discord alert (Dec 2, 8:34 PM): a login attempt on billybobman987526 from Birmingham, Alabama. The rest — Chess.com, Best Buy, PlayStation, Malwarebytes promos, TikTok and Depop mail — all skippable. No order or delivery confirmations.",
+      "rows": [
         {
-          "day": "Wed Dec 2",
-          "high": 64,
-          "low": 42,
-          "note": "Mostly sunny, rain 0%"
+          "label": "Google — Security alert: Discord got access to some of your Google Account data",
+          "detail": "Dec 2, 3:00 PM — zaiden33114@gmail.com. If that wasn't you, someone may be accessing your Google data.",
+          "severity": "attention"
         },
         {
+          "label": "Discord — Verify login from new location (Birmingham, AL)",
+          "detail": "Dec 2, 8:34 PM — login attempt on billybobman987526, IP 172.56.39.94. Reset link in the mail if it wasn't you.",
+          "severity": "attention"
+        }
+      ]
+    },
+    "lookingAhead": {
+      "headline": "Mostly cloudy today, then the storms roll in tonight.",
+      "detail": "Thu mostly cloudy 64°/56° (thunderstorms overnight, ~0.63 in), Fri thunderstorms 71°/61° (~0.75 in), Sat cloudy 72°/60° (showers late), Sun thunderstorms 71°/51° (~1.25 in, severe possible), Mon partly cloudy 62°/41°.",
+      "entries": [
+        {
           "day": "Thu Dec 3",
-          "high": 62,
-          "low": 55,
-          "note": "Mostly cloudy, thundershowers overnight, ~0.34 in"
+          "high": 64,
+          "low": 56,
+          "note": "Mostly cloudy, thunderstorms overnight, ~0.63 in"
         },
         {
           "day": "Fri Dec 4",
-          "high": 70,
-          "low": 60,
-          "note": "Thunderstorms, ~0.59 in"
+          "high": 71,
+          "low": 61,
+          "note": "Thunderstorms, ~0.75 in"
         },
         {
           "day": "Sat Dec 5",
           "high": 72,
-          "low": 59,
-          "note": "AM clouds/PM sun, showers late"
+          "low": 60,
+          "note": "Cloudy, showers late"
         },
         {
           "day": "Sun Dec 6",
-          "high": 69,
-          "low": 48,
-          "note": "Thunderstorms, ~1.20 in, severe possible"
+          "high": 71,
+          "low": 51,
+          "note": "Thunderstorms, ~1.25 in, severe possible"
+        },
+        {
+          "day": "Mon Dec 7",
+          "high": 62,
+          "low": 41,
+          "note": "Partly cloudy"
         }
       ]
     },
     "weather": {
       "place": "HAZEL GREEN, AL",
-      "tempNow": 35,
+      "tempNow": 47,
       "condition": "Sunny",
       "high": 64,
-      "low": 42,
+      "low": 56,
       "hourly": [
         {
           "label": "NOW",
-          "temp": 35
+          "temp": 47
         },
         {
           "label": "9 AM",
-          "temp": 45
+          "temp": 53
         },
         {
           "label": "12 PM",
@@ -77,33 +88,33 @@
         },
         {
           "label": "3 PM",
-          "temp": 62
+          "temp": 63
         },
         {
           "label": "6 PM",
-          "temp": 52
+          "temp": 57
         },
         {
           "label": "9 PM",
-          "temp": 46
+          "temp": 58
         }
       ],
-      "rainChanceTodayPct": 0,
-      "rainChanceTonightPct": 10,
-      "tonightCondition": "Partly cloudy"
+      "rainChanceTodayPct": 20,
+      "rainChanceTonightPct": 90,
+      "tonightCondition": "Thunderstorms"
     }
   },
   "clusters": {
     "deepsky": {
       "nodes": [
         {
-          "body": "Partly cloudy — low ~42°. Rain ~10%.",
+          "body": "Thunderstorms — low ~56°. Rain ~90%, ~0.63 in.",
           "id": "tonight",
           "statusDot": "default",
           "title": "Tonight"
         },
         {
-          "body": "Today mostly sunny 64/42. Thu 62/55 with thundershowers overnight, Fri 70/60 thunderstorms, Sat 72/59.",
+          "body": "Today mostly cloudy 64/56, storms overnight. Fri 71/61 thunderstorms, Sat 72/60 cloudy, Sun 71/51 thunderstorms (severe possible).",
           "id": "the-week",
           "statusDot": "default",
           "title": "The Week"
@@ -191,8 +202,8 @@
           "title": "Rainy 75 Price Watch"
         },
         {
-          "badge": "~$758",
-          "body": "~$758 and holding — PS5 $649 + GTA 6 Ultimate $99.99. The audio cart, Rainy 75 and Switch 2 are off the list.",
+          "badge": "~$1,581",
+          "body": "iPhone only now — ~$1,581 with tax (512GB Glacier, $1,499). The PS5 ($649) + GTA 6 Ultimate ($99.99) are off the list as of Dec 2, by Mors's own call.",
           "id": "christmas-list-total",
           "statusDot": "default",
           "title": "Christmas List Total"
@@ -214,7 +225,7 @@
           "title": "Minecraft"
         },
         {
-          "body": "Gilla VR is the new peak — brutal horror monkey-movement game, 'Be the Monster' mode, Backrooms, chainsaw monster. Nightclub Simulator champion ('too good at the game'); Drunken Bar Fight for chair-throwing physics. Four Gilla add-ons bought now: Pickaxe Monster ($11.99), Size Menu ($6.99), CRUSH Monster ($9.99), Cowboy Bundle ($8.99) — $41.00 total.",
+          "body": "Gilla VR is the new peak — brutal horror monkey-movement game, 'Be the Monster' mode, Backrooms, chainsaw monster. Nightclub Simulator champion ('too good at the game'); Drunken Bar Fight for chair-throwing physics. Quest 3 is now the birthday ask (Mar 31): the 3S's tracking is shot from camera damage and the 3 tracks better in his dark room — 512GB $599.99 at Best Buy. Four Gilla add-ons bought now: Pickaxe Monster ($11.99), Size Menu ($6.99), CRUSH Monster ($9.99), Cowboy Bundle ($8.99) — $41.00 total.",
           "id": "vr",
           "statusDot": "default",
           "title": "VR"
@@ -230,8 +241,8 @@
     "money": {
       "nodes": [
         {
-          "badge": "~$758",
-          "body": "~$758 — the PS5 ($649) plus GTA 6 Ultimate ($99.99) on PlayStation Direct. Wishlist, not yet bought. (Audio cart, Rainy 75 and Switch 2 all cut Nov 19.)",
+          "badge": "~$1,581",
+          "body": "~$1,581 — the iPhone 18 Pro Max alone now (512GB Glacier, $1,499 + tax). The PS5 + GTA 6 Ultimate are off the list as of Dec 2. Wishlist, not yet bought. (Audio cart, Rainy 75 and Switch 2 all cut Nov 19.)",
           "id": "christmas-list",
           "statusDot": "default",
           "title": "Christmas List"
@@ -298,9 +309,9 @@
     "time": {
       "nodes": [
         {
-          "badge": "23 days",
+          "badge": "22 days",
           "badgeTone": "cluster",
-          "body": "23 days to Fri Dec 25 — also iPhone 18 Pro Max day.",
+          "body": "22 days to Fri Dec 25 — also iPhone 18 Pro Max day.",
           "countdown": {
             "dateLabel": "Fri Dec 25",
             "targetDate": "2026-12-25"
@@ -310,9 +321,9 @@
           "title": "Christmas"
         },
         {
-          "badge": "119 days",
+          "badge": "118 days",
           "badgeTone": "cluster",
-          "body": "March 31 — 119 days out.",
+          "body": "March 31 — 118 days out. Quest 3 is the birthday ask.",
           "countdown": {
             "dateLabel": "March 31",
             "targetDate": "2027-03-31"
@@ -369,8 +380,8 @@
           "title": "Custom Pfp & Banner Art"
         },
         {
-          "badge": "~$758",
-          "body": "PS5 + iPhone only now — everything else was cut Nov 19. PS5 1TB with disc $649 and GTA 6 Ultimate $99.99 on PlayStation Direct (his total $758); the iPhone 18 Pro Max lands Dec 25.",
+          "badge": "~$1,581",
+          "body": "iPhone only now — PS5 dropped Dec 2 by Mors himself. The iPhone 18 Pro Max lands Dec 25 (512GB Glacier, $1,499 / $1,581.45 with tax).",
           "id": "christmas-list",
           "statusDot": "default",
           "title": "Christmas List"
@@ -387,78 +398,78 @@
   },
   "meta": {
     "schemaVersion": 1,
-    "pourVersion": 18,
-    "pouredAt": "2026-12-02T07:58:00-06:00",
-    "pourLabel": "Poured Wednesday, Dec 2 — morning",
+    "pourVersion": 19,
+    "pouredAt": "2026-12-03T08:02:49-06:00",
+    "pourLabel": "Poured Thursday, Dec 3 — morning",
     "displayDate": {
-      "weekday": "Wednesday",
-      "monthDay": "Dec 2"
+      "weekday": "Thursday",
+      "monthDay": "Dec 3"
     }
   },
   "world": {
     "stories": [
       {
-        "id": "take-two-gta-6-pc-port-dmca-sweep",
+        "id": "gta-6-best-selling-physical-game-2026-us",
         "category": "gaming",
         "categoryLabel": "Gaming",
-        "headline": "Take-Two wipes ~7,800 GTA 6 PC port repos off GitHub in its biggest DMCA sweep yet",
-        "summary": "Eleven DMCA notices took down VIctory and its forks, including Victory-NVIDIA (3,400 repos) — the fan ports built from the leaked Xbox build. GitHub rejected the anti-circumvention claims for lack of evidence but removed the repos on other copyright grounds; plenty of ports are still up.",
-        "source": "Notebookcheck",
-        "url": "https://www.notebookcheck.net/7-800-GitHub-repos-for-GTA-6-PC-ports-vanish-after-largest-Take-Two-DMCA-takedown-yet.1464613.0.html"
+        "headline": "GTA 6 is 2026's best-selling physical game in the US — and there's no disc in the box",
+        "summary": "Circana: after one week on the market, GTA 6 is the best-selling physical game of 2026 in the US, and the biggest physical launch in units and dollars since Zelda: Tears of the Kingdom (2023) — despite the box holding only a download code. Alinea estimates 53M copies and $4.7B in week one.",
+        "source": "GameSpot",
+        "url": "https://www.gamespot.com/articles/despite-being-a-code-in-a-box-gta-6-just-outsold-years-of-physical-games/"
       },
       {
-        "id": "gpt-6-2-astra-zero-energy-cyber-range",
+        "id": "apple-wins-uk-supreme-court-optis-502m",
         "category": "tech",
         "categoryLabel": "Tech",
-        "headline": "OpenAI's GPT-6.2 Astra cracks the UK's hardest cyber test in about 5 hours for ~$50",
-        "summary": "GPT-6.2 Astra solved AISI's 'Zero Energy' cyber range in all 12 runs — fastest in 5h 18m, median cost $168 — while the older GPT-5.6 Sol failed every attempt. AISI says the models meet OpenAI's 'Critical' cyber capability threshold, with heavy caveats: safeguards were off and a router misconfig gave the models a head start.",
-        "source": "UK AI Security Institute",
-        "url": "https://www.aisi.gov.uk/blog/gpt-6-astra-and-gpt-6-2-astra-solve-zero-energy-our-hardest-cyber-range-to-date"
+        "headline": "Apple wins UK Supreme Court appeal, overturning the $502M Optis patent award",
+        "summary": "The Supreme Court ruled the Court of Appeal wrongly relied on an Optis–Google licence when setting the FRAND rate for Apple's 4G patents, and wrongly gave patent holders the top of the FRAND range. The case goes back to the High Court for a fresh rate — no replacement figure set yet.",
+        "source": "Reuters",
+        "url": "https://www.reuters.com/business/retail-consumer/apple-wins-appeal-against-502-million-lump-sum-uk-patent-dispute-with-optis-2026-12-02/"
       },
       {
-        "id": "valve-cancels-steam-next-fest-feb-2027",
+        "id": "playstation-guinness-world-record-561m",
         "category": "gaming",
         "categoryLabel": "Gaming",
-        "headline": "Valve cancels February 2027's Steam Next Fest",
-        "summary": "Valve scrapped the Feb 22–Mar 1 fest, blaming a flood of game, demo and DLC submissions that overwhelmed its review process (review times hit 12 days as AI-made games flood Steam — 41.2% of this year's releases disclose AI use). No replacement event; the next fest is targeted for June 2027.",
-        "source": "Polygon",
-        "url": "https://www.polygon.com/valve-cancels-steam-next-fest/"
+        "headline": "PlayStation books a Guinness World Record as the best-selling home console brand ever",
+        "summary": "Guinness certified PlayStation at 561.47M home consoles sold as of September 2026 — PS2 still the single best-seller at 160M, PS5 at 100M and counting (GTA 6 surge not yet in the count). The award landed Dec 3, the 32nd anniversary of the first PlayStation's Japan launch.",
+        "source": "Tech4Gamers",
+        "url": "https://tech4gamers.com/playstation-books-guinness-world-record/"
       },
       {
-        "id": "xbox-game-pass-december-outer-worlds-2",
+        "id": "state-of-decay-3-early-access-mar-2027",
         "category": "gaming",
         "categoryLabel": "Gaming",
-        "headline": "Xbox Game Pass December wave: The Outer Worlds 2 hits Premium today",
-        "summary": "The Outer Worlds 2, Crashout Crew and inKonbini join Game Pass Premium today; The Outlast Trials and Hela are already live. Schedule I lands Dec 10, Doki Doki Literature Club Plus! Dec 15 — Microsoft's last Coming Soon drop of 2026.",
-        "source": "Xbox Wire",
-        "url": "https://news.xbox.com/en-us/2026/12/01/xbox-game-pass-december-2026-wave-1/"
+        "headline": "State of Decay 3 hits early access March 2, 2027 — on PC first",
+        "summary": "Undead Labs found a new publisher (Secret Mode) after Xbox divested the studio, and the zombie sequel enters Steam Early Access + Xbox PC Game Preview on March 2, 2027. PS5 and Xbox Series X/S get the full release later; Game Pass timing still unannounced.",
+        "source": "GameSpot",
+        "url": "https://www.gamespot.com/articles/state-of-decay-3-launches-in-early-access-this-march-but-ps5-players-will-have-to-wait/"
       },
       {
-        "id": "eu-bans-ai-nudification-apps",
-        "category": "world",
-        "categoryLabel": "World",
-        "headline": "EU ban on AI 'nudification' apps takes effect today",
-        "summary": "From Dec 2, AI systems that generate non-consensual intimate images — 'nudification' apps — and AI child sexual abuse material are banned across the EU, with fines up to €35M or 7% of global turnover. The Commission also pressed Google Play, the App Store, Google Search and Meta over the apps' availability.",
-        "source": "European Commission",
-        "url": "https://digital-strategy.ec.europa.eu/en/news/eu-ban-ai-nudification-apps-starts-apply"
-      },
-      {
-        "id": "gta-6-album-aria-number-one",
+        "id": "greensboro-police-gta-6-crime-calls-down",
         "category": "culture",
         "categoryLabel": "Culture",
-        "headline": "GTA 6: The Album debuts at No. 1 on Australia's ARIA chart",
-        "summary": "The 34-track soundtrack is the first from the GTA series to chart in Australia, topping both the Albums and Vinyl charts — the first soundtrack to top the ARIA Albums Chart in 2026. 'Flower In A Hurricane' (Justice, Tame Impala, SZA, King Gizzard) jumped from #17 to #5 on the singles chart.",
-        "source": "ARIA",
-        "url": "https://www.aria.com.au/charts/news/gta-vi-steals-the-top-spot"
+        "headline": "Greensboro police: robbery calls fell 50% after GTA 6 launched — 'awfully suspicious'",
+        "summary": "Greensboro PD (North Carolina) posted that calls for service dropped the week after GTA 6's Nov 19 launch: robbery −50%, fights −50%, auto theft −33%, vandalism −25%, vehicle burglary −6%. They can't confirm the game caused it — and thanked players for staying home doing Lucia's chores and fixing up Jason's house instead.",
+        "source": "Dexerto",
+        "url": "https://www.dexerto.com/gta/police-say-robbery-calls-fell-50-after-gta-6-launch-3433402/"
       },
       {
-        "id": "ps5-150-more-than-launch",
-        "category": "gaming",
-        "categoryLabel": "Gaming",
-        "headline": "A PS5 costs $150 more than launch day — and the Series X is up $300",
-        "summary": "Six years after launch, the disc PS5 lists at $649.99 (+$150) and the Series X at $799.99 (+$300); the Series S is $499.99 (+$200). A PS5 plus GTA 6 Standard ($79.99) now runs $729.98. Analysts expect console prices to stay high until at least 2028.",
-        "source": "Ultragamerz",
-        "url": "https://www.ultragamerz.com/console-prices-december-2026-ps5-xbox-more-than-launch/"
+        "id": "meta-instagram-unlabeled-ai-content-reach",
+        "category": "tech",
+        "categoryLabel": "Tech",
+        "headline": "Instagram and Facebook will stop recommending unlabeled realistic AI content",
+        "summary": "From Dec 2, Meta makes unlabeled realistic AI photos, video and audio ineligible for recommendations on Instagram and Facebook — creators get notified and can restore reach by adding the AI label or requesting review. Repeat offenders can lose recommendation eligibility across their whole profile. Facebook's 'AI creator' label becomes 'AI-generated Page'.",
+        "source": "MediaNama",
+        "url": "https://www.medianama.com/2026/12/223-meta-limit-unlabelled-ai-content-instagram-facebook/"
+      },
+      {
+        "id": "neuralink-fda-approval-link-pivotal-trial",
+        "category": "tech",
+        "categoryLabel": "Tech",
+        "headline": "Neuralink wins FDA approval for LINK, the first pivotal US brain-implant trial",
+        "summary": "The FDA cleared Neuralink to launch the LINK pivotal study — the first pivotal trial for an implantable brain-computer interface in the US — testing whether ALS patients can control devices by thought. About 30+ people have implants so far; enrollment for US adults with ALS is open. (Announced Nov 25; approval covers the study, not selling the implant.)",
+        "source": "Engadget",
+        "url": "https://www.engadget.com/2329008/neuralink-receives-fda-approval-for-brain-implant-trial-in-als-patients/"
       }
     ]
   }
