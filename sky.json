@@ -1,120 +1,115 @@
 {
   "brief": {
     "calendar": {
+      "entries": [],
       "state": "clear",
-      "summary": "Nothing on the calendar — clear day, do what you want with it.",
-      "entries": []
+      "summary": "Nothing on the calendar — clear day, do what you want with it."
     },
     "flags": {
-      "state": "none",
-      "text": "Nothing urgent today — next flag: tonight's thunderstorms, ~0.63 in of rain overnight.",
       "nextFlag": {
-        "label": "Tonight's thunderstorms",
-        "targetDate": "2026-12-03",
-        "detail": "~0.63 in rain overnight, 90% chance"
-      }
+        "detail": "~1.36 in rain, severe possible",
+        "label": "Sunday's severe thunderstorms",
+        "targetDate": "2026-12-06"
+      },
+      "state": "none",
+      "text": "Nothing urgent today — next flag: Sunday's severe thunderstorms, ~1.36 in of rain."
     },
     "inbox": {
-      "state": "signals",
-      "summary": "Two security alerts need a look — the rest is skippable.",
-      "detail": "Google alert (Dec 2, 3 PM): Discord was allowed access to some of his Google Account data. Discord alert (Dec 2, 8:34 PM): a login attempt on billybobman987526 from Birmingham, Alabama. The rest — Chess.com, Best Buy, PlayStation, Malwarebytes promos, TikTok and Depop mail — all skippable. No order or delivery confirmations.",
+      "detail": "Meta Horizon Store receipt (Dec 3, 11:19 PM): Shiesty: Grand Theft Animals Bundle, $16.19. The rest — Best Buy (x2), Samsung, TikTok, Canva and Chess.com promos — all skippable. No new security alerts.",
       "rows": [
         {
-          "label": "Google — Security alert: Discord got access to some of your Google Account data",
-          "detail": "Dec 2, 3:00 PM — zaiden33114@gmail.com. If that wasn't you, someone may be accessing your Google data.",
-          "severity": "attention"
-        },
-        {
-          "label": "Discord — Verify login from new location (Birmingham, AL)",
-          "detail": "Dec 2, 8:34 PM — login attempt on billybobman987526, IP 172.56.39.94. Reset link in the mail if it wasn't you.",
-          "severity": "attention"
+          "detail": "Dec 3, 11:19 PM — $14.99 + $1.20 tax = $16.19, Visa ending 7002.",
+          "label": "Meta Horizon — Your Meta Horizon Store receipt: Shiesty: Grand Theft Animals Bundle",
+          "severity": "info"
         }
-      ]
+      ],
+      "state": "signals",
+      "summary": "One order confirmation — the rest is skippable."
     },
     "lookingAhead": {
-      "headline": "Mostly cloudy today, then the storms roll in tonight.",
-      "detail": "Thu mostly cloudy 64°/56° (thunderstorms overnight, ~0.63 in), Fri thunderstorms 71°/61° (~0.75 in), Sat cloudy 72°/60° (showers late), Sun thunderstorms 71°/51° (~1.25 in, severe possible), Mon partly cloudy 62°/41°.",
+      "detail": "Fri rain/thunder 70°/61° (~0.54 in), Sat cloudy 74°/60°, Sun thunderstorms 71°/51° (~1.36 in, severe possible), Mon partly cloudy 59°/35°, Tue partly cloudy 59°/38°.",
       "entries": [
         {
-          "day": "Thu Dec 3",
-          "high": 64,
-          "low": 56,
-          "note": "Mostly cloudy, thunderstorms overnight, ~0.63 in"
-        },
-        {
           "day": "Fri Dec 4",
-          "high": 71,
+          "high": 70,
           "low": 61,
-          "note": "Thunderstorms, ~0.75 in"
+          "note": "Rain/thunder, ~0.54 in"
         },
         {
           "day": "Sat Dec 5",
-          "high": 72,
+          "high": 74,
           "low": 60,
-          "note": "Cloudy, showers late"
+          "note": "Cloudy"
         },
         {
           "day": "Sun Dec 6",
           "high": 71,
           "low": 51,
-          "note": "Thunderstorms, ~1.25 in, severe possible"
+          "note": "Thunderstorms, ~1.36 in, severe possible"
         },
         {
           "day": "Mon Dec 7",
-          "high": 62,
-          "low": 41,
+          "high": 59,
+          "low": 35,
+          "note": "Partly cloudy"
+        },
+        {
+          "day": "Tue Dec 8",
+          "high": 59,
+          "low": 38,
           "note": "Partly cloudy"
         }
-      ]
+      ],
+      "headline": "Rain and thunder today, then a breather Saturday before the big storms Sunday."
     },
     "weather": {
-      "place": "HAZEL GREEN, AL",
-      "tempNow": 47,
-      "condition": "Sunny",
-      "high": 64,
-      "low": 56,
+      "condition": "Rain",
+      "high": 70,
       "hourly": [
         {
           "label": "NOW",
-          "temp": 47
+          "temp": 64
         },
         {
           "label": "9 AM",
-          "temp": 53
+          "temp": 66
         },
         {
           "label": "12 PM",
-          "temp": 60
+          "temp": 68
         },
         {
           "label": "3 PM",
-          "temp": 63
+          "temp": 70
         },
         {
           "label": "6 PM",
-          "temp": 57
+          "temp": 68
         },
         {
           "label": "9 PM",
-          "temp": 58
+          "temp": 65
         }
       ],
-      "rainChanceTodayPct": 20,
-      "rainChanceTonightPct": 90,
-      "tonightCondition": "Thunderstorms"
+      "low": 61,
+      "place": "HAZEL GREEN, AL",
+      "rainChanceTodayPct": 100,
+      "rainChanceTonightPct": 70,
+      "tempNow": 64,
+      "tonightCondition": "Thundershowers Early"
     }
   },
   "clusters": {
     "deepsky": {
       "nodes": [
         {
-          "body": "Thunderstorms — low ~56°. Rain ~90%, ~0.63 in.",
+          "body": "Thundershowers early — low ~61°. Rain ~70%.",
           "id": "tonight",
           "statusDot": "default",
           "title": "Tonight"
         },
         {
-          "body": "Today mostly cloudy 64/56, storms overnight. Fri 71/61 thunderstorms, Sat 72/60 cloudy, Sun 71/51 thunderstorms (severe possible).",
+          "body": "Today rain/thunder 70/61, Sat 74/60 cloudy, Sun 71/51 thunderstorms (severe possible), Mon 59/35 partly cloudy.",
           "id": "the-week",
           "statusDot": "default",
           "title": "The Week"
@@ -225,7 +220,7 @@
           "title": "Minecraft"
         },
         {
-          "body": "Gilla VR is the new peak — brutal horror monkey-movement game, 'Be the Monster' mode, Backrooms, chainsaw monster. Nightclub Simulator champion ('too good at the game'); Drunken Bar Fight for chair-throwing physics. Quest 3 is now the birthday ask (Mar 31): the 3S's tracking is shot from camera damage and the 3 tracks better in his dark room — 512GB $599.99 at Best Buy. Four Gilla add-ons bought now: Pickaxe Monster ($11.99), Size Menu ($6.99), CRUSH Monster ($9.99), Cowboy Bundle ($8.99) — $41.00 total.",
+          "body": "Gilla VR is the new peak — brutal horror monkey-movement game, 'Be the Monster' mode, Backrooms, chainsaw monster. Nightclub Simulator champion ('too good at the game'); Drunken Bar Fight for chair-throwing physics. Quest 3 is now the birthday ask (Mar 31): the 3S's tracking is shot from camera damage and the 3 tracks better in his dark room — 512GB $599.99 at Best Buy. Four Gilla add-ons bought now: Pickaxe Monster ($11.99), Size Menu ($6.99), CRUSH Monster ($9.99), Cowboy Bundle ($8.99) — $41.00 total. Plus the Shiesty: Grand Theft Animals Bundle bought Dec 3 ($14.99 + tax, $16.19) — he plays Shiesty.",
           "id": "vr",
           "statusDot": "default",
           "title": "VR"
@@ -309,9 +304,9 @@
     "time": {
       "nodes": [
         {
-          "badge": "22 days",
+          "badge": "21 days",
           "badgeTone": "cluster",
-          "body": "22 days to Fri Dec 25 — also iPhone 18 Pro Max day.",
+          "body": "21 days to Fri Dec 25 — also iPhone 18 Pro Max day.",
           "countdown": {
             "dateLabel": "Fri Dec 25",
             "targetDate": "2026-12-25"
@@ -321,9 +316,9 @@
           "title": "Christmas"
         },
         {
-          "badge": "118 days",
+          "badge": "117 days",
           "badgeTone": "cluster",
-          "body": "March 31 — 118 days out. Quest 3 is the birthday ask.",
+          "body": "March 31 — 117 days out. Quest 3 is the birthday ask.",
           "countdown": {
             "dateLabel": "March 31",
             "targetDate": "2027-03-31"
@@ -397,79 +392,79 @@
     }
   },
   "meta": {
-    "schemaVersion": 1,
-    "pourVersion": 19,
-    "pouredAt": "2026-12-03T08:02:49-06:00",
-    "pourLabel": "Poured Thursday, Dec 3 — morning",
     "displayDate": {
-      "weekday": "Thursday",
-      "monthDay": "Dec 3"
-    }
+      "monthDay": "Dec 4",
+      "weekday": "Friday"
+    },
+    "pourLabel": "Poured Friday, Dec 4 — morning",
+    "pourVersion": 20,
+    "pouredAt": "2026-12-04T07:58:57-06:00",
+    "schemaVersion": 1
   },
   "world": {
     "stories": [
       {
-        "id": "gta-6-best-selling-physical-game-2026-us",
         "category": "gaming",
         "categoryLabel": "Gaming",
-        "headline": "GTA 6 is 2026's best-selling physical game in the US — and there's no disc in the box",
-        "summary": "Circana: after one week on the market, GTA 6 is the best-selling physical game of 2026 in the US, and the biggest physical launch in units and dollars since Zelda: Tears of the Kingdom (2023) — despite the box holding only a download code. Alinea estimates 53M copies and $4.7B in week one.",
-        "source": "GameSpot",
-        "url": "https://www.gamespot.com/articles/despite-being-a-code-in-a-box-gta-6-just-outsold-years-of-physical-games/"
+        "headline": "Take-Two's own takedown notices all but confirm GTA 6 is coming to PC",
+        "id": "taketwo-takedowns-confirm-gta-6-pc",
+        "source": "Notebookcheck",
+        "summary": "Take-Two's DMCA takedowns wiped ~7,850 GitHub repos hosting unofficial GTA 6 PC ports on Dec 1 — and the notices describe the ports as racing to beat \"Take-Two's commercial release,\" the first time an official PC version has been acknowledged. No date yet, but it's coming.",
+        "url": "https://www.notebookcheck.net/Take-Two-s-own-takedown-notices-all-but-confirm-GTA-VI-is-coming-to-PC.1467195.0.html"
       },
       {
-        "id": "apple-wins-uk-supreme-court-optis-502m",
-        "category": "tech",
-        "categoryLabel": "Tech",
-        "headline": "Apple wins UK Supreme Court appeal, overturning the $502M Optis patent award",
-        "summary": "The Supreme Court ruled the Court of Appeal wrongly relied on an Optis–Google licence when setting the FRAND rate for Apple's 4G patents, and wrongly gave patent holders the top of the FRAND range. The case goes back to the High Court for a fresh rate — no replacement figure set yet.",
-        "source": "Reuters",
-        "url": "https://www.reuters.com/business/retail-consumer/apple-wins-appeal-against-502-million-lump-sum-uk-patent-dispute-with-optis-2026-12-02/"
-      },
-      {
-        "id": "playstation-guinness-world-record-561m",
         "category": "gaming",
         "categoryLabel": "Gaming",
-        "headline": "PlayStation books a Guinness World Record as the best-selling home console brand ever",
-        "summary": "Guinness certified PlayStation at 561.47M home consoles sold as of September 2026 — PS2 still the single best-seller at 160M, PS5 at 100M and counting (GTA 6 surge not yet in the count). The award landed Dec 3, the 32nd anniversary of the first PlayStation's Japan launch.",
-        "source": "Tech4Gamers",
-        "url": "https://tech4gamers.com/playstation-books-guinness-world-record/"
+        "headline": "Dispatch Season 2 is officially happening",
+        "id": "dispatch-season-2-confirmed",
+        "source": "Gematsu",
+        "summary": "AdHoc Studio confirmed a second season of the superhero workplace comedy at its one-year anniversary event, with Aaron Paul returning as Robert Robertson III. Your Season 1 choices carry over. Early stages, no date yet; the original has sold 5M+ copies, mobile version lands Dec 9.",
+        "url": "https://www.gematsu.com/2026/12/dispatch-season-2-announced"
       },
       {
-        "id": "state-of-decay-3-early-access-mar-2027",
         "category": "gaming",
         "categoryLabel": "Gaming",
-        "headline": "State of Decay 3 hits early access March 2, 2027 — on PC first",
-        "summary": "Undead Labs found a new publisher (Secret Mode) after Xbox divested the studio, and the zombie sequel enters Steam Early Access + Xbox PC Game Preview on March 2, 2027. PS5 and Xbox Series X/S get the full release later; Game Pass timing still unannounced.",
-        "source": "GameSpot",
-        "url": "https://www.gamespot.com/articles/state-of-decay-3-launches-in-early-access-this-march-but-ps5-players-will-have-to-wait/"
+        "headline": "Xbox acquires Methodical Games to lead the next Halo",
+        "id": "xbox-acquires-methodical-games-halo",
+        "source": "Game Developer",
+        "summary": "Activision and Xbox bought the North Carolina studio — veterans from Epic, Respawn and Infinity Ward, founded 2022, never shipped a game — to develop the next flagship Halo. Halo Studios keeps supporting current titles. Very early stages, no news expected at next week's HaloFest.",
+        "url": "https://www.gamedeveloper.com/business/activision-acquires-methodical-games-to-develop-next-halo-title"
       },
       {
-        "id": "greensboro-police-gta-6-crime-calls-down",
-        "category": "culture",
-        "categoryLabel": "Culture",
-        "headline": "Greensboro police: robbery calls fell 50% after GTA 6 launched — 'awfully suspicious'",
-        "summary": "Greensboro PD (North Carolina) posted that calls for service dropped the week after GTA 6's Nov 19 launch: robbery −50%, fights −50%, auto theft −33%, vandalism −25%, vehicle burglary −6%. They can't confirm the game caused it — and thanked players for staying home doing Lucia's chores and fixing up Jason's house instead.",
-        "source": "Dexerto",
-        "url": "https://www.dexerto.com/gta/police-say-robbery-calls-fell-50-after-gta-6-launch-3433402/"
+        "category": "gaming",
+        "categoryLabel": "Gaming",
+        "headline": "Valve cancels February 2027 Steam Next Fest",
+        "id": "valve-cancels-steam-next-fest-feb-2027",
+        "source": "TweakTown",
+        "summary": "Too many games: Valve cancelled the Feb 2027 Next Fest (was Feb 22–Mar 1) because a flood of submissions jammed its review process — build reviews were taking up to 12 business days vs the usual 3–5. No replacement; next fest targeted June 14–21, 2027.",
+        "url": "https://www.tweaktown.com/news/115023/valve-cancels-steam-next-fest-due-to-overwhelming-number-of-game-submissions/index.html"
       },
       {
-        "id": "meta-instagram-unlabeled-ai-content-reach",
         "category": "tech",
         "categoryLabel": "Tech",
-        "headline": "Instagram and Facebook will stop recommending unlabeled realistic AI content",
-        "summary": "From Dec 2, Meta makes unlabeled realistic AI photos, video and audio ineligible for recommendations on Instagram and Facebook — creators get notified and can restore reach by adding the AI label or requesting review. Repeat offenders can lose recommendation eligibility across their whole profile. Facebook's 'AI creator' label becomes 'AI-generated Page'.",
-        "source": "MediaNama",
-        "url": "https://www.medianama.com/2026/12/223-meta-limit-unlabelled-ai-content-instagram-facebook/"
+        "headline": "The RAM crisis will push phone and PC prices up for two more years, IDC warns",
+        "id": "idc-ram-crisis-phone-pc-prices-2027",
+        "source": "The Register",
+        "summary": "AI data centers have locked up about half the world's DRAM/NAND capacity. IDC forecasts smartphone shipments below 1B in 2027 (first time since 2012), average phone price up to $682, every major brand raising prices 10–30%, and PC prices up 15.7% in 2027. No relief before the second half of 2028.",
+        "url": "https://www.theregister.com/personal-tech/2026/12/03/pc-and-phone-buyers-face-another-two-years-of-memory-misery/5314342"
       },
       {
-        "id": "neuralink-fda-approval-link-pivotal-trial",
         "category": "tech",
         "categoryLabel": "Tech",
-        "headline": "Neuralink wins FDA approval for LINK, the first pivotal US brain-implant trial",
-        "summary": "The FDA cleared Neuralink to launch the LINK pivotal study — the first pivotal trial for an implantable brain-computer interface in the US — testing whether ALS patients can control devices by thought. About 30+ people have implants so far; enrollment for US adults with ALS is open. (Announced Nov 25; approval covers the study, not selling the implant.)",
-        "source": "Engadget",
-        "url": "https://www.engadget.com/2329008/neuralink-receives-fda-approval-for-brain-implant-trial-in-als-patients/"
+        "headline": "Bitcoin crashes to $51,085 as crypto market falls below $2 trillion",
+        "id": "bitcoin-crashes-below-2-trillion",
+        "source": "Reuters, via Kitco",
+        "summary": "Bitcoin fell nearly 14% on Dec 3 — its lowest since September 2024 and biggest one-day drop since the FTX collapse — after US tech firms and security agencies urged an urgent move to post-quantum cryptography. Ether fell ~9% to $1,508; ~$200B wiped off the crypto market in 24 hours.",
+        "url": "https://www.kitco.com/news/off-the-wire/2026-12-03/crypto-market-value-plunges-below-2-trillion-after-big-tech-encryption"
+      },
+      {
+        "category": "world",
+        "categoryLabel": "World",
+        "headline": "Houthis kill Syria's navy commander in Saudi base strike; 5 dead at Russia's nuclear center",
+        "id": "houthi-strike-syria-navy-commander",
+        "source": "Just Security",
+        "summary": "Yemen's Iran-aligned Houthis struck a military base in Saudi Arabia, killing Syria's navy commander and three other Syrian officers. Meanwhile five staff died in a fire at Russia's Federal Nuclear Center in Sarov, and the Kremlin read out a bogus transcript of a fake Burnham–Macron call.",
+        "url": "https://www.justsecurity.org/166927/early-edition-december-4-2026/"
       }
     ]
   }
