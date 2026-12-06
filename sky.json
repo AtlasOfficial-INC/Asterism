@@ -7,114 +7,109 @@
     },
     "flags": {
       "state": "none",
-      "text": "Nothing urgent today — next flag: Sunday's severe thunderstorms, ~1.60 in of rain.",
+      "text": "Storm day — heavy rain all day, ~3 in expected. Next flag: the cold snap Monday, 57° / 37°.",
       "nextFlag": {
-        "label": "Sunday's severe thunderstorms",
-        "targetDate": "2026-12-06",
-        "detail": "~1.60 in rain, severe likely"
+        "label": "Monday's cold snap",
+        "targetDate": "2026-12-07",
+        "detail": "57° / 37°, AM clouds/PM sun"
       }
     },
     "inbox": {
       "state": "signals",
-      "summary": "One order confirmation, plus a Google Play notice — the rest is skippable.",
-      "detail": "Meta Horizon Store receipt (Dec 4, 4:03 PM): GILLA: SKEWER Monster, $10.79. Google Play: purchase verification changes coming — biometrics become the default. The rest — Fireflies, Blizzard, Best Buy, HoYoverse, Samsung, Malwarebytes, TikTok (x2) and Canva — all skippable. No new security alerts.",
+      "summary": "Nothing that needs you — just a Cash App terms update.",
+      "detail": "Cash App updated its Terms of Service and Cardholder Agreements (Dec 5, 9:40 PM). The rest — Best Buy (x2), PlayStation, Microsoft Store, TikTok (x2), AudioPen, Patreon, Fireflies — all skippable. No security alerts, no orders.",
       "rows": [
         {
-          "label": "Meta Horizon — Your Meta Horizon Store receipt: GILLA: SKEWER Monster",
-          "detail": "Dec 4, 4:03 PM — $9.99 + $0.80 tax = $10.79, Visa ending 7002.",
-          "severity": "info"
-        },
-        {
-          "label": "Google Play — Upcoming changes to Google Play purchase verification",
-          "detail": "Dec 5, 1:09 AM — biometrics (face/fingerprint) become the default for purchase verification.",
+          "label": "Cash App — We've updated the Cash App Terms of Service and Cardholder Agreements",
+          "detail": "Dec 5, 9:40 PM — updates to the Terms of Service and Cardholder Agreements, including the Arbitration Agreements.",
           "severity": "info"
         }
       ]
     },
     "lookingAhead": {
-      "headline": "Foggy start, cloudy and warm — then the big storms hit Sunday.",
-      "detail": "Sat cloudy 72°/61°, Sun thunderstorms 71°/51° (~1.60 in, severe likely), Mon AM clouds/PM sun 55°/33°, Tue mostly sunny 59°/38°, Wed PM showers 55°/37°.",
+      "headline": "Storm day — heavy rain all day, then a sharp cold snap Monday.",
+      "detail": "Sun thunderstorms 70°/57° (~3.0 in), Mon AM clouds/PM sun 57°/37°, Tue mostly sunny 57°/36°, Wed light drizzle possible 51°/45°, Thu overcast 55°/38°.",
       "entries": [
         {
-          "day": "Sat Dec 5",
-          "high": 72,
-          "low": 61,
-          "note": "Cloudy, AM drizzle; thundershowers late"
-        },
-        {
           "day": "Sun Dec 6",
-          "high": 71,
-          "low": 51,
-          "note": "Thunderstorms, ~1.60 in, severe likely"
+          "high": 70,
+          "low": 57,
+          "note": "Thunderstorms, ~3.0 in of rain"
         },
         {
           "day": "Mon Dec 7",
-          "high": 55,
-          "low": 33,
+          "high": 57,
+          "low": 37,
           "note": "AM clouds/PM sun"
         },
         {
           "day": "Tue Dec 8",
-          "high": 59,
-          "low": 38,
+          "high": 57,
+          "low": 36,
           "note": "Mostly sunny"
         },
         {
           "day": "Wed Dec 9",
+          "high": 51,
+          "low": 45,
+          "note": "Light drizzle possible"
+        },
+        {
+          "day": "Thu Dec 10",
           "high": 55,
-          "low": 37,
-          "note": "PM showers"
+          "low": 38,
+          "note": "Overcast"
         }
       ]
     },
     "weather": {
       "place": "HAZEL GREEN, AL",
-      "tempNow": 65,
-      "condition": "Fog",
-      "high": 72,
-      "low": 61,
+      "tempNow": 67,
+      "condition": "Overcast",
+      "high": 70,
+      "low": 57,
       "hourly": [
         {
           "label": "NOW",
-          "temp": 65
-        },
-        {
-          "label": "9 AM",
           "temp": 67
         },
         {
+          "label": "9 AM",
+          "temp": 68
+        },
+        {
           "label": "12 PM",
-          "temp": 71
+          "temp": 68
         },
         {
           "label": "3 PM",
-          "temp": 72
+          "temp": 69
         },
         {
           "label": "6 PM",
-          "temp": 65
+          "temp": 64
         },
         {
           "label": "9 PM",
           "temp": 63
         }
       ],
-      "rainChanceTodayPct": 30,
-      "rainChanceTonightPct": 80,
-      "tonightCondition": "Thundershowers Late"
+      "rainChanceTodayPct": 100,
+      "rainChanceTonightPct": 20,
+      "tonightCondition": "Rain easing, cloudy"
     }
   },
   "clusters": {
     "deepsky": {
       "nodes": [
         {
-          "body": "Thundershowers late — low ~61°. Rain ~80%.",
+          "body": "Heavy rain most of the day, easing tonight — low ~57°.",
           "id": "tonight",
           "statusDot": "default",
           "title": "Tonight"
         },
         {
-          "body": "Today cloudy 72/61, Sun 71/51 thunderstorms (severe likely, ~1.60 in), Mon 55/33 AM clouds/PM sun, Tue 59/38 mostly sunny.",
+          "body": "Today thunderstorms 70/57 (~3.0 in), Mon 57/37 AM clouds/PM sun, Tue 57/36 mostly sunny, Wed 51/45 drizzle possible.",
           "id": "the-week",
           "statusDot": "default",
           "title": "The Week"
@@ -309,9 +304,9 @@
     "time": {
       "nodes": [
         {
-          "badge": "20 days",
+          "badge": "19 days",
           "badgeTone": "cluster",
-          "body": "20 days to Fri Dec 25 — also iPhone 18 Pro Max day.",
+          "body": "19 days to Fri Dec 25 — also iPhone 18 Pro Max day.",
           "countdown": {
             "dateLabel": "Fri Dec 25",
             "targetDate": "2026-12-25"
@@ -321,9 +316,9 @@
           "title": "Christmas"
         },
         {
-          "badge": "116 days",
+          "badge": "115 days",
           "badgeTone": "cluster",
-          "body": "March 31 — 116 days out. Quest 3 is the birthday ask.",
+          "body": "March 31 — 115 days out. Quest 3 is the birthday ask.",
           "countdown": {
             "dateLabel": "March 31",
             "targetDate": "2027-03-31"
@@ -398,69 +393,69 @@
   },
   "meta": {
     "displayDate": {
-      "weekday": "Saturday",
-      "monthDay": "Dec 5"
+      "weekday": "Sunday",
+      "monthDay": "Dec 6"
     },
-    "pourLabel": "Poured Saturday, Dec 5 — morning",
-    "pourVersion": 21,
-    "pouredAt": "2026-12-05T07:53:09-06:00",
+    "pourLabel": "Poured Sunday, Dec 6 — morning",
+    "pourVersion": 22,
+    "pouredAt": "2026-12-06T07:49:43-06:00",
     "schemaVersion": 1
   },
   "world": {
     "stories": [
       {
-        "id": "gta-6-brian-15000-lines-stephen-root",
+        "id": "game-awards-2026-gta-6-witcher-4",
         "category": "gaming",
         "categoryLabel": "Gaming",
-        "headline": "GTA 6's Brian recorded 15,000 lines of dialogue",
-        "summary": "Stephen Root, who voices Brian Heder — Jason's drug-runner landlord in the Keys — told NBC's TODAY he recorded 15,000 lines of ADR for the role, covering every way a scene can play out: phone calls, bar drinks, blow-offs. He hasn't played the game yet, though a copy is sitting at home.",
-        "source": "FandomWire",
-        "url": "https://fandomwire.com/gta-6-stephen-root-15000-lines-dialogue-brian/"
+        "headline": "The Game Awards land Thursday — GTA 6 leads with 8 noms, Witcher 4 returns",
+        "summary": "The show airs Dec 10 from the Peacock Theater, pre-show 7:30 PM ET. GTA 6 leads with eight nominations including Game of the Year, a new look at The Witcher 4 is confirmed, and there's a live GTA 6 music performance. Fan voting closes Dec 9.",
+        "source": "FPSGen",
+        "url": "https://fpsgen.com/news/the-game-awards-2026-date-time-nominees"
       },
       {
-        "id": "witcher-4-teased-game-awards-dec-10",
+        "id": "gta-6-player-drain-sensor-tower",
         "category": "gaming",
         "categoryLabel": "Gaming",
-        "headline": "The Witcher 4 teased for The Game Awards next week",
-        "summary": "Geoff Keighley posted a clockwork-mechanism clip telling Witcher fans to watch The Game Awards on Dec 10, and CD Projekt Red answered with a GIF of Ciri opening her eyes — all but confirming a new look at The Witcher 4. Still targeting a 2028 launch on PC, PS5 and Xbox Series X|S.",
-        "source": "Polygon",
-        "url": "https://www.polygon.com/the-witcher-4-news-the-game-awards-2026/"
+        "headline": "GTA 6 drained other games' players — Call of Duty down 56% on PlayStation",
+        "summary": "Sensor Tower compared the 11 days before and after GTA VI's launch: other console games lost 38% of their players to it, Call of Duty fell 56% on PlayStation, while Red Dead Redemption 2 doubled on Steam.",
+        "source": "Six Star Games",
+        "url": "https://sixstargames.com/news/"
       },
       {
-        "id": "marvels-iron-man-first-trailer-2027",
-        "category": "gaming",
-        "categoryLabel": "Gaming",
-        "headline": "Marvel's Iron Man takes flight in first trailer, lands 2027",
-        "summary": "EA Motive finally showed its Iron Man game: a three-minute trailer of Tony Stark suiting up and flying over Chicago (not New York), fighting on a SHIELD Helicarrier, with Iron Monger, Madame Masque and a figure that looks a lot like Ultron. 2027 release on PS5, Xbox Series X|S and PC; a full Direct streams Jan 20.",
-        "source": "GameSpot",
-        "url": "https://www.gamespot.com/articles/marvel-iron-man-trailer/"
-      },
-      {
-        "id": "gemini-4-neon-search-ai-mode",
+        "id": "ai-models-found-crypto-weaknesses",
         "category": "tech",
         "categoryLabel": "Tech",
-        "headline": "Google puts Gemini 4 Neon inside Search AI Mode — for paying subscribers only",
-        "summary": "Gemini 4 Neon is now a selectable model in Google Search's AI Mode for AI Pro and Ultra subscribers, pitched for tougher multi-step questions with direct answers and fresh web links. Free users stay on Hydrogen; pick it from the \"+\" button. Neon launched last month and sits between Hydrogen and Carbon.",
-        "source": "9to5Google",
-        "url": "https://9to5google.com/2026/12/04/gemini-4-neon-now-available-for-ai-mode-in-google-search/"
+        "headline": "Anthropic and OpenAI say their models found weaknesses in internet cryptography",
+        "summary": "In a joint Dec 5 statement, the two labs said researchers testing unreleased frontier models independently found mathematical weaknesses in some of the cryptography the internet depends on. They reported it to the US government, say there's no immediate public risk, and won't disclose methods or timing.",
+        "source": "State of Surveillance",
+        "url": "https://stateofsurveillance.org/news/daily-surveillance-briefing-december-6-2026/"
       },
       {
-        "id": "openai-revenue-stalls-below-target",
+        "id": "nvidia-delays-filing-material-weaknesses",
         "category": "tech",
         "categoryLabel": "Tech",
-        "headline": "OpenAI revenue stalls ~20% below internal target, AI stocks sell off",
-        "summary": "OpenAI ended November at ~$50B in annualized revenue — flat for two months and nearly 20% below its internal Q4 target — after a muted debut for GPT-6.2, the WSJ reports. Nasdaq 100 futures fell ~2%, CoreWeave and Oracle slid, and the miss throws a wrench in OpenAI's IPO plans for 2027.",
-        "source": "Morningstar, via WSJ",
-        "url": "https://www.morningstar.com/news/marketwatch/20261204227/nvidia-oracle-and-other-ai-stocks-fall-as-new-questions-emerge-about-openais-finances"
+        "headline": "Nvidia delays quarterly filing for the first time in 20 years",
+        "summary": "Nvidia filed a late-filing notice Dec 4, disclosing material weaknesses in its internal control over financial reporting, including failures by senior executives to disclose conflicts of interest — its first delayed quarterly report in two decades.",
+        "source": "InsightEx",
+        "url": "https://www.insightex.si/news/daily-brief-6-december-2026"
       },
       {
-        "id": "woolworths-data-breach-14-million",
+        "id": "doordash-ai-breach",
         "category": "world",
         "categoryLabel": "World",
-        "headline": "Woolworths data breach hits up to 14 million Australians",
-        "summary": "Australia's biggest supermarket chain says cybercriminals got into a customer database holding ~14M member and customer records — names, birth dates, addresses, emails, phone numbers and Everyday Rewards card numbers. No credit card info, bank details or passwords; the Everyday Rewards app/website is restricted while they investigate.",
+        "headline": "DoorDash discloses AI-powered breach — customer contact data taken",
+        "summary": "Attackers used automated AI tools to probe DoorDash's systems Oct 22–Nov 25 and access names, email addresses, phone numbers and delivery addresses. No passwords, payment card info or full bank details were taken, and affected users are being notified.",
         "source": "BleepingComputer",
-        "url": "https://www.bleepingcomputer.com/news/security/woolworths-discloses-data-breach-affecting-14-million-australians/"
+        "url": "https://www.bleepingcomputer.com/news/security/doordash-discloses-data-breach-caused-by-ai-powered-cyberattack/"
+      },
+      {
+        "id": "kojima-gta-6-ps5-pro",
+        "category": "culture",
+        "categoryLabel": "Culture",
+        "headline": "Kojima unboxes a custom GTA 6 PS5 Pro from Rockstar",
+        "summary": "Rockstar sent Hideo Kojima a palm-print GTA VI PS5 Pro with two controllers and the game. Reports put the run at about 100 consoles — and none of them are for sale.",
+        "source": "Six Star Games",
+        "url": "https://sixstargames.com/news/"
       }
     ]
   }
