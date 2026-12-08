@@ -7,109 +7,121 @@
     },
     "flags": {
       "state": "none",
-      "text": "Storm day — heavy rain all day, ~3 in expected. Next flag: the cold snap Monday, 57° / 37°.",
+      "text": "Cold snap is here — lows in the low 30s through Friday (Fri low 31°). Rain returns Sunday. Next flag: Christmas, 17 days out.",
       "nextFlag": {
-        "label": "Monday's cold snap",
-        "targetDate": "2026-12-07",
-        "detail": "57° / 37°, AM clouds/PM sun"
+        "label": "Christmas / iPhone day",
+        "targetDate": "2026-12-25",
+        "detail": "17 days out"
       }
     },
     "inbox": {
       "state": "signals",
-      "summary": "Nothing that needs you — just a Cash App terms update.",
-      "detail": "Cash App updated its Terms of Service and Cardholder Agreements (Dec 5, 9:40 PM). The rest — Best Buy (x2), PlayStation, Microsoft Store, TikTok (x2), AudioPen, Patreon, Fireflies — all skippable. No security alerts, no orders.",
+      "summary": "Nothing that needs you — just a Flackle ticket closing out.",
+      "detail": "Flackle ticket #240 is now Completed — Simon unblocked your email (Dec 7, 1:19 PM), so signups work again. The rest — Best Buy (x2), Blizzard 2026 newsletter, TikTok (x2), Depop, Malwarebytes — all skippable. No security alerts, no orders.",
       "rows": [
         {
-          "label": "Cash App — We've updated the Cash App Terms of Service and Cardholder Agreements",
-          "detail": "Dec 5, 9:40 PM — updates to the Terms of Service and Cardholder Agreements, including the Arbitration Agreements.",
+          "label": "Flackle — Ticket #240 Completed",
+          "detail": "Dec 7, 1:19 PM — Simon unblocked your email; the wrong-DOB issue is resolved.",
           "severity": "info"
         }
       ]
     },
     "lookingAhead": {
-      "headline": "Storm day — heavy rain all day, then a sharp cold snap Monday.",
-      "detail": "Sun thunderstorms 70°/57° (~3.0 in), Mon AM clouds/PM sun 57°/37°, Tue mostly sunny 57°/36°, Wed light drizzle possible 51°/45°, Thu overcast 55°/38°.",
+      "headline": "Cold snap is here — dry today, lows in the 30s all week.",
+      "detail": "Tue overcast 54°/32° dry, Wed light drizzle 53°/40° (25% rain), Thu light drizzle 50°/38° (17%), Fri sunny 49°/31°, Sat overcast 55°/37°, Sun rain 55°/44° (68%), Mon rain 60°/43° (68%).",
       "entries": [
         {
-          "day": "Sun Dec 6",
-          "high": 70,
-          "low": 57,
-          "note": "Thunderstorms, ~3.0 in of rain"
-        },
-        {
-          "day": "Mon Dec 7",
-          "high": 57,
-          "low": 37,
-          "note": "AM clouds/PM sun"
-        },
-        {
           "day": "Tue Dec 8",
-          "high": 57,
-          "low": 36,
-          "note": "Mostly sunny"
+          "high": 54,
+          "low": 32,
+          "note": "Overcast, dry"
         },
         {
           "day": "Wed Dec 9",
-          "high": 51,
-          "low": 45,
-          "note": "Light drizzle possible"
+          "high": 53,
+          "low": 40,
+          "note": "Light drizzle, 25% rain"
         },
         {
           "day": "Thu Dec 10",
-          "high": 55,
+          "high": 50,
           "low": 38,
+          "note": "Light drizzle, 17% rain"
+        },
+        {
+          "day": "Fri Dec 11",
+          "high": 49,
+          "low": 31,
+          "note": "Sunny"
+        },
+        {
+          "day": "Sat Dec 12",
+          "high": 55,
+          "low": 37,
           "note": "Overcast"
+        },
+        {
+          "day": "Sun Dec 13",
+          "high": 55,
+          "low": 44,
+          "note": "Rain, 68%"
+        },
+        {
+          "day": "Mon Dec 14",
+          "high": 60,
+          "low": 43,
+          "note": "Rain, 68%"
         }
       ]
     },
     "weather": {
       "place": "HAZEL GREEN, AL",
-      "tempNow": 67,
-      "condition": "Overcast",
-      "high": 70,
-      "low": 57,
+      "tempNow": 35,
+      "condition": "Clear",
+      "high": 54,
+      "low": 32,
       "hourly": [
         {
           "label": "NOW",
-          "temp": 67
+          "temp": 35
         },
         {
           "label": "9 AM",
-          "temp": 68
+          "temp": 40
         },
         {
           "label": "12 PM",
-          "temp": 68
+          "temp": 51
         },
         {
           "label": "3 PM",
-          "temp": 69
+          "temp": 54
         },
         {
           "label": "6 PM",
-          "temp": 64
+          "temp": 47
         },
         {
           "label": "9 PM",
-          "temp": 63
+          "temp": 45
         }
       ],
-      "rainChanceTodayPct": 100,
-      "rainChanceTonightPct": 20,
-      "tonightCondition": "Rain easing, cloudy"
+      "rainChanceTodayPct": 0,
+      "rainChanceTonightPct": 0,
+      "tonightCondition": "Clear and cold"
     }
   },
   "clusters": {
     "deepsky": {
       "nodes": [
         {
-          "body": "Heavy rain most of the day, easing tonight — low ~57°.",
+          "body": "Clear and cold tonight — low ~32°.",
           "id": "tonight",
           "statusDot": "default",
           "title": "Tonight"
         },
         {
-          "body": "Today thunderstorms 70/57 (~3.0 in), Mon 57/37 AM clouds/PM sun, Tue 57/36 mostly sunny, Wed 51/45 drizzle possible.",
+          "body": "Today overcast 54/32 dry, Wed 53/40 light drizzle, Thu 50/38 light drizzle, Fri 49/31 sunny, Sat 55/37 overcast, Sun 55/44 rain.",
           "id": "the-week",
           "statusDot": "default",
           "title": "The Week"
@@ -304,9 +316,9 @@
     "time": {
       "nodes": [
         {
-          "badge": "19 days",
+          "badge": "17 days",
           "badgeTone": "cluster",
-          "body": "19 days to Fri Dec 25 — also iPhone 18 Pro Max day.",
+          "body": "17 days to Fri Dec 25 — also iPhone 18 Pro Max day.",
           "countdown": {
             "dateLabel": "Fri Dec 25",
             "targetDate": "2026-12-25"
@@ -316,9 +328,9 @@
           "title": "Christmas"
         },
         {
-          "badge": "115 days",
+          "badge": "113 days",
           "badgeTone": "cluster",
-          "body": "March 31 — 115 days out. Quest 3 is the birthday ask.",
+          "body": "March 31 — 113 days out. Quest 3 is the birthday ask.",
           "countdown": {
             "dateLabel": "March 31",
             "targetDate": "2027-03-31"
@@ -393,69 +405,69 @@
   },
   "meta": {
     "displayDate": {
-      "weekday": "Sunday",
-      "monthDay": "Dec 6"
+      "weekday": "Tuesday",
+      "monthDay": "Dec 8"
     },
-    "pourLabel": "Poured Sunday, Dec 6 — morning",
-    "pourVersion": 22,
-    "pouredAt": "2026-12-06T07:49:43-06:00",
+    "pourLabel": "Poured Tuesday, Dec 8 — morning",
+    "pourVersion": 23,
+    "pouredAt": "2026-12-08T08:05:00-06:00",
     "schemaVersion": 1
   },
   "world": {
     "stories": [
       {
-        "id": "game-awards-2026-gta-6-witcher-4",
+        "id": "gta6-5-billion",
         "category": "gaming",
         "categoryLabel": "Gaming",
-        "headline": "The Game Awards land Thursday — GTA 6 leads with 8 noms, Witcher 4 returns",
-        "summary": "The show airs Dec 10 from the Peacock Theater, pre-show 7:30 PM ET. GTA 6 leads with eight nominations including Game of the Year, a new look at The Witcher 4 is confirmed, and there's a live GTA 6 music performance. Fan voting closes Dec 9.",
-        "source": "FPSGen",
-        "url": "https://fpsgen.com/news/the-game-awards-2026-date-time-nominees"
+        "headline": "GTA 6 passes $5 billion in revenue — 76.3% of it from PS5",
+        "summary": "Alinea Analytics estimates the game crossed $5B in under three weeks, with roughly three of every four dollars coming from PlayStation 5.",
+        "source": "TalkEsport",
+        "url": "https://www.talkesport.com/gta-6/gta-6-revenue-5-billion-alinea-ps5-xbox/"
       },
       {
-        "id": "gta-6-player-drain-sensor-tower",
+        "id": "portal2-matchmaking-off",
         "category": "gaming",
         "categoryLabel": "Gaming",
-        "headline": "GTA 6 drained other games' players — Call of Duty down 56% on PlayStation",
-        "summary": "Sensor Tower compared the 11 days before and after GTA VI's launch: other console games lost 38% of their players to it, Call of Duty fell 56% on PlayStation, while Red Dead Redemption 2 doubled on Steam.",
-        "source": "Six Star Games",
-        "url": "https://sixstargames.com/news/"
+        "headline": "Valve disables Portal 2 online matchmaking after Source code leak",
+        "summary": "A Steam update ships \"security fixes\" and removes Find a Partner Online amid fears of an RCE flaw in leaked Source engine code. Valve hasn't confirmed the link.",
+        "source": "TechProlonged",
+        "url": "https://techprolonged.com/2026/12/valve-turns-off-portal-2-co-op-matchmaking-over-hacking-fears/"
       },
       {
-        "id": "ai-models-found-crypto-weaknesses",
-        "category": "tech",
-        "categoryLabel": "Tech",
-        "headline": "Anthropic and OpenAI say their models found weaknesses in internet cryptography",
-        "summary": "In a joint Dec 5 statement, the two labs said researchers testing unreleased frontier models independently found mathematical weaknesses in some of the cryptography the internet depends on. They reported it to the US government, say there's no immediate public risk, and won't disclose methods or timing.",
-        "source": "State of Surveillance",
-        "url": "https://stateofsurveillance.org/news/daily-surveillance-briefing-december-6-2026/"
-      },
-      {
-        "id": "nvidia-delays-filing-material-weaknesses",
-        "category": "tech",
-        "categoryLabel": "Tech",
-        "headline": "Nvidia delays quarterly filing for the first time in 20 years",
-        "summary": "Nvidia filed a late-filing notice Dec 4, disclosing material weaknesses in its internal control over financial reporting, including failures by senior executives to disclose conflicts of interest — its first delayed quarterly report in two decades.",
-        "source": "InsightEx",
-        "url": "https://www.insightex.si/news/daily-brief-6-december-2026"
-      },
-      {
-        "id": "doordash-ai-breach",
-        "category": "world",
-        "categoryLabel": "World",
-        "headline": "DoorDash discloses AI-powered breach — customer contact data taken",
-        "summary": "Attackers used automated AI tools to probe DoorDash's systems Oct 22–Nov 25 and access names, email addresses, phone numbers and delivery addresses. No passwords, payment card info or full bank details were taken, and affected users are being notified.",
-        "source": "BleepingComputer",
-        "url": "https://www.bleepingcomputer.com/news/security/doordash-discloses-data-breach-caused-by-ai-powered-cyberattack/"
-      },
-      {
-        "id": "kojima-gta-6-ps5-pro",
+        "id": "beyond-spider-verse-trailer",
         "category": "culture",
         "categoryLabel": "Culture",
-        "headline": "Kojima unboxes a custom GTA 6 PS5 Pro from Rockstar",
-        "summary": "Rockstar sent Hideo Kojima a palm-print GTA VI PS5 Pro with two controllers and the game. Reports put the run at about 100 consoles — and none of them are for sale.",
-        "source": "Six Star Games",
-        "url": "https://sixstargames.com/news/"
+        "headline": "Spider-Man: Beyond the Spider-Verse gets its first full trailer — Miles vs. Miles, in theaters June 18, 2027",
+        "summary": "Sony put the full trailer online Dec 7: Miles is stuck on Earth-42, hunted by Miguel's Spider Society, face to face with the Prowler.",
+        "source": "FanFest",
+        "url": "https://fanfest.com/spider-man-beyond-spider-verse-december-7-trailer/"
+      },
+      {
+        "id": "blizzcon-2028",
+        "category": "gaming",
+        "categoryLabel": "Gaming",
+        "headline": "BlizzCon skips 2027, returns to Anaheim Nov 18–19, 2028",
+        "summary": "Blizzard confirmed no convention next year, with a Blizzard Showcase in the first half of 2027 instead. Diablo 5 is still slated for 2029.",
+        "source": "GameSpot",
+        "url": "https://www.gamespot.com/articles/blizzcon-will-skip-2027-but-franchise-showcases-will-return/"
+      },
+      {
+        "id": "tesla-spacex-merger-off",
+        "category": "tech",
+        "categoryLabel": "Tech",
+        "headline": "Tesla and SpaceX end merger talks over valuation",
+        "summary": "The two Musk companies have called off talks on a merger, ending speculation about a combined giant.",
+        "source": "The Golem Fury",
+        "url": "https://golemfury.com/news/2026-12-08-news-digest/"
+      },
+      {
+        "id": "arkheron-shutdown",
+        "category": "gaming",
+        "categoryLabel": "Gaming",
+        "headline": "Arkheron, the $80M arena brawler, shuts down 35 days after launch",
+        "summary": "Bonfire Studios' debut, six years in the making, is closing by year's end just weeks after early access — pedigree and funding weren't enough.",
+        "source": "RecapFeed",
+        "url": "https://recapfeed.com/today/"
       }
     ]
   }
