@@ -7,121 +7,126 @@
     },
     "flags": {
       "state": "none",
-      "text": "Cold snap is here — lows in the low 30s through Friday (Fri low 31°). Rain returns Sunday. Next flag: Christmas, 17 days out.",
+      "text": "Cold snap continues — lows in the 20s–30s through Friday (Thu night 27°, Fri night 29°). Rain today, then back Sunday. Next flag: Christmas, 16 days out.",
       "nextFlag": {
         "label": "Christmas / iPhone day",
         "targetDate": "2026-12-25",
-        "detail": "17 days out"
+        "detail": "16 days out"
       }
     },
     "inbox": {
       "state": "signals",
-      "summary": "Nothing that needs you — just a Flackle ticket closing out.",
-      "detail": "Flackle ticket #240 is now Completed — Simon unblocked your email (Dec 7, 1:19 PM), so signups work again. The rest — Best Buy (x2), Blizzard 2026 newsletter, TikTok (x2), Depop, Malwarebytes — all skippable. No security alerts, no orders.",
+      "summary": "Nothing that needs you — just a Spotify login notice and a Google sign-in note.",
+      "detail": "Spotify flagged a new login Dec 8, 10:17 AM EST (United States) — likely you, just the usual notice. Google noted you shared account data with Gleam on sign-in with Google (Dec 8, 7:29 PM) — low-stakes, no action. The rest — Blizzard, Twitch Recap, Samsung, Xbox, Battle.net, Best Buy (x2), TikTok (x2), Canva — all skippable. No security alerts, no orders.",
       "rows": [
         {
-          "label": "Flackle — Ticket #240 Completed",
-          "detail": "Dec 7, 1:19 PM — Simon unblocked your email; the wrong-DOB issue is resolved.",
+          "label": "Spotify — New login notice",
+          "detail": "Dec 8, 10:17 AM EST, United States — likely you.",
+          "severity": "info"
+        },
+        {
+          "label": "Google — Shared data with Gleam",
+          "detail": "Dec 8, 7:29 PM — sign-in with Google; low-stakes.",
           "severity": "info"
         }
       ]
     },
     "lookingAhead": {
-      "headline": "Cold snap is here — dry today, lows in the 30s all week.",
-      "detail": "Tue overcast 54°/32° dry, Wed light drizzle 53°/40° (25% rain), Thu light drizzle 50°/38° (17%), Fri sunny 49°/31°, Sat overcast 55°/37°, Sun rain 55°/44° (68%), Mon rain 60°/43° (68%).",
+      "headline": "Rain today — then a cold, dry stretch with lows in the 20s.",
+      "detail": "Wed light rain 52°/31° (60% rain), Thu mostly sunny then rain showers after 2pm 52°/27° (25%), Fri sunny 49°/29°, Sat mostly sunny 56°/40°, Sun rain showers 58°/46° (80%), Mon chance rain showers 58°/32° (53%), Tue mostly sunny 49°/26°.",
       "entries": [
         {
-          "day": "Tue Dec 8",
-          "high": 54,
-          "low": 32,
-          "note": "Overcast, dry"
-        },
-        {
           "day": "Wed Dec 9",
-          "high": 53,
-          "low": 40,
-          "note": "Light drizzle, 25% rain"
+          "high": 52,
+          "low": 31,
+          "note": "Light rain, 60%"
         },
         {
           "day": "Thu Dec 10",
-          "high": 50,
-          "low": 38,
-          "note": "Light drizzle, 17% rain"
+          "high": 52,
+          "low": 27,
+          "note": "Mostly sunny, rain showers after 2pm (25%)"
         },
         {
           "day": "Fri Dec 11",
           "high": 49,
-          "low": 31,
+          "low": 29,
           "note": "Sunny"
         },
         {
           "day": "Sat Dec 12",
-          "high": 55,
-          "low": 37,
-          "note": "Overcast"
+          "high": 56,
+          "low": 40,
+          "note": "Mostly sunny"
         },
         {
           "day": "Sun Dec 13",
-          "high": 55,
-          "low": 44,
-          "note": "Rain, 68%"
+          "high": 58,
+          "low": 46,
+          "note": "Rain showers, 80%"
         },
         {
           "day": "Mon Dec 14",
-          "high": 60,
-          "low": 43,
-          "note": "Rain, 68%"
+          "high": 58,
+          "low": 32,
+          "note": "Chance rain showers, 53%"
+        },
+        {
+          "day": "Tue Dec 15",
+          "high": 49,
+          "low": 26,
+          "note": "Mostly sunny"
         }
       ]
     },
     "weather": {
       "place": "HAZEL GREEN, AL",
-      "tempNow": 35,
-      "condition": "Clear",
-      "high": 54,
-      "low": 32,
+      "tempNow": 43,
+      "condition": "Light Rain Likely",
+      "high": 52,
+      "low": 31,
       "hourly": [
         {
           "label": "NOW",
-          "temp": 35
+          "temp": 43
         },
         {
           "label": "9 AM",
-          "temp": 40
+          "temp": 46
         },
         {
           "label": "12 PM",
-          "temp": 51
+          "temp": 50
         },
         {
           "label": "3 PM",
-          "temp": 54
+          "temp": 52
         },
         {
           "label": "6 PM",
-          "temp": 47
+          "temp": 49
         },
         {
           "label": "9 PM",
-          "temp": 45
+          "temp": 41
         }
       ],
-      "rainChanceTodayPct": 0,
-      "rainChanceTonightPct": 0,
-      "tonightCondition": "Clear and cold"
+      "rainChanceTodayPct": 60,
+      "rainChanceTonightPct": 4,
+      "tonightCondition": "Patchy fog, partly cloudy"
     }
   },
   "clusters": {
     "deepsky": {
       "nodes": [
         {
-          "body": "Clear and cold tonight — low ~32°.",
+          "body": "Light rain today, patchy fog tonight — low ~31°.",
           "id": "tonight",
           "statusDot": "default",
           "title": "Tonight"
         },
         {
-          "body": "Today overcast 54/32 dry, Wed 53/40 light drizzle, Thu 50/38 light drizzle, Fri 49/31 sunny, Sat 55/37 overcast, Sun 55/44 rain.",
+          "body": "Today light rain 52/31, Thu 52/27 rain showers after 2pm, Fri 49/29 sunny, Sat 56/40 mostly sunny, Sun 58/46 rain.",
           "id": "the-week",
           "statusDot": "default",
           "title": "The Week"
@@ -316,9 +321,9 @@
     "time": {
       "nodes": [
         {
-          "badge": "17 days",
+          "badge": "16 days",
           "badgeTone": "cluster",
-          "body": "17 days to Fri Dec 25 — also iPhone 18 Pro Max day.",
+          "body": "16 days to Fri Dec 25 — also iPhone 18 Pro Max day.",
           "countdown": {
             "dateLabel": "Fri Dec 25",
             "targetDate": "2026-12-25"
@@ -328,9 +333,9 @@
           "title": "Christmas"
         },
         {
-          "badge": "113 days",
+          "badge": "112 days",
           "badgeTone": "cluster",
-          "body": "March 31 — 113 days out. Quest 3 is the birthday ask.",
+          "body": "March 31 — 112 days out. Quest 3 is the birthday ask.",
           "countdown": {
             "dateLabel": "March 31",
             "targetDate": "2027-03-31"
@@ -405,69 +410,69 @@
   },
   "meta": {
     "displayDate": {
-      "weekday": "Tuesday",
-      "monthDay": "Dec 8"
+      "weekday": "Wednesday",
+      "monthDay": "Dec 9"
     },
-    "pourLabel": "Poured Tuesday, Dec 8 — morning",
-    "pourVersion": 23,
-    "pouredAt": "2026-12-08T08:05:00-06:00",
+    "pourLabel": "Poured Wednesday, Dec 9 — morning",
+    "pourVersion": 24,
+    "pouredAt": "2026-12-09T08:00:00-06:00",
     "schemaVersion": 1
   },
   "world": {
     "stories": [
       {
-        "id": "gta6-5-billion",
+        "id": "sony-ps-discs-2027",
         "category": "gaming",
         "categoryLabel": "Gaming",
-        "headline": "GTA 6 passes $5 billion in revenue — 76.3% of it from PS5",
-        "summary": "Alinea Analytics estimates the game crossed $5B in under three weeks, with roughly three of every four dollars coming from PlayStation 5.",
-        "source": "TalkEsport",
-        "url": "https://www.talkesport.com/gta-6/gta-6-revenue-5-billion-alinea-ps5-xbox/"
+        "headline": "Sony gives publishers until December 2027 for PlayStation discs",
+        "summary": "Physical game disc orders close Dec 1, 2027, with production ending in early 2028 — Sony looks locked into an all-digital future.",
+        "source": "IGN, via piewpiew",
+        "url": "https://piewpiew.se/news/2026-12-09-news-sweep/"
       },
       {
-        "id": "portal2-matchmaking-off",
-        "category": "gaming",
-        "categoryLabel": "Gaming",
-        "headline": "Valve disables Portal 2 online matchmaking after Source code leak",
-        "summary": "A Steam update ships \"security fixes\" and removes Find a Partner Online amid fears of an RCE flaw in leaked Source engine code. Valve hasn't confirmed the link.",
-        "source": "TechProlonged",
-        "url": "https://techprolonged.com/2026/12/valve-turns-off-portal-2-co-op-matchmaking-over-hacking-fears/"
-      },
-      {
-        "id": "beyond-spider-verse-trailer",
-        "category": "culture",
-        "categoryLabel": "Culture",
-        "headline": "Spider-Man: Beyond the Spider-Verse gets its first full trailer — Miles vs. Miles, in theaters June 18, 2027",
-        "summary": "Sony put the full trailer online Dec 7: Miles is stuck on Earth-42, hunted by Miguel's Spider Society, face to face with the Prowler.",
-        "source": "FanFest",
-        "url": "https://fanfest.com/spider-man-beyond-spider-verse-december-7-trailer/"
-      },
-      {
-        "id": "blizzcon-2028",
-        "category": "gaming",
-        "categoryLabel": "Gaming",
-        "headline": "BlizzCon skips 2027, returns to Anaheim Nov 18–19, 2028",
-        "summary": "Blizzard confirmed no convention next year, with a Blizzard Showcase in the first half of 2027 instead. Diablo 5 is still slated for 2029.",
-        "source": "GameSpot",
-        "url": "https://www.gamespot.com/articles/blizzcon-will-skip-2027-but-franchise-showcases-will-return/"
-      },
-      {
-        "id": "tesla-spacex-merger-off",
+        "id": "nvidia-megaspeed-charges",
         "category": "tech",
         "categoryLabel": "Tech",
-        "headline": "Tesla and SpaceX end merger talks over valuation",
-        "summary": "The two Musk companies have called off talks on a merger, ending speculation about a combined giant.",
-        "source": "The Golem Fury",
-        "url": "https://golemfury.com/news/2026-12-08-news-digest/"
+        "headline": "DOJ charges 3 men over $2.5B in Nvidia servers diverted to China",
+        "summary": "US prosecutors say Nvidia B200 and H200 servers were diverted to Megaspeed for China — the defendants and charges, compared.",
+        "source": "Ultragamerz",
+        "url": "https://www.ultragamerz.com/category/technology/"
       },
       {
-        "id": "arkheron-shutdown",
+        "id": "nyt-sues-spacex-grok",
+        "category": "tech",
+        "categoryLabel": "Tech",
+        "headline": "NYT sues SpaceX over Grok copying breaking news",
+        "summary": "The Times alleges Grok was built to lift breaking news in real time and reconstruct articles to keep readers on X.",
+        "source": "Ars Technica, via piewpiew",
+        "url": "https://piewpiew.se/news/2026-12-09-news-sweep/"
+      },
+      {
+        "id": "stranger-than-heaven-gold",
         "category": "gaming",
         "categoryLabel": "Gaming",
-        "headline": "Arkheron, the $80M arena brawler, shuts down 35 days after launch",
-        "summary": "Bonfire Studios' debut, six years in the making, is closing by year's end just weeks after early access — pedigree and funding weren't enough.",
-        "source": "RecapFeed",
-        "url": "https://recapfeed.com/today/"
+        "headline": "STRANGER THAN HEAVEN goes gold — January 15, Game Pass day one",
+        "summary": "SEGA and RGG Studio lock in Jan 15, 2027 on PS5, Xbox and PC, with Game Pass day one — the three editions compared.",
+        "source": "Ultragamerz",
+        "url": "https://www.ultragamerz.com/category/technology/"
+      },
+      {
+        "id": "spider-verse-trailer-records",
+        "category": "culture",
+        "categoryLabel": "Culture",
+        "headline": "Spider-Verse finale trailer broke animation records with 272 million views in 24 hours",
+        "summary": "The Beyond the Spider-Verse trailer set a new animation record in its first day.",
+        "source": "dijitaliyidir",
+        "url": "https://en.dijitaliyidir.com/podcast/dijitaliyidirde-bugun-9-aralik-2026-carsamba/"
+      },
+      {
+        "id": "riyadh-kingdom-tower-strike",
+        "category": "world",
+        "categoryLabel": "World",
+        "headline": "Houthi attack strikes Kingdom Tower in Riyadh, injuring 13",
+        "summary": "Saudi authorities confirmed an aerial attack struck the base of the 99-storey landmark in the capital overnight.",
+        "source": "Just Security",
+        "url": "https://www.justsecurity.org/177705/early-edition-december-9-2026/"
       }
     ]
   }
