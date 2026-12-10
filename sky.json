@@ -7,126 +7,115 @@
     },
     "flags": {
       "state": "none",
-      "text": "Cold snap continues — lows in the 20s–30s through Friday (Thu night 27°, Fri night 29°). Rain today, then back Sunday. Next flag: Christmas, 16 days out.",
+      "text": "Nothing urgent today — showers this afternoon, rain again Sun–Mon. Next flag: Christmas, 15 days out.",
       "nextFlag": {
         "label": "Christmas / iPhone day",
         "targetDate": "2026-12-25",
-        "detail": "16 days out"
+        "detail": "15 days out"
       }
     },
     "inbox": {
-      "state": "signals",
-      "summary": "Nothing that needs you — just a Spotify login notice and a Google sign-in note.",
-      "detail": "Spotify flagged a new login Dec 8, 10:17 AM EST (United States) — likely you, just the usual notice. Google noted you shared account data with Gleam on sign-in with Google (Dec 8, 7:29 PM) — low-stakes, no action. The rest — Blizzard, Twitch Recap, Samsung, Xbox, Battle.net, Best Buy (x2), TikTok (x2), Canva — all skippable. No security alerts, no orders.",
-      "rows": [
-        {
-          "label": "Spotify — New login notice",
-          "detail": "Dec 8, 10:17 AM EST, United States — likely you.",
-          "severity": "info"
-        },
-        {
-          "label": "Google — Shared data with Gleam",
-          "detail": "Dec 8, 7:29 PM — sign-in with Google; low-stakes.",
-          "severity": "info"
-        }
-      ]
+      "state": "quiet",
+      "summary": "Couldn't check the inbox this morning — Gmail is disconnected again and needs reconnecting, so nothing's verified yet.",
+      "detail": "Gmail reported not connected at 07:48 CST; no mail was read. Reconnect to resume the daily inbox check.",
+      "rows": []
     },
     "lookingAhead": {
-      "headline": "Rain today — then a cold, dry stretch with lows in the 20s.",
-      "detail": "Wed light rain 52°/31° (60% rain), Thu mostly sunny then rain showers after 2pm 52°/27° (25%), Fri sunny 49°/29°, Sat mostly sunny 56°/40°, Sun rain showers 58°/46° (80%), Mon chance rain showers 58°/32° (53%), Tue mostly sunny 49°/26°.",
+      "headline": "Showers today, sunny Friday — then rain returns Sunday.",
+      "detail": "Thu Dec 10 PM showers 53°/31° (30%), Fri Dec 11 sunny 54°/33° (10%), Sat Dec 12 mostly cloudy 59°/46° (10%), Sun Dec 13 PM rain 59°/53° (70%), Mon Dec 14 showers 58°/30° (70%), Tue Dec 15 partly cloudy 44°/27° (10%), Wed Dec 16 sunny 51°/34° (10%).",
       "entries": [
         {
-          "day": "Wed Dec 9",
-          "high": 52,
-          "low": 31,
-          "note": "Light rain, 60%"
-        },
-        {
           "day": "Thu Dec 10",
-          "high": 52,
-          "low": 27,
-          "note": "Mostly sunny, rain showers after 2pm (25%)"
+          "high": 53,
+          "low": 31,
+          "note": "PM showers, 30%"
         },
         {
           "day": "Fri Dec 11",
-          "high": 49,
-          "low": 29,
+          "high": 54,
+          "low": 33,
           "note": "Sunny"
         },
         {
           "day": "Sat Dec 12",
-          "high": 56,
-          "low": 40,
-          "note": "Mostly sunny"
+          "high": 59,
+          "low": 46,
+          "note": "Mostly cloudy"
         },
         {
           "day": "Sun Dec 13",
-          "high": 58,
-          "low": 46,
-          "note": "Rain showers, 80%"
+          "high": 59,
+          "low": 53,
+          "note": "PM rain, 70%"
         },
         {
           "day": "Mon Dec 14",
           "high": 58,
-          "low": 32,
-          "note": "Chance rain showers, 53%"
+          "low": 30,
+          "note": "Showers, 70%"
         },
         {
           "day": "Tue Dec 15",
-          "high": 49,
-          "low": 26,
-          "note": "Mostly sunny"
+          "high": 44,
+          "low": 27,
+          "note": "Partly cloudy"
+        },
+        {
+          "day": "Wed Dec 16",
+          "high": 51,
+          "low": 34,
+          "note": "Sunny"
         }
       ]
     },
     "weather": {
       "place": "HAZEL GREEN, AL",
-      "tempNow": 43,
-      "condition": "Light Rain Likely",
-      "high": 52,
+      "tempNow": 40,
+      "condition": "Cloudy",
+      "high": 53,
       "low": 31,
       "hourly": [
         {
           "label": "NOW",
-          "temp": 43
+          "temp": 40
         },
         {
           "label": "9 AM",
-          "temp": 46
+          "temp": 44
         },
         {
           "label": "12 PM",
-          "temp": 50
+          "temp": 51
         },
         {
           "label": "3 PM",
-          "temp": 52
+          "temp": 51
         },
         {
           "label": "6 PM",
-          "temp": 49
+          "temp": 45
         },
         {
           "label": "9 PM",
-          "temp": 41
+          "temp": 43
         }
       ],
-      "rainChanceTodayPct": 60,
-      "rainChanceTonightPct": 4,
-      "tonightCondition": "Patchy fog, partly cloudy"
+      "rainChanceTodayPct": 30,
+      "rainChanceTonightPct": 40,
+      "tonightCondition": "Showers early"
     }
   },
   "clusters": {
     "deepsky": {
       "nodes": [
         {
-          "body": "Light rain today, patchy fog tonight — low ~31°.",
+          "body": "PM showers today, showers early tonight — low ~31°.",
           "id": "tonight",
           "statusDot": "default",
           "title": "Tonight"
         },
         {
-          "body": "Today light rain 52/31, Thu 52/27 rain showers after 2pm, Fri 49/29 sunny, Sat 56/40 mostly sunny, Sun 58/46 rain.",
+          "body": "Today PM showers 53/31, Fri 54/33 sunny, Sat 59/46 mostly cloudy, Sun 59/53 rain, Mon 58/30 showers.",
           "id": "the-week",
           "statusDot": "default",
           "title": "The Week"
@@ -321,9 +310,9 @@
     "time": {
       "nodes": [
         {
-          "badge": "16 days",
+          "badge": "15 days",
           "badgeTone": "cluster",
-          "body": "16 days to Fri Dec 25 — also iPhone 18 Pro Max day.",
+          "body": "15 days to Fri Dec 25 — also iPhone 18 Pro Max day.",
           "countdown": {
             "dateLabel": "Fri Dec 25",
             "targetDate": "2026-12-25"
@@ -333,9 +322,9 @@
           "title": "Christmas"
         },
         {
-          "badge": "112 days",
+          "badge": "111 days",
           "badgeTone": "cluster",
-          "body": "March 31 — 112 days out. Quest 3 is the birthday ask.",
+          "body": "March 31 — 111 days out. Quest 3 is the birthday ask.",
           "countdown": {
             "dateLabel": "March 31",
             "targetDate": "2027-03-31"
@@ -409,70 +398,79 @@
     }
   },
   "meta": {
+    "schemaVersion": 1,
+    "pourVersion": 25,
+    "pouredAt": "2026-12-10T07:55:00-06:00",
+    "pourLabel": "Poured Thursday, Dec 10 — morning",
     "displayDate": {
-      "weekday": "Wednesday",
-      "monthDay": "Dec 9"
-    },
-    "pourLabel": "Poured Wednesday, Dec 9 — morning",
-    "pourVersion": 24,
-    "pouredAt": "2026-12-09T08:00:00-06:00",
-    "schemaVersion": 1
+      "weekday": "Thursday",
+      "monthDay": "Dec 10"
+    }
   },
   "world": {
     "stories": [
       {
-        "id": "sony-ps-discs-2027",
+        "id": "twin-peaks-game",
         "category": "gaming",
         "categoryLabel": "Gaming",
-        "headline": "Sony gives publishers until December 2027 for PlayStation discs",
-        "summary": "Physical game disc orders close Dec 1, 2027, with production ending in early 2028 — Sony looks locked into an all-digital future.",
-        "source": "IGN, via piewpiew",
-        "url": "https://piewpiew.se/news/2026-12-09-news-sweep/"
+        "headline": "An officially licensed Twin Peaks video game is in development for PC, PS5, Xbox, and Switch 2",
+        "summary": "The David Lynch / Mark Frost classic is coming back as a game, made with the Lynch estate's assistance and endorsed by Frost.",
+        "source": "CGN Newsletter",
+        "url": "https://jamescottee.substack.com/p/cgn-newsletter-257-dec-10-2026"
       },
       {
-        "id": "nvidia-megaspeed-charges",
-        "category": "tech",
-        "categoryLabel": "Tech",
-        "headline": "DOJ charges 3 men over $2.5B in Nvidia servers diverted to China",
-        "summary": "US prosecutors say Nvidia B200 and H200 servers were diverted to Megaspeed for China — the defendants and charges, compared.",
-        "source": "Ultragamerz",
-        "url": "https://www.ultragamerz.com/category/technology/"
-      },
-      {
-        "id": "nyt-sues-spacex-grok",
-        "category": "tech",
-        "categoryLabel": "Tech",
-        "headline": "NYT sues SpaceX over Grok copying breaking news",
-        "summary": "The Times alleges Grok was built to lift breaking news in real time and reconstruct articles to keep readers on X.",
-        "source": "Ars Technica, via piewpiew",
-        "url": "https://piewpiew.se/news/2026-12-09-news-sweep/"
-      },
-      {
-        "id": "stranger-than-heaven-gold",
+        "id": "game-awards-2026-tonight",
         "category": "gaming",
         "categoryLabel": "Gaming",
-        "headline": "STRANGER THAN HEAVEN goes gold — January 15, Game Pass day one",
-        "summary": "SEGA and RGG Studio lock in Jan 15, 2027 on PS5, Xbox and PC, with Game Pass day one — the three editions compared.",
-        "source": "Ultragamerz",
-        "url": "https://www.ultragamerz.com/category/technology/"
+        "headline": "The Game Awards 2026 airs tonight — six games up for Game of the Year",
+        "summary": "The show takes place Dec 10 at the Peacock Theater in Los Angeles, hosted by Geoff Keighley, streaming across YouTube, Twitch and more.",
+        "source": "Wandertech",
+        "url": "https://news.thewandertech.com/tags/gaming/"
       },
       {
-        "id": "spider-verse-trailer-records",
-        "category": "culture",
-        "categoryLabel": "Culture",
-        "headline": "Spider-Verse finale trailer broke animation records with 272 million views in 24 hours",
-        "summary": "The Beyond the Spider-Verse trailer set a new animation record in its first day.",
-        "source": "dijitaliyidir",
-        "url": "https://en.dijitaliyidir.com/podcast/dijitaliyidirde-bugun-9-aralik-2026-carsamba/"
+        "id": "gta6-bafta-longlist",
+        "category": "gaming",
+        "categoryLabel": "Gaming",
+        "headline": "GTA 6 tops BAFTA Games Awards longlist with 12 entries",
+        "summary": "The 2027 BAFTA longlist has 60 games across 17 categories — GTA 6 leads with 12, ahead of 007 First Light on 11.",
+        "source": "Wandertech",
+        "url": "https://news.thewandertech.com/tags/gaming/"
       },
       {
-        "id": "riyadh-kingdom-tower-strike",
+        "id": "nvidia-reflex-2",
+        "category": "tech",
+        "categoryLabel": "Tech",
+        "headline": "Nvidia Reflex 2 with Frame Warp cuts latency in THE FINALS by up to 74%",
+        "summary": "Reflex 2 launches today, debuting in The Finals for all RTX GPUs and RTX Spark devices.",
+        "source": "NewsCrawler",
+        "url": "https://newscrawler.org/en/country/global/"
+      },
+      {
+        "id": "deepseek-blackwell-chips",
+        "category": "tech",
+        "categoryLabel": "Tech",
+        "headline": "DeepSeek reportedly training next model on smuggled Nvidia Blackwell chips",
+        "summary": "DeepSeek is said to be developing its next major model using several thousand Blackwell chips obtained through third countries.",
+        "source": "Morning Briefing #242",
+        "url": "https://www.youtube.com/watch?v=V2YjDubFZhQ"
+      },
+      {
+        "id": "russia-sarov-blast",
         "category": "world",
         "categoryLabel": "World",
-        "headline": "Houthi attack strikes Kingdom Tower in Riyadh, injuring 13",
-        "summary": "Saudi authorities confirmed an aerial attack struck the base of the 99-storey landmark in the capital overnight.",
-        "source": "Just Security",
-        "url": "https://www.justsecurity.org/177705/early-edition-december-9-2026/"
+        "headline": "Blast at Russia's main nuclear weapons research center kills five",
+        "summary": "An explosion at the Sarov nuclear weapons research center killed five people, in today's top world story.",
+        "source": "Morning Briefing #242",
+        "url": "https://www.youtube.com/watch?v=V2YjDubFZhQ"
+      },
+      {
+        "id": "geminid-meteor-shower",
+        "category": "culture",
+        "categoryLabel": "Culture",
+        "headline": "Geminid meteor shower peaking this weekend — up to 120 shooting stars an hour",
+        "summary": "One of the year's best meteor showers peaks this weekend; dark-sky areas could see as many as 120 an hour.",
+        "source": "Morning Briefing #242",
+        "url": "https://www.youtube.com/watch?v=V2YjDubFZhQ"
       }
     ]
   }
