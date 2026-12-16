@@ -1,121 +1,127 @@
 {
   "brief": {
+    "weather": {
+      "place": "HAZEL GREEN, AL",
+      "tempNow": 26,
+      "condition": "Sunny",
+      "high": 50,
+      "low": 36,
+      "hourly": [
+        {
+          "label": "NOW",
+          "temp": 26
+        },
+        {
+          "label": "9 AM",
+          "temp": 32
+        },
+        {
+          "label": "12 PM",
+          "temp": 45
+        },
+        {
+          "label": "3 PM",
+          "temp": 48
+        },
+        {
+          "label": "6 PM",
+          "temp": 40
+        },
+        {
+          "label": "9 PM",
+          "temp": 37
+        }
+      ],
+      "rainChanceTodayPct": 0,
+      "rainChanceTonightPct": 60,
+      "tonightCondition": "Showers Late"
+    },
+    "lookingAhead": {
+      "headline": "Sunny today, showers late tonight — then a cold Fri/Sat and a warm-up Sun–Mon.",
+      "detail": "Wed Dec 16 sunny 50°/36° (showers late, 60% night), Thu Dec 17 cloudy 51°/29° (20%), Fri Dec 18 partly cloudy 47°/26°, Sat Dec 19 partly cloudy 49°/27°, Sun Dec 20 sunny 57°/32°, Mon Dec 21 sunny 60°/43°, Tue Dec 22 PM showers 64°/55° (50% day, 70% night).",
+      "entries": [
+        {
+          "day": "Wed Dec 16",
+          "high": 50,
+          "low": 36,
+          "note": "Sunny, showers late (60% night)"
+        },
+        {
+          "day": "Thu Dec 17",
+          "high": 51,
+          "low": 29,
+          "note": "Cloudy, 20%"
+        },
+        {
+          "day": "Fri Dec 18",
+          "high": 47,
+          "low": 26,
+          "note": "Partly cloudy"
+        },
+        {
+          "day": "Sat Dec 19",
+          "high": 49,
+          "low": 27,
+          "note": "Partly cloudy"
+        },
+        {
+          "day": "Sun Dec 20",
+          "high": 57,
+          "low": 32,
+          "note": "Sunny"
+        },
+        {
+          "day": "Mon Dec 21",
+          "high": 60,
+          "low": 43,
+          "note": "Sunny"
+        },
+        {
+          "day": "Tue Dec 22",
+          "high": 64,
+          "low": 55,
+          "note": "PM showers, 50% day / 70% night"
+        }
+      ]
+    },
     "calendar": {
       "state": "clear",
       "summary": "Nothing on the calendar — clear day, do what you want with it.",
       "entries": []
     },
-    "flags": {
-      "state": "none",
-      "text": "Nothing urgent today — rain tonight into Monday, then a cold snap Tue (low 25°). Next flag: Christmas / iPhone day, 12 days out.",
-      "nextFlag": {
-        "label": "Christmas / iPhone day",
-        "targetDate": "2026-12-25",
-        "detail": "12 days out"
-      }
-    },
     "inbox": {
-      "state": "quiet",
-      "summary": "Quiet — nothing in the inbox needs you.",
-      "detail": "Meshy login reward + pro-features mail, Best Buy and Samsung promos, TikTok notifications, Chess.com, WEBTOON, Depop, Xbox and Battle.net — all skippable. No security alerts, bills, deliveries, or real-person mail.",
-      "rows": []
-    },
-    "lookingAhead": {
-      "headline": "Rain moves in tonight — showers through Monday, then a cold snap Tuesday.",
-      "detail": "Sun Dec 13 PM showers 60°/55° (30% day, 60% night), Mon Dec 14 showers 63°/35° (50%, thunder possible), Tue Dec 15 AM clouds/PM sun 44°/25°, Wed Dec 16 sunny 47°/33°, Thu Dec 17 AM showers 48°/31° (50%), Fri Dec 18 mostly sunny 48°/27°, Sat Dec 19 partly cloudy 48°/27°.",
-      "entries": [
+      "state": "signals",
+      "summary": "Gmail couldn't be checked this morning — it needs reconnecting, so nothing in the inbox is verified.",
+      "detail": "Gmail is asking for reauthorization, so security alerts and order/delivery mail since yesterday are unseen, not absent. Reconnect Gmail to restore the daily summary.",
+      "rows": [
         {
-          "day": "Sun Dec 13",
-          "high": 60,
-          "low": 55,
-          "note": "PM showers, 30% day / 60% night"
-        },
-        {
-          "day": "Mon Dec 14",
-          "high": 63,
-          "low": 35,
-          "note": "Showers, 50%, thunder possible"
-        },
-        {
-          "day": "Tue Dec 15",
-          "high": 44,
-          "low": 25,
-          "note": "AM clouds / PM sun"
-        },
-        {
-          "day": "Wed Dec 16",
-          "high": 47,
-          "low": 33,
-          "note": "Sunny"
-        },
-        {
-          "day": "Thu Dec 17",
-          "high": 48,
-          "low": 31,
-          "note": "AM showers, 50%"
-        },
-        {
-          "day": "Fri Dec 18",
-          "high": 48,
-          "low": 27,
-          "note": "Mostly sunny"
-        },
-        {
-          "day": "Sat Dec 19",
-          "high": 48,
-          "low": 27,
-          "note": "Partly cloudy"
+          "label": "Gmail — reconnect needed",
+          "detail": "Reauthorization required Dec 16; inbox unreadable for today's summary",
+          "severity": "attention"
         }
       ]
     },
-    "weather": {
-      "place": "HAZEL GREEN, AL",
-      "tempNow": 52,
-      "condition": "Mostly Cloudy",
-      "high": 60,
-      "low": 55,
-      "hourly": [
-        {
-          "label": "NOW",
-          "temp": 52
-        },
-        {
-          "label": "9 AM",
-          "temp": 54
-        },
-        {
-          "label": "12 PM",
-          "temp": 57
-        },
-        {
-          "label": "3 PM",
-          "temp": 59
-        },
-        {
-          "label": "6 PM",
-          "temp": 56
-        },
-        {
-          "label": "9 PM",
-          "temp": 57
-        }
-      ],
-      "rainChanceTodayPct": 30,
-      "rainChanceTonightPct": 60,
-      "tonightCondition": "Showers"
+    "flags": {
+      "state": "urgent",
+      "text": "Gmail needs reconnecting — today's inbox (security alerts, deliveries) couldn't be checked. Showers late tonight; Christmas / iPhone day is 9 days out.",
+      "nextFlag": {
+        "label": "Christmas / iPhone day",
+        "targetDate": "2026-12-25",
+        "detail": "9 days out"
+      }
     }
   },
   "clusters": {
     "deepsky": {
       "nodes": [
         {
-          "body": "Showers tonight — low ~55°, rain 60%.",
+          "body": "Showers late tonight — low ~36°, rain 60%, mostly after 4 AM.",
           "id": "tonight",
           "statusDot": "default",
           "title": "Tonight"
         },
         {
-          "body": "Today PM showers 60/55, Mon 63/35 showers, Tue 44/25 AM clouds/PM sun, Wed 47/33 sunny, Thu 48/31 AM showers.",
+          "body": "Today sunny 50/36, Thu 51/29 cloudy, Fri 47/26 partly cloudy, Sat 49/27, Sun 57/32 sunny, Mon 60/43 sunny, Tue PM showers 64/55.",
           "id": "the-week",
           "statusDot": "default",
           "title": "The Week"
@@ -123,7 +129,7 @@
         {
           "badge": "Over",
           "badgeTone": "cluster",
-          "body": "Done — the Nov 13 cold snap bottomed out at 25° overnight. Next cold snap Tue Dec 15, low ~25°.",
+          "body": "Done — the Dec 15 cold snap bottomed out at 25°. Next cold nights Fri Dec 18 (26°) and Sat Dec 19 (27°), then it warms up.",
           "countdown": {
             "dateLabel": "Fri Nov 13",
             "targetDate": "2026-11-13"
@@ -143,7 +149,7 @@
     "devices": {
       "nodes": [
         {
-          "body": "Still the daily driver — the Christmas iPhone lands Dec 25, and iOS 27's translucent Liquid Glass keyboard is the thing he's most hyped for on it.",
+          "body": "Still the daily driver — the Christmas iPhone arrived Dec 15 and sits unopened till Christmas Eve/Day, and iOS 27's translucent Liquid Glass keyboard is the thing he's most hyped for on it.",
           "id": "phone-s26-ultra",
           "statusDot": "default",
           "title": "Phone — S26 Ultra"
@@ -204,7 +210,7 @@
         },
         {
           "badge": "~$1,581",
-          "body": "iPhone only now — ~$1,581 with tax (512GB Glacier, $1,499). Ordered Dec 11, on the way. The PS5 ($649) + GTA 6 Ultimate ($99.99) are off the list as of Dec 2, by Mors’s own call.",
+          "body": "iPhone only now — ~$1,581 with tax (512GB Glacier, $1,499). Ordered Dec 11, arrived Dec 15 — unopened till Christmas. The PS5 ($649) + GTA 6 Ultimate ($99.99) are off the list as of Dec 2, by Mors’s own call.",
           "id": "christmas-list-total",
           "statusDot": "default",
           "title": "Christmas List Total"
@@ -226,7 +232,7 @@
           "title": "Minecraft"
         },
         {
-          "body": "Gilla VR is the new peak — brutal horror monkey-movement game, 'Be the Monster' mode, Backrooms, chainsaw monster. Nightclub Simulator champion ('too good at the game'); Drunken Bar Fight for chair-throwing physics. Quest 3 is now the birthday ask (Mar 31): the 3S's tracking is shot from camera damage and the 3 tracks better in his dark room — 512GB $599.99 at Best Buy. Five Gilla add-ons bought now: Pickaxe Monster ($11.99), Size Menu ($6.99), CRUSH Monster ($9.99), Cowboy Bundle ($8.99), SKEWER Monster ($9.99) — $51.79 all-in with tax. Plus the Shiesty: Grand Theft Animals Bundle bought Dec 3 ($14.99 + tax, $16.19) — he plays Shiesty. VRChat just suspended generative AI avatars from its Avatar Marketplace (Dec 11) — matters for the Amber avatar plan.",
+          "body": "Gilla VR is the new peak — brutal horror monkey-movement game, 'Be the Monster' mode, Backrooms, chainsaw monster. Nightclub Simulator champion ('too good at the game'); Drunken Bar Fight for chair-throwing physics. Quest 3 is now the birthday ask (Mar 31): the 3S's tracking is shot from camera damage and the 3 tracks better in his dark room — 512GB $599.99 at Best Buy. Five Gilla add-ons bought now: Pickaxe Monster ($11.99), Size Menu ($6.99), CRUSH Monster ($9.99), Cowboy Bundle ($8.99), SKEWER Monster ($9.99) — $51.79 all-in with tax. Plus the Shiesty: Grand Theft Animals Bundle bought Dec 3 ($14.99 + tax, $16.19) — he plays Shiesty. VRChat just suspended generative AI avatars from its Avatar Marketplace (Dec 11) — matters for the Amber avatar plan. bbno$ New Year's Eve VRChat concert Dec 31, 10:40 PM CT — daily countdown running.",
           "id": "vr",
           "statusDot": "default",
           "title": "VR"
@@ -243,7 +249,7 @@
       "nodes": [
         {
           "badge": "~$1,581",
-          "body": "~$1,581 — the iPhone 18 Pro Max alone now (512GB Glacier, $1,499 + tax). Ordered Dec 11 — on the way. The PS5 + GTA 6 Ultimate are off the list as of Dec 2. (Audio cart, Rainy 75 and Switch 2 all cut Nov 19.)",
+          "body": "~$1,581 — the iPhone 18 Pro Max alone now (512GB Glacier, $1,499 + tax). Ordered Dec 11, arrived Dec 15 — unopened till Christmas. The PS5 + GTA 6 Ultimate are off the list as of Dec 2. (Audio cart, Rainy 75 and Switch 2 all cut Nov 19.)",
           "id": "christmas-list",
           "statusDot": "default",
           "title": "Christmas List"
@@ -256,7 +262,7 @@
           "title": "Mac Studio Fund"
         },
         {
-          "body": "Ordered — Grandma placed the order Dec 11, Glacier 18 Pro Max on the way (delivery ~Dec 15–16), then it sits unopened till Christmas. Case: ESR $16.99 leads; FLOLAB protector already ordered.",
+          "body": "Arrived Dec 15 — Glacier 18 Pro Max is in the house, unopened till Christmas Eve/Day (98% Eve per Grandma). Record the unboxing, keep the box to display, set up Apple Cash for the January mod pay.",
           "id": "iphone-day-fund",
           "statusDot": "default",
           "title": "iPhone Day Fund"
@@ -310,9 +316,9 @@
     "time": {
       "nodes": [
         {
-          "badge": "12 days",
+          "badge": "9 days",
           "badgeTone": "cluster",
-          "body": "12 days to Fri Dec 25 — also iPhone 18 Pro Max day.",
+          "body": "9 days to Fri Dec 25 — also iPhone 18 Pro Max day (98% Christmas Eve per Grandma).",
           "countdown": {
             "dateLabel": "Fri Dec 25",
             "targetDate": "2026-12-25"
@@ -322,9 +328,9 @@
           "title": "Christmas"
         },
         {
-          "badge": "108 days",
+          "badge": "105 days",
           "badgeTone": "cluster",
-          "body": "March 31 — 108 days out. Quest 3 is the birthday ask.",
+          "body": "March 31 — 105 days out. Quest 3 is the birthday ask.",
           "countdown": {
             "dateLabel": "March 31",
             "targetDate": "2027-03-31"
@@ -382,7 +388,7 @@
         },
         {
           "badge": "~$1,581",
-          "body": "iPhone only now — PS5 dropped Dec 2 by Mors himself. The iPhone 18 Pro Max is ordered and on the way (Grandma, Dec 11) — Glacier, 512GB, $1,499 / $1,581.45 with tax.",
+          "body": "iPhone only now — PS5 dropped Dec 2 by Mors himself. The iPhone 18 Pro Max arrived Dec 15 and sits unopened till Christmas (Grandma ordered Dec 11) — Glacier, 512GB, $1,499 / $1,581.45 with tax.",
           "id": "christmas-list",
           "statusDot": "default",
           "title": "Christmas List"
@@ -399,78 +405,78 @@
   },
   "meta": {
     "schemaVersion": 1,
-    "pourVersion": 26,
-    "pouredAt": "2026-12-13T08:00:00-06:00",
-    "pourLabel": "Poured Sunday, Dec 13 — morning",
+    "pourVersion": 27,
+    "pouredAt": "2026-12-16T07:51:00-06:00",
+    "pourLabel": "Poured Wednesday, Dec 16 — morning",
     "displayDate": {
-      "weekday": "Sunday",
-      "monthDay": "Dec 13"
+      "weekday": "Wednesday",
+      "monthDay": "Dec 16"
     }
   },
   "world": {
     "stories": [
       {
-        "id": "gta6-game-awards-sweep",
+        "id": "witcher-iv-steam-wishlists",
         "category": "gaming",
         "categoryLabel": "Gaming",
-        "headline": "GTA VI sweeps The Game Awards with eight trophies, including Game of the Year",
-        "summary": "Rockstar took eight of nine nominations — GOTY, Best Game Direction, Best Narrative, Best Score and Music, Best Audio Design, Best Action/Adventure, Players' Voice and Best Performance.",
-        "source": "NRB",
-        "url": "https://nrb.bg/en/2026-12-13-state-of-games-barometer-gaming-hits-record-highs-as-studios-cut-jobs/"
+        "headline": "The Witcher IV gained 1.5M Steam wishlists in five days after The Game Awards",
+        "summary": "GameDiscoverCo estimates Witcher IV added almost 1.5 million wishlists since the show, ahead of BioShock, KOTOR and The Simpsons: Hit & Run.",
+        "source": "GamerQuant",
+        "url": "https://gamerquant.com/news/"
       },
       {
-        "id": "bioshock-returns-witcher4-2028",
+        "id": "steam-winter-sale-dec-17",
         "category": "gaming",
         "categoryLabel": "Gaming",
-        "headline": "BioShock comes back twice — remake of the original lands early 2028, and The Witcher 4 is dated 2028",
-        "summary": "2K announced a ground-up remake of the first BioShock for early 2028, plus more BioShock on the way; CD Projekt RED confirmed The Witcher 4 for 2028 with Ciri in the lead.",
-        "source": "GRIND",
-        "url": "https://grnd.ro/en/grind-weekly-4/"
+        "headline": "Steam Winter Sale starts Dec 17 and runs through Jan 4",
+        "summary": "Valve's winter sale lands alongside community voting for the 2026 Steam Awards — backlog season is officially open.",
+        "source": "GameForceAsia",
+        "url": "https://www.gameforceasia.com/news"
       },
       {
-        "id": "amd-tops-nvidia-gpu-revenue",
+        "id": "iphone-hotd0g-flaw",
         "category": "tech",
         "categoryLabel": "Tech",
-        "headline": "AMD tops Nvidia in GPU revenue as RDNA 4 surges",
-        "summary": "New market data has AMD's RDNA 4 cards ahead of Nvidia in average selling price and overall GPU revenue share — even if Nvidia still ships more units.",
-        "source": "Bluff Parlor",
-        "url": "https://bluffparlor.com/en/blog/pc-gaming-news-amd-tops-nvidia-in-gpu-revenue/"
+        "headline": "Researcher discloses iPhone flaw that could expose private app data",
+        "summary": "The Hotd0g flaw could let a malicious app access another app's files on iPhone or iPad.",
+        "source": "iClarified",
+        "url": "https://www.iclarified.com/news"
       },
       {
-        "id": "poe2-1-0-629k-players",
-        "category": "gaming",
-        "categoryLabel": "Gaming",
-        "headline": "Path of Exile 2 hits 1.0 and 629,000 concurrent players on Steam",
-        "summary": "The full free-to-play release finished the campaign and added two classes, four Ascendancies and a new league — and broke straight into Steam's top tier.",
-        "source": "Plox Games",
-        "url": "http://plox.games/news/2026-12-13"
-      },
-      {
-        "id": "ukraine-holiday-ceasefires",
+        "id": "ukraine-prisoner-swap-kyiv",
         "category": "world",
         "categoryLabel": "World",
-        "headline": "Putin agrees to two holiday ceasefires in Ukraine, Trump says; 3,404-prisoner swap set for Dec 15–16",
-        "summary": "Truces run Dec 31–Jan 2 and Jan 6–8, with a third Dec 24–26 pause still under discussion; the prisoner exchange would be the largest of the war.",
-        "source": "NewsWatch 24/7",
-        "url": "https://www.newswatch247.com/news/23190-putin-agrees-to-two-holiday-ceasefires-in-ukraine-trump-says/"
+        "headline": "Largest Russia–Ukraine prisoner swap of the war runs as missiles hit Kyiv",
+        "summary": "500 prisoners a side swapped Tuesday, more expected Wednesday, 3,404 total announced — hours after strikes on Kyiv killed at least seven.",
+        "source": "Nexora",
+        "url": "https://www.nexorabd.org/article/world-today-2026-12-16"
       },
       {
-        "id": "kai-cenat-avengers-livestream",
+        "id": "g20-doral-declaration",
+        "category": "world",
+        "categoryLabel": "World",
+        "headline": "G20 closes with a declaration that drops Ukraine and climate",
+        "summary": "The Doral Declaration is the first G20 summit text to leave out climate change, with no explicit reference to Russia's war.",
+        "source": "The Daily",
+        "url": "https://daily.rogerle.com/day"
+      },
+      {
+        "id": "doomsday-not-really-meme",
         "category": "culture",
         "categoryLabel": "Culture",
-        "headline": "Kai Cenat got the whole Avengers: Doomsday cast on one livestream — RDJ ended it by smashing his keyboard",
-        "summary": "The Dec 12 stream drew nearly 500,000 viewers, Kevin Feige teased Cenat with a Marvel role, and Robert Downey Jr. closed it out by mashing the keyboard until the feed cut.",
-        "source": "FilmBuzz",
-        "url": "https://filmbuzz.online/posts/kai-cenat-avengers-doomsday-cast-livestream-viral-moments-rdj-keyboard-2026"
+        "headline": "\"Doomsday? You like that? Not really\" — the RDJ/Paltrow clip is everywhere",
+        "summary": "The two-word flat response to Downey Jr.'s enthusiasm is TikTok's lip-sync format of the week, riding the Avengers: Doomsday countdown.",
+        "source": "HussHuss",
+        "url": "https://husshuss.wtf/meme/doomsday-you-like-that-not-really"
       },
       {
-        "id": "valve-kills-lcd-steam-deck",
-        "category": "tech",
-        "categoryLabel": "Tech",
-        "headline": "Valve quietly kills the $399 LCD Steam Deck — OLED only from here",
-        "summary": "Valve has stopped producing the 256GB LCD Steam Deck; once remaining stock sells out, the OLED models starting at $549 are the only ones still being made.",
-        "source": "Bluff Parlor",
-        "url": "https://bluffparlor.com/en/blog/pc-gaming-news-amd-tops-nvidia-in-gpu-revenue/"
+        "id": "viral-blue-bucket-meme",
+        "category": "memes",
+        "categoryLabel": "Memes",
+        "headline": "The internet's crush of the week is a blue bucket",
+        "summary": "A blue pail with a flat sweeping edge and a spout leads the week's new memes, ahead of Patrick the cabbage-ignoring rabbit.",
+        "source": "TrendRundown",
+        "url": "https://trendrundown.com/x/new-memes-this-week"
       }
     ]
   }
