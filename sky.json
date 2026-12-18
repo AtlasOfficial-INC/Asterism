@@ -2,112 +2,117 @@
  "brief": {
   "weather": {
    "place": "HAZEL GREEN, AL",
-   "tempNow": 42,
-   "condition": "Rain",
-   "high": 52,
-   "low": 30,
+   "tempNow": 30,
+   "condition": "Sunny",
+   "high": 49,
+   "low": 26,
    "hourly": [
     {
      "label": "NOW",
-     "temp": 42
+     "temp": 30
     },
     {
      "label": "9 AM",
-     "temp": 44
+     "temp": 35
     },
     {
      "label": "12 PM",
-     "temp": 49
+     "temp": 45
     },
     {
      "label": "3 PM",
-     "temp": 51
+     "temp": 47
     },
     {
      "label": "6 PM",
-     "temp": 44
+     "temp": 38
     },
     {
      "label": "9 PM",
-     "temp": 41
+     "temp": 34
     }
    ],
-   "rainChanceTodayPct": 80,
+   "rainChanceTodayPct": 0,
    "rainChanceTonightPct": 10,
-   "tonightCondition": "Mostly Cloudy"
+   "tonightCondition": "Partly Cloudy"
   },
   "lookingAhead": {
-   "headline": "AM showers today, cold Fri–Sat, then sunny and warming Sun–Mon before rain Tue–Wed.",
-   "detail": "Thu Dec 17 AM showers 52°/30°, Fri Dec 18 partly cloudy 47°/27°, Sat Dec 19 partly cloudy 47°/26°, Sun Dec 20 sunny 57°/30°, Mon Dec 21 mostly sunny 61°/40°, Tue Dec 22 PM light rain 63°/54° (70% day, 80% night), Wed Dec 23 rain 65°/36°, Thu Dec 24 partly cloudy 41°/24°, Fri Dec 25 sunny 43°/30°.",
+   "headline": "Cold and sunny Fri–Sat, warming Sun–Mon, then rain Tue night into Wed before a chilly Christmas Eve.",
+   "detail": "Fri Dec 18 mostly sunny 49°/26°, Sat Dec 19 sunny 48°/27°, Sun Dec 20 sunny 56°/30°, Mon Dec 21 sunny 61°/39°, Tue Dec 22 partly cloudy 66°/55° (rain 80% at night), Wed Dec 23 rain 66°/37° (80%), Thu Dec 24 partly cloudy 43°/26°, Fri Dec 25 mostly sunny 48°/31°.",
    "entries": [
     {
-     "day": "Thu Dec 17",
-     "high": 52,
-     "low": 30,
-     "note": "AM showers"
-    },
-    {
      "day": "Fri Dec 18",
-     "high": 47,
-     "low": 27,
-     "note": "Partly cloudy"
+     "high": 49,
+     "low": 26,
+     "note": "Mostly sunny"
     },
     {
      "day": "Sat Dec 19",
-     "high": 47,
-     "low": 26,
-     "note": "Partly cloudy"
+     "high": 48,
+     "low": 27,
+     "note": "Sunny"
     },
     {
      "day": "Sun Dec 20",
-     "high": 57,
+     "high": 56,
      "low": 30,
      "note": "Sunny"
     },
     {
      "day": "Mon Dec 21",
      "high": 61,
-     "low": 40,
-     "note": "Mostly sunny"
+     "low": 39,
+     "note": "Sunny"
     },
     {
      "day": "Tue Dec 22",
-     "high": 63,
-     "low": 54,
-     "note": "PM light rain, 70% / 80% night"
+     "high": 66,
+     "low": 55,
+     "note": "Partly cloudy, rain 80% night"
     },
     {
      "day": "Wed Dec 23",
-     "high": 65,
-     "low": 36,
-     "note": "Rain 70%"
+     "high": 66,
+     "low": 37,
+     "note": "Rain 80%"
+    },
+    {
+     "day": "Thu Dec 24",
+     "high": 43,
+     "low": 26,
+     "note": "Partly cloudy"
     }
    ]
   },
   "calendar": {
    "state": "clear",
-   "summary": "Nothing on the calendar — clear day, do what you want with it.",
+   "summary": "Nothing on the calendar — clear day, do what you want with it. Next up: Christmas Eve Dec 24, Christmas / iPhone day Dec 25.",
    "entries": []
   },
   "inbox": {
    "state": "signals",
-   "summary": "Gmail couldn't be checked this morning — it needs reconnecting, so nothing in the inbox is verified.",
-   "detail": "Gmail is not connected, so security alerts and order/delivery mail since yesterday are unseen, not absent. Reconnect Gmail to restore the daily summary.",
+   "summary": "Gmail's back. Two Google sign-ins since yesterday: Reddit last night, Clipchamp at 1:42 AM. No orders or deliveries.",
+   "detail": "Google account activity: Sign in with Google to Reddit Dec 17 9:04 PM, to Clipchamp Dec 18 1:42 AM. The Dec 17 Muse access security alert was the reconnect. No order/delivery confirmations. YouTube report acks, TikTok notifications and a Unity newsletter — all skippable.",
    "rows": [
     {
-     "label": "Gmail — reconnect needed",
-     "detail": "Inbox unreadable for today’s summary (Dec 17)",
-     "severity": "attention"
+     "label": "Google — Sign in with Google to Clipchamp",
+     "detail": "Dec 18, 1:42 AM CST",
+     "severity": "info"
+    },
+    {
+     "label": "Google — Sign in with Google to Reddit",
+     "detail": "Dec 17, 9:04 PM CST",
+     "severity": "info"
     }
    ]
   },
   "flags": {
-   "state": "urgent",
-   "text": "Gmail needs reconnecting — today’s inbox (security alerts, deliveries) couldn’t be checked. Christmas Eve is 7 days out.",
+   "state": "none",
+   "text": "Nothing urgent today — next flag: Christmas Eve / iPhone day, 6 days out.",
    "nextFlag": {
     "label": "Christmas Eve / iPhone day",
     "targetDate": "2026-12-24",
-    "detail": "7 days out"
+    "detail": "6 days out"
    }
   }
  },
@@ -115,13 +120,13 @@
   "deepsky": {
    "nodes": [
     {
-     "body": "Showers late tonight — low ~36°, rain 60%, mostly after 4 AM.",
+     "body": "Partly cloudy tonight — low 26°, wintry precip 10%.",
      "id": "tonight",
      "statusDot": "default",
      "title": "Tonight"
     },
     {
-     "body": "Today sunny 50/36, Thu 51/29 cloudy, Fri 47/26 partly cloudy, Sat 49/27, Sun 57/32 sunny, Mon 60/43 sunny, Tue PM showers 64/55.",
+     "body": "Today sunny 49/26, Sat 48/27 sunny, Sun 56/30, Mon 61/39, Tue 66/55 with rain at night, Wed rain 66/37, Christmas Eve 43/26.",
      "id": "the-week",
      "statusDot": "default",
      "title": "The Week"
@@ -129,7 +134,7 @@
     {
      "badge": "Over",
      "badgeTone": "cluster",
-     "body": "Done — the Dec 15 cold snap bottomed out at 25°. Next cold nights Fri Dec 18 (26°) and Sat Dec 19 (27°), then it warms up.",
+     "body": "Done — the Dec 15 cold snap bottomed out at 25°. Cold nights Fri Dec 18 (26°) and Sat Dec 19 (27°), then it warms up.",
      "countdown": {
       "dateLabel": "Fri Nov 13",
       "targetDate": "2026-11-13"
@@ -316,9 +321,9 @@
   "time": {
    "nodes": [
     {
-     "badge": "9 days",
+     "badge": "7 days",
      "badgeTone": "cluster",
-     "body": "9 days to Fri Dec 25 — also iPhone 18 Pro Max day (98% Christmas Eve per Grandma).",
+     "body": "7 days to Fri Dec 25 — also iPhone 18 Pro Max day (98% Christmas Eve per Grandma).",
      "countdown": {
       "dateLabel": "Fri Dec 25",
       "targetDate": "2026-12-25"
@@ -328,9 +333,9 @@
      "title": "Christmas"
     },
     {
-     "badge": "105 days",
+     "badge": "103 days",
      "badgeTone": "cluster",
-     "body": "March 31 — 105 days out. Quest 3 is the birthday ask.",
+     "body": "March 31 — 103 days out. Quest 3 is the birthday ask.",
      "countdown": {
       "dateLabel": "March 31",
       "targetDate": "2027-03-31"
@@ -405,78 +410,78 @@
  },
  "meta": {
   "schemaVersion": 1,
-  "pourVersion": 28,
-  "pouredAt": "2026-12-17T07:52:00-06:00",
-  "pourLabel": "Poured Thursday, Dec 17 — morning",
+  "pourVersion": 29,
+  "pouredAt": "2026-12-18T07:52:00-06:00",
+  "pourLabel": "Poured Friday, Dec 18 — morning",
   "displayDate": {
-   "weekday": "Thursday",
-   "monthDay": "Dec 17"
+   "weekday": "Friday",
+   "monthDay": "Dec 18"
   }
  },
  "world": {
   "stories": [
    {
-    "id": "steam-winter-sale-opens",
+    "id": "clair-obscur-concert",
     "category": "gaming",
     "categoryLabel": "Gaming",
-    "headline": "Steam Winter Sale 2026 and Steam Awards voting open today",
-    "summary": "Valve launches the sale today at 10 AM PT — 18 days of discounts through Jan 4, with Steam Awards ballots closing Jan 2.",
-    "source": "GamerQuant",
-    "url": "https://gamerquant.com/news/"
+    "headline": "Clair Obscur's live concert sold out an 81,338-seat arena, so it's getting another date",
+    "summary": "Sandfall added a second Stade de France date (July 28, 2028) after the first Expedition 33 soundtrack show sold out almost immediately.",
+    "source": "GameSpot",
+    "url": "https://www.gamespot.com/articles/clair-obscurs-live-concert-sold-out-an-81338-seat-arena-so-its-getting-another-date/"
    },
    {
-    "id": "mega-man-dual-override-date",
+    "id": "destiny-restoration",
     "category": "gaming",
     "categoryLabel": "Gaming",
-    "headline": "Mega Man: Dual Override gets an April 23, 2027 date and $39.99 price",
-    "summary": "Capcom's anniversary stream set the date and prices, and showed new Robot Masters Sand Woman and Build Men.",
-    "source": "Wandertech",
-    "url": "https://news.thewandertech.com/tags/gaming/"
+    "headline": "Three Destiny 2 restoration projects stop development after meeting with Bungie",
+    "summary": "Project Golden Age, Sunrise and Dawn all halted work voluntarily after Bungie previewed its own unvaulting plans.",
+    "source": "Hit Crit",
+    "url": "https://www.hitcrit.com/game-news/three-destiny-2-restoration-projects-stop-development-after-meeting-with-bungie-293947"
    },
    {
-    "id": "pragmata-3m-copies",
+    "id": "paradox-ai-mandatory",
     "category": "gaming",
     "categoryLabel": "Gaming",
-    "headline": "Pragmata surpasses 3 million copies sold globally",
-    "summary": "Capcom marked the milestone with a special hand-drawn illustration from game director Cho Yonghee.",
-    "source": "MeNews",
-    "url": "https://menews.org/topic/industry/"
+    "headline": "Crusader Kings studio reportedly makes AI use mandatory for employees",
+    "summary": "Paradox told staff opting out of AI is no longer accepted, a week after apologising for AI errors in the Silk and Silver DLC.",
+    "source": "Polygon",
+    "url": "https://www.polygon.com/paradox-interactive-ai-use-mandatory/"
    },
    {
-    "id": "eu-tiktok-fine",
-    "category": "tech",
-    "categoryLabel": "Tech",
-    "headline": "EU fines TikTok nearly €2 billion over addictive design",
-    "summary": "Early reports say the European Union imposed a record fine over the addictive design of the app.",
-    "source": "walerts",
-    "url": "https://walerts.com/en/day/2026-12-17"
-   },
-   {
-    "id": "avengers-doomsday-reviews",
+    "id": "babymetal-fortnite",
     "category": "culture",
     "categoryLabel": "Culture",
-    "headline": "Avengers director tells fans to 'form your own opinions' after poor reviews",
-    "summary": "Doomsday reception and box-office chatter is one of the most-watched topics online today.",
-    "source": "A River of News",
-    "url": "https://ariverofnews.com/culture/2026/12/17/"
+    "headline": "Babymetal to perform live in 'Fortnite' this weekend",
+    "summary": "Metal Nite opens Dec 19 with an exclusive live remix of 'Gimme Chocolate!' on a dedicated island.",
+    "source": "NME",
+    "url": "https://www.nme.com/news/gaming-news/babymetal-perform-live-in-fortnite-metal-nite-experience-3979323"
    },
    {
-    "id": "g20-summit-memes",
-    "category": "memes",
-    "categoryLabel": "Memes",
-    "headline": "G20 Summit Memes is the most-watched trending topic today",
-    "summary": "322K views an hour across TikTok and Instagram, ahead of Avengers: Doomsday chatter.",
-    "source": "Virlo",
-    "url": "https://virlo.ai/trending/2026-12-17"
+    "id": "anthropic-conjectures",
+    "category": "tech",
+    "categoryLabel": "Tech",
+    "headline": "Anthropic releases hundreds of AI biology 'conjectures' — and offers $100 million for testing them",
+    "summary": "Claude agents mined public genomic data for unproven-but-supported biology ideas; grants fund outside labs to test them.",
+    "source": "Nature",
+    "url": "https://www.nature.com/articles/d41586-026-04156-y"
    },
    {
-    "id": "korean-air-asiana",
+    "id": "epstein-veto-override",
     "category": "world",
     "categoryLabel": "World",
-    "headline": "Korean Air absorbs Asiana, forming an Asia-Pacific aviation giant",
-    "summary": "The merger creates one of the region’s largest airline groups.",
-    "source": "walerts",
-    "url": "https://walerts.com/en/day/2026-12-17"
+    "headline": "Congress overrides Trump's veto of Epstein files bill in stunning rebuke",
+    "summary": "House 415-5, Senate 98-1 — the Epstein Files Transparency Act II becomes law despite the veto.",
+    "source": "USA Today",
+    "url": "https://www.usatoday.com/story/news/politics/2026/12/17/gop-senate-overrides-trump-veto-epstein-files/93279013007/"
+   },
+   {
+    "id": "evil-gotham-chess",
+    "category": "memes",
+    "categoryLabel": "Memes",
+    "headline": "'Evil Gotham Chess' tops today's memes",
+    "summary": "A friendly Chess.com bot turning dark mid-game leads MemeStand's Dec 18 rankings.",
+    "source": "MemeStand",
+    "url": "https://memestand.com/archive/2026-12-18.html"
    }
   ]
  }
