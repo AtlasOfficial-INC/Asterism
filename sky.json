@@ -2,22 +2,22 @@
  "brief": {
   "weather": {
    "place": "HAZEL GREEN, AL",
-   "tempNow": 30,
+   "tempNow": 27,
    "condition": "Sunny",
-   "high": 49,
-   "low": 26,
+   "high": 48,
+   "low": 27,
    "hourly": [
     {
      "label": "NOW",
-     "temp": 30
+     "temp": 27
     },
     {
      "label": "9 AM",
-     "temp": 35
+     "temp": 33
     },
     {
      "label": "12 PM",
-     "temp": 45
+     "temp": 44
     },
     {
      "label": "3 PM",
@@ -25,27 +25,21 @@
     },
     {
      "label": "6 PM",
-     "temp": 38
+     "temp": 36
     },
     {
      "label": "9 PM",
-     "temp": 34
+     "temp": 32
     }
    ],
    "rainChanceTodayPct": 0,
-   "rainChanceTonightPct": 10,
-   "tonightCondition": "Partly Cloudy"
+   "rainChanceTonightPct": 5,
+   "tonightCondition": "Clear"
   },
   "lookingAhead": {
-   "headline": "Cold and sunny Fri–Sat, warming Sun–Mon, then rain Tue night into Wed before a chilly Christmas Eve.",
-   "detail": "Fri Dec 18 mostly sunny 49°/26°, Sat Dec 19 sunny 48°/27°, Sun Dec 20 sunny 56°/30°, Mon Dec 21 sunny 61°/39°, Tue Dec 22 partly cloudy 66°/55° (rain 80% at night), Wed Dec 23 rain 66°/37° (80%), Thu Dec 24 partly cloudy 43°/26°, Fri Dec 25 mostly sunny 48°/31°.",
+   "headline": "Cold sunny Saturday, warming Sun–Tue, rain Tue night into Wed, then a chilly Christmas Eve.",
+   "detail": "Sat Dec 19 sunny 48°/27°, Sun Dec 20 sunny 57°/31°, Mon Dec 21 sunny 61°/39°, Tue Dec 22 partly cloudy 66°/55° (rain 80% at night), Wed Dec 23 rain 66°/37° (80%), Thu Dec 24 partly cloudy 43°/26°, Fri Dec 25 mostly sunny 48°/31°.",
    "entries": [
-    {
-     "day": "Fri Dec 18",
-     "high": 49,
-     "low": 26,
-     "note": "Mostly sunny"
-    },
     {
      "day": "Sat Dec 19",
      "high": 48,
@@ -54,8 +48,8 @@
     },
     {
      "day": "Sun Dec 20",
-     "high": 56,
-     "low": 30,
+     "high": 57,
+     "low": 31,
      "note": "Sunny"
     },
     {
@@ -81,6 +75,12 @@
      "high": 43,
      "low": 26,
      "note": "Partly cloudy"
+    },
+    {
+     "day": "Fri Dec 25",
+     "high": 48,
+     "low": 31,
+     "note": "Mostly sunny"
     }
    ]
   },
@@ -91,28 +91,23 @@
   },
   "inbox": {
    "state": "signals",
-   "summary": "Gmail's back. Two Google sign-ins since yesterday: Reddit last night, Clipchamp at 1:42 AM. No orders or deliveries.",
-   "detail": "Google account activity: Sign in with Google to Reddit Dec 17 9:04 PM, to Clipchamp Dec 18 1:42 AM. The Dec 17 Muse access security alert was the reconnect. No order/delivery confirmations. YouTube report acks, TikTok notifications and a Unity newsletter — all skippable.",
+   "summary": "One Google security alert since yesterday: MyCo access on Dec 18 — the access Mors allowed. No orders or deliveries.",
+   "detail": "Google security alert Dec 18 8:35 AM: MyCo was allowed access to some Google Account data (Mors set that up Dec 18). No order/delivery confirmations. Rest was Xbox, Samsung, Battle.net, Canva and Facebook promos/notifications — all skippable.",
    "rows": [
     {
-     "label": "Google — Sign in with Google to Clipchamp",
-     "detail": "Dec 18, 1:42 AM CST",
-     "severity": "info"
-    },
-    {
-     "label": "Google — Sign in with Google to Reddit",
-     "detail": "Dec 17, 9:04 PM CST",
+     "label": "Google — Security alert: MyCo access",
+     "detail": "Dec 18, 8:35 AM CST — access Mors allowed",
      "severity": "info"
     }
    ]
   },
   "flags": {
    "state": "none",
-   "text": "Nothing urgent today — next flag: Christmas Eve / iPhone day, 6 days out.",
+   "text": "Nothing urgent today — 5 days to Christmas Eve, 6 days to Christmas / iPhone day.",
    "nextFlag": {
     "label": "Christmas Eve / iPhone day",
     "targetDate": "2026-12-24",
-    "detail": "6 days out"
+    "detail": "98% Christmas Eve per Grandma"
    }
   }
  },
@@ -410,78 +405,78 @@
  },
  "meta": {
   "schemaVersion": 1,
-  "pourVersion": 29,
-  "pouredAt": "2026-12-18T07:52:00-06:00",
-  "pourLabel": "Poured Friday, Dec 18 — morning",
+  "pourVersion": 30,
+  "pouredAt": "2026-12-19T07:52:00-06:00",
+  "pourLabel": "Poured Saturday, Dec 19 — morning",
   "displayDate": {
-   "weekday": "Friday",
-   "monthDay": "Dec 18"
+   "weekday": "Saturday",
+   "monthDay": "Dec 19"
   }
  },
  "world": {
   "stories": [
    {
-    "id": "clair-obscur-concert",
+    "id": "halo-warcraft-zelda-direct",
     "category": "gaming",
     "categoryLabel": "Gaming",
-    "headline": "Clair Obscur's live concert sold out an 81,338-seat arena, so it's getting another date",
-    "summary": "Sandfall added a second Stade de France date (July 28, 2028) after the first Expedition 33 soundtrack show sold out almost immediately.",
-    "source": "GameSpot",
-    "url": "https://www.gamespot.com/articles/clair-obscurs-live-concert-sold-out-an-81338-seat-arena-so-its-getting-another-date/"
+    "headline": "Halo heads to cinemas, Warcraft to TV; Zelda film Direct set for Dec 22",
+    "summary": "Xbox is expanding its Skydance partnership, and Nintendo will air a Direct dedicated to The Legend of Zelda film on Tuesday, Dec 22 with first footage.",
+    "source": "Warp Pipes",
+    "url": "https://warppipes.com/en/articles/video-game-news-digest-2026-12-19"
    },
    {
-    "id": "destiny-restoration",
+    "id": "epic-pulls-palworld",
     "category": "gaming",
     "categoryLabel": "Gaming",
-    "headline": "Three Destiny 2 restoration projects stop development after meeting with Bungie",
-    "summary": "Project Golden Age, Sunrise and Dawn all halted work voluntarily after Bungie previewed its own unvaulting plans.",
-    "source": "Hit Crit",
-    "url": "https://www.hitcrit.com/game-news/three-destiny-2-restoration-projects-stop-development-after-meeting-with-bungie-293947"
+    "headline": "Epic pulls Palworld, cancels Fortnite crossover",
+    "summary": "Three days after launching on the Epic Games Store, Palworld is no longer for sale there and the planned Fortnite collab is off; buyers were refunded and gifted the game.",
+    "source": "Plox Games",
+    "url": "https://plox.games/news/2026-12-19"
    },
    {
-    "id": "paradox-ai-mandatory",
-    "category": "gaming",
-    "categoryLabel": "Gaming",
-    "headline": "Crusader Kings studio reportedly makes AI use mandatory for employees",
-    "summary": "Paradox told staff opting out of AI is no longer accepted, a week after apologising for AI errors in the Silk and Silver DLC.",
-    "source": "Polygon",
-    "url": "https://www.polygon.com/paradox-interactive-ai-use-mandatory/"
-   },
-   {
-    "id": "babymetal-fortnite",
-    "category": "culture",
-    "categoryLabel": "Culture",
-    "headline": "Babymetal to perform live in 'Fortnite' this weekend",
-    "summary": "Metal Nite opens Dec 19 with an exclusive live remix of 'Gimme Chocolate!' on a dedicated island.",
-    "source": "NME",
-    "url": "https://www.nme.com/news/gaming-news/babymetal-perform-live-in-fortnite-metal-nite-experience-3979323"
-   },
-   {
-    "id": "anthropic-conjectures",
+    "id": "steam-64-bit",
     "category": "tech",
     "categoryLabel": "Tech",
-    "headline": "Anthropic releases hundreds of AI biology 'conjectures' — and offers $100 million for testing them",
-    "summary": "Claude agents mined public genomic data for unproven-but-supported biology ideas; grants fund outside labs to test them.",
-    "source": "Nature",
-    "url": "https://www.nature.com/articles/d41586-026-04156-y"
+    "headline": "Steam goes fully 64-bit on Windows",
+    "summary": "Valve's Dec 19 client update moves Steam to a fully 64-bit binary on Windows 10 and 11, with new controller support.",
+    "source": "Bluff Parlor",
+    "url": "https://bluffparlor.com/en/blog/pc-gaming-news-64-bit-steam-dlss-4-dec-19-2026/"
    },
    {
-    "id": "epstein-veto-override",
+    "id": "anthropic-100m-validation",
+    "category": "tech",
+    "categoryLabel": "Tech",
+    "headline": "Anthropic commits $100 million to validate AI-discovered hypotheses",
+    "summary": "Anthropic announced funding to validate tens of thousands of biological discoveries identified by Claude AI agents in existing datasets.",
+    "source": "AJVC Sitrep",
+    "url": "https://www.ajvc.dev/tech-news/2026-12-19-tech-news-noon/"
+   },
+   {
+    "id": "mangione-iran-headlines",
     "category": "world",
     "categoryLabel": "World",
-    "headline": "Congress overrides Trump's veto of Epstein files bill in stunning rebuke",
-    "summary": "House 415-5, Senate 98-1 — the Epstein Files Transparency Act II becomes law despite the veto.",
-    "source": "USA Today",
-    "url": "https://www.usatoday.com/story/news/politics/2026/12/17/gop-senate-overrides-trump-veto-epstein-files/93279013007/"
+    "headline": "Mangione sentenced to 35 years; Iran escalates around Strait of Hormuz",
+    "summary": "Saturday's digest leads with Luigi Mangione's 35-year sentence for killing the health insurance CEO and Iran escalating attacks in and beyond the Strait of Hormuz.",
+    "source": "Daily News digest",
+    "url": "https://dn.linfye.com/en/posts/2026-12-19/"
    },
    {
-    "id": "evil-gotham-chess",
-    "category": "memes",
-    "categoryLabel": "Memes",
-    "headline": "'Evil Gotham Chess' tops today's memes",
-    "summary": "A friendly Chess.com bot turning dark mid-game leads MemeStand's Dec 18 rankings.",
-    "source": "MemeStand",
-    "url": "https://memestand.com/archive/2026-12-18.html"
+    "id": "dune-china-premiere-cancelled",
+    "category": "culture",
+    "categoryLabel": "Culture",
+    "headline": "China cancels Dune: Part Three premiere after Dalai Lama costume row",
+    "summary": "The Chinese premiere of Dune: Part Three was cancelled and cinemas in several cities pulled advance screenings.",
+    "source": "One Turn",
+    "url": "https://oneturn.news/topic/culture/"
+   },
+   {
+    "id": "kingdom-hearts-4-game-awards",
+    "category": "culture",
+    "categoryLabel": "Culture",
+    "headline": "Kingdom Hearts 4 and Simpsons: Hit & Run remake buzz from Game Awards",
+    "summary": "Culture signal leads with Kingdom Hearts 4, a potential Simpsons: Hit & Run remake, and the 007 First Light sequel announcement.",
+    "source": "CultureNews",
+    "url": "https://culturenews.com/news/daily-signal-20261219"
    }
   ]
  }
