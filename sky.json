@@ -2,85 +2,85 @@
  "brief": {
   "weather": {
    "place": "HAZEL GREEN, AL",
-   "tempNow": 27,
+   "tempNow": 28,
    "condition": "Sunny",
-   "high": 48,
-   "low": 27,
+   "high": 56,
+   "low": 31,
    "hourly": [
     {
      "label": "NOW",
-     "temp": 27
+     "temp": 28
     },
     {
      "label": "9 AM",
-     "temp": 33
+     "temp": 37
     },
     {
      "label": "12 PM",
-     "temp": 44
+     "temp": 51
     },
     {
      "label": "3 PM",
-     "temp": 47
+     "temp": 55
     },
     {
      "label": "6 PM",
-     "temp": 36
+     "temp": 45
     },
     {
      "label": "9 PM",
-     "temp": 32
+     "temp": 39
     }
    ],
    "rainChanceTodayPct": 0,
-   "rainChanceTonightPct": 5,
+   "rainChanceTonightPct": 10,
    "tonightCondition": "Clear"
   },
   "lookingAhead": {
-   "headline": "Cold sunny Saturday, warming Sun–Tue, rain Tue night into Wed, then a chilly Christmas Eve.",
-   "detail": "Sat Dec 19 sunny 48°/27°, Sun Dec 20 sunny 57°/31°, Mon Dec 21 sunny 61°/39°, Tue Dec 22 partly cloudy 66°/55° (rain 80% at night), Wed Dec 23 rain 66°/37° (80%), Thu Dec 24 partly cloudy 43°/26°, Fri Dec 25 mostly sunny 48°/31°.",
+   "headline": "Sunny and warming through Tuesday, then rain Tue night into Wed and a chilly Christmas Eve.",
+   "detail": "Sun Dec 20 sunny 56°/31°, Mon Dec 21 sunny 61°/37°, Tue Dec 22 mostly cloudy 66°/55° (rain 100% at night), Wed Dec 23 rain/thunder 67°/33° (90%), Thu Dec 24 partly cloudy 39°/25°, Fri Dec 25 sunny 47°/28°, Sat Dec 26 partly cloudy 53°/35°.",
    "entries": [
     {
-     "day": "Sat Dec 19",
-     "high": 48,
-     "low": 27,
-     "note": "Sunny"
-    },
-    {
      "day": "Sun Dec 20",
-     "high": 57,
+     "high": 56,
      "low": 31,
      "note": "Sunny"
     },
     {
      "day": "Mon Dec 21",
      "high": 61,
-     "low": 39,
+     "low": 37,
      "note": "Sunny"
     },
     {
      "day": "Tue Dec 22",
      "high": 66,
      "low": 55,
-     "note": "Partly cloudy, rain 80% night"
+     "note": "Mostly cloudy, rain 100% night"
     },
     {
      "day": "Wed Dec 23",
-     "high": 66,
-     "low": 37,
-     "note": "Rain 80%"
+     "high": 67,
+     "low": 33,
+     "note": "Rain/thunder 90%"
     },
     {
      "day": "Thu Dec 24",
-     "high": 43,
-     "low": 26,
+     "high": 39,
+     "low": 25,
      "note": "Partly cloudy"
     },
     {
      "day": "Fri Dec 25",
-     "high": 48,
-     "low": 31,
-     "note": "Mostly sunny"
+     "high": 47,
+     "low": 28,
+     "note": "Sunny"
+    },
+    {
+     "day": "Sat Dec 26",
+     "high": 53,
+     "low": 35,
+     "note": "Partly cloudy"
     }
    ]
   },
@@ -90,20 +90,14 @@
    "entries": []
   },
   "inbox": {
-   "state": "signals",
-   "summary": "One Google security alert since yesterday: MyCo access on Dec 18 — the access Mors allowed. No orders or deliveries.",
-   "detail": "Google security alert Dec 18 8:35 AM: MyCo was allowed access to some Google Account data (Mors set that up Dec 18). No order/delivery confirmations. Rest was Xbox, Samsung, Battle.net, Canva and Facebook promos/notifications — all skippable.",
-   "rows": [
-    {
-     "label": "Google — Security alert: MyCo access",
-     "detail": "Dec 18, 8:35 AM CST — access Mors allowed",
-     "severity": "info"
-    }
-   ]
+   "state": "quiet",
+   "summary": "Quiet — nothing in the inbox needs you. No security alerts, no orders or deliveries since yesterday.",
+   "detail": "Only Change.org, TikTok notifications and an Xbox promo since yesterday — all skippable.",
+   "rows": []
   },
   "flags": {
    "state": "none",
-   "text": "Nothing urgent today — 5 days to Christmas Eve, 6 days to Christmas / iPhone day.",
+   "text": "Nothing urgent today — 4 days to Christmas Eve, 5 days to Christmas / iPhone day.",
    "nextFlag": {
     "label": "Christmas Eve / iPhone day",
     "targetDate": "2026-12-24",
@@ -405,78 +399,78 @@
  },
  "meta": {
   "schemaVersion": 1,
-  "pourVersion": 30,
-  "pouredAt": "2026-12-19T07:52:00-06:00",
-  "pourLabel": "Poured Saturday, Dec 19 — morning",
+  "pourVersion": 31,
+  "pouredAt": "2026-12-20T07:55:00-06:00",
+  "pourLabel": "Poured Sunday, Dec 20 — morning",
   "displayDate": {
-   "weekday": "Saturday",
-   "monthDay": "Dec 19"
+   "weekday": "Sunday",
+   "monthDay": "Dec 20"
   }
  },
  "world": {
   "stories": [
    {
-    "id": "halo-warcraft-zelda-direct",
+    "id": "ea-savvy-gta6-suspensions",
     "category": "gaming",
     "categoryLabel": "Gaming",
-    "headline": "Halo heads to cinemas, Warcraft to TV; Zelda film Direct set for Dec 22",
-    "summary": "Xbox is expanding its Skydance partnership, and Nintendo will air a Direct dedicated to The Legend of Zelda film on Tuesday, Dec 22 with first footage.",
-    "source": "Warp Pipes",
-    "url": "https://warppipes.com/en/articles/video-game-news-digest-2026-12-19"
+    "headline": "EA to merge with Savvy Games Group; Xbox lifts GTA 6 suspensions",
+    "summary": "Week ending Dec 20: EA merges with Saudi-owned Savvy, Xbox reverses GTA 6 profane-achievement suspensions, and a 007 First Light sequel is in development.",
+    "source": "Compute Lounge",
+    "url": "https://computelounge.com/gaming/2026-12-20.html"
    },
    {
-    "id": "epic-pulls-palworld",
+    "id": "danidev-megabonk",
     "category": "gaming",
     "categoryLabel": "Gaming",
-    "headline": "Epic pulls Palworld, cancels Fortnite crossover",
-    "summary": "Three days after launching on the Epic Games Store, Palworld is no longer for sale there and the planned Fortnite collab is off; buyers were refunded and gifted the game.",
-    "source": "Plox Games",
-    "url": "https://plox.games/news/2026-12-19"
+    "headline": "Megabonk's secret creator 'vedinad' revealed as DaniDev",
+    "summary": "The solo dev behind the viral roguelike Megabonk is YouTuber DaniDev — plus OG CS bankruptcy in Denmark and Naruto: Ninja Duel set for a 2027 global mobile launch.",
+    "source": "Dark Side Alliance",
+    "url": "https://www.darksidealliance.com/articles/holonet-news/gaming-news-updates/263237-gaming-news-updates-dec-20-2026-8-00-am-et"
    },
    {
-    "id": "steam-64-bit",
+    "id": "gemini-helium-muse-glimmer",
     "category": "tech",
     "categoryLabel": "Tech",
-    "headline": "Steam goes fully 64-bit on Windows",
-    "summary": "Valve's Dec 19 client update moves Steam to a fully 64-bit binary on Windows 10 and 11, with new controller support.",
-    "source": "Bluff Parlor",
-    "url": "https://bluffparlor.com/en/blog/pc-gaming-news-64-bit-steam-dlss-4-dec-19-2026/"
+    "headline": "Gemini Helium matches Claude Opus 5.5 at a third of the cost",
+    "summary": "Google's Gemini Helium ties Opus on the Intelligence Index far cheaper, and Meta's Muse Glimmer 1.5 is the top open-weights model under 40B.",
+    "source": "The Daily Token",
+    "url": "https://thedailytoken.news/brief/2026-12-20"
    },
    {
-    "id": "anthropic-100m-validation",
+    "id": "neel-nanda-deepmind",
     "category": "tech",
     "categoryLabel": "Tech",
-    "headline": "Anthropic commits $100 million to validate AI-discovered hypotheses",
-    "summary": "Anthropic announced funding to validate tens of thousands of biological discoveries identified by Claude AI agents in existing datasets.",
-    "source": "AJVC Sitrep",
-    "url": "https://www.ajvc.dev/tech-news/2026-12-19-tech-news-noon/"
+    "headline": "Neel Nanda leaves Google DeepMind, warns we could lose control of AI",
+    "summary": "One of AI safety's best-known researchers departs with a warning, while OpenAI says its researchers no longer track every Codex decision.",
+    "source": "AI Morning Brief",
+    "url": "https://www.aimorningbrief.dev/brief/2026-12-20"
    },
    {
-    "id": "mangione-iran-headlines",
+    "id": "senate-defence-bill",
     "category": "world",
     "categoryLabel": "World",
-    "headline": "Mangione sentenced to 35 years; Iran escalates around Strait of Hormuz",
-    "summary": "Saturday's digest leads with Luigi Mangione's 35-year sentence for killing the health insurance CEO and Iran escalating attacks in and beyond the Strait of Hormuz.",
+    "headline": "US Senate blocks defence bill, ending 65-year streak",
+    "summary": "Also today: Russia hits Ukrainian bridges as Kyiv strikes Kerch, Romania blames Russia for Black Sea ship attacks, and Jordan executes three over a church shooting.",
     "source": "Daily News digest",
-    "url": "https://dn.linfye.com/en/posts/2026-12-19/"
+    "url": "https://dn.linfye.com/en/posts/2026-12-20/"
    },
    {
-    "id": "dune-china-premiere-cancelled",
+    "id": "iran-gta6-ban",
     "category": "culture",
     "categoryLabel": "Culture",
-    "headline": "China cancels Dune: Part Three premiere after Dalai Lama costume row",
-    "summary": "The Chinese premiere of Dune: Part Three was cancelled and cinemas in several cities pulled advance screenings.",
+    "headline": "Iran bans sale of GTA VI over violence and nudity",
+    "summary": "Iran's gaming regulator banned GTA VI sales; China also cancelled the Dune: Part Three premiere after the Dalai Lama costume row.",
     "source": "One Turn",
     "url": "https://oneturn.news/topic/culture/"
    },
    {
-    "id": "kingdom-hearts-4-game-awards",
+    "id": "chalamet-snl-ai",
     "category": "culture",
     "categoryLabel": "Culture",
-    "headline": "Kingdom Hearts 4 and Simpsons: Hit & Run remake buzz from Game Awards",
-    "summary": "Culture signal leads with Kingdom Hearts 4, a potential Simpsons: Hit & Run remake, and the 007 First Light sequel announcement.",
-    "source": "CultureNews",
-    "url": "https://culturenews.com/news/daily-signal-20261219"
+    "headline": "Timothée Chalamet calls for AI 'guardrails' in SNL speech",
+    "summary": "Chalamet and Charli xcx rocked Saturday Night Live, with Chalamet using the goodnights to push for AI guardrails.",
+    "source": "A River of News",
+    "url": "http://ariverofnews.com/culture/2026/12/20/"
    }
   ]
  }
