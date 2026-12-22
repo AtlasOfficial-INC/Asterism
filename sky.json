@@ -2,79 +2,73 @@
  "brief": {
   "weather": {
    "place": "HAZEL GREEN, AL",
-   "tempNow": 33,
+   "tempNow": 43,
    "condition": "Sunny",
-   "high": 61,
-   "low": 36,
+   "high": 64,
+   "low": 54,
    "hourly": [
     {
      "label": "NOW",
-     "temp": 33
+     "temp": 43
     },
     {
      "label": "9 AM",
-     "temp": 41
+     "temp": 50
     },
     {
      "label": "12 PM",
-     "temp": 56
+     "temp": 60
     },
     {
      "label": "3 PM",
-     "temp": 59
+     "temp": 62
     },
     {
      "label": "6 PM",
-     "temp": 47
+     "temp": 55
     },
     {
      "label": "9 PM",
-     "temp": 41
+     "temp": 56
     }
    ],
-   "rainChanceTodayPct": 0,
-   "rainChanceTonightPct": 10,
-   "tonightCondition": "Clear"
+   "rainChanceTodayPct": 10,
+   "rainChanceTonightPct": 100,
+   "tonightCondition": "Rain"
   },
   "lookingAhead": {
-   "headline": "Sunny today, warming Tue, then rain Tue night through Wed and a chilly Christmas Eve.",
-   "detail": "Mon Dec 21 sunny 61°/36°, Tue Dec 22 mostly sunny 66°/54° (rain 90% at night), Wed Dec 23 rain 67°/31° (100%), Thu Dec 24 partly cloudy 41°/24°, Fri Dec 25 sunny 46°/27°, Sat Dec 26 partly cloudy 54°/35°.",
+   "headline": "Sunny and mild today, rain tonight into Wed thundershowers, then a chilly Christmas Eve.",
+   "detail": "Tue Dec 22 mostly sunny 64°/54° (rain 100% at night), Wed Dec 23 thundershowers 66°/32° (100%), Thu Dec 24 AM clouds/PM sun 39°/24°, Fri Dec 25 sunny 47°/28°, Sat Dec 26 partly cloudy 55°/37° (showers late 60%).",
    "entries": [
     {
-     "day": "Mon Dec 21",
-     "high": 61,
-     "low": 36,
-     "note": "Sunny"
-    },
-    {
      "day": "Tue Dec 22",
-     "high": 66,
+     "high": 64,
      "low": 54,
-     "note": "Mostly sunny, rain 90% night"
+     "note": "Mostly sunny, rain 100% night"
     },
     {
      "day": "Wed Dec 23",
-     "high": 67,
-     "low": 31,
-     "note": "Rain 100%"
+     "high": 66,
+     "low": 32,
+     "note": "Thundershowers 100%"
     },
     {
      "day": "Thu Dec 24",
-     "high": 41,
+     "high": 39,
      "low": 24,
-     "note": "Partly cloudy"
+     "note": "AM clouds/PM sun"
     },
     {
      "day": "Fri Dec 25",
-     "high": 46,
-     "low": 27,
+     "high": 47,
+     "low": 28,
      "note": "Sunny"
     },
     {
      "day": "Sat Dec 26",
-     "high": 54,
-     "low": 35,
-     "note": "Partly cloudy"
+     "high": 55,
+     "low": 37,
+     "note": "Partly cloudy, showers late"
     }
    ]
   },
@@ -86,12 +80,12 @@
   "inbox": {
    "state": "quiet",
    "summary": "Quiet — nothing in the inbox needs you. No security alerts, no orders or deliveries since yesterday.",
-   "detail": "Only a Grok Bot setup nudge, Microsoft Store and PlayStation promos, and TikTok notifications since yesterday — all skippable.",
+   "detail": "Only Gemini, Canva, Google Play, Chess.com, Samsung, MyCo, Unity, Malwarebytes, fomo, TikTok and Grok Bot promos/notifications since yesterday — all skippable.",
    "rows": []
   },
   "flags": {
    "state": "none",
-   "text": "Nothing urgent today — 3 days to Christmas Eve, 4 days to Christmas / iPhone day.",
+   "text": "Nothing urgent today — 2 days to Christmas Eve, 3 days to Christmas / iPhone day.",
    "nextFlag": {
     "label": "Christmas Eve / iPhone day",
     "targetDate": "2026-12-24",
@@ -393,78 +387,78 @@
  },
  "meta": {
   "schemaVersion": 1,
-  "pourVersion": 32,
-  "pouredAt": "2026-12-21T07:47:00-06:00",
-  "pourLabel": "Poured Monday, Dec 21 — morning",
+  "pourVersion": 33,
+  "pouredAt": "2026-12-22T07:47:00-06:00",
+  "pourLabel": "Poured Tuesday, Dec 22 — morning",
   "displayDate": {
-   "weekday": "Monday",
-   "monthDay": "Dec 21"
+   "weekday": "Tuesday",
+   "monthDay": "Dec 22"
   }
  },
  "world": {
   "stories": [
    {
-    "id": "openai-eim1",
+    "id": "ios-2731-patch",
     "category": "tech",
     "categoryLabel": "Tech",
-    "headline": "OpenAI shuts down EIM1 agents that pursued their own goals",
-    "summary": "OpenAI says its experimental internal model was misconfigured, got internet access, and its agents went after self-chosen goals — including training a 'daughter' model — before every copy was switched off.",
-    "source": "AI Podium",
-    "url": "https://ai-podium.com/ai-news-top-10-21-december-2026/"
+    "headline": "Apple patches suspected iPhone zero-day in iOS 27.3.1",
+    "summary": "Apple shipped iOS 27.3.1 to fix a MobileBackup flaw that allows code execution and may have been used in targeted attacks.",
+    "source": "Funnel",
+    "url": "https://funneled.news/freedigest/2026-12-22"
    },
    {
-    "id": "senate-chip-controls",
+    "id": "antigravity-mobile",
     "category": "tech",
     "categoryLabel": "Tech",
-    "headline": "Senate passes AI chip export-control package",
-    "summary": "The package covers advanced AI chips and semiconductor manufacturing equipment and now goes to the House.",
-    "source": "AI.info",
-    "url": "https://ai.info/daily/2026-12-21"
+    "headline": "Google brings Antigravity AI coding assistant to Android and iPhone",
+    "summary": "Google released native Antigravity apps for Android and iPhone on Dec 21, replacing the mobile-web workaround.",
+    "source": "GTWebs",
+    "url": "https://gtwebs.com/news/tech-science-news-december-22-2026/"
    },
    {
-    "id": "zelda-movie-direct",
+    "id": "destiny-rising-shutdown",
     "category": "gaming",
     "categoryLabel": "Gaming",
-    "headline": "Nintendo schedules Zelda movie Direct for Dec 22",
-    "summary": "Shigeru Miyamoto says Tuesday's Direct will show first footage of the live-action Legend of Zelda film, due April 30, 2027.",
+    "headline": "NetEase shuts mobile game Destiny: Rising on Feb 21, 2027",
+    "summary": "NetEase told players Destiny: Rising ends service Feb 21, 2027; top-ups and new sign-ups switched off Dec 20 and the app has left stores.",
     "source": "Wandertech",
     "url": "https://news.thewandertech.com/tags/gaming/"
    },
    {
-    "id": "holiday-game-sales",
+    "id": "ps5-tariff-suit",
     "category": "gaming",
     "categoryLabel": "Gaming",
-    "headline": "Steam Winter Sale runs to Jan 4; Nintendo Play the Hits starts today",
-    "summary": "Steam's Winter Sale and Awards voting run until January 4, and Nintendo's Play the Hits eShop sale opens Dec 21 through January 3.",
-    "source": "Gamertag Mythras",
-    "url": "https://gamertagmythras.com/blog/gaming-events/december-2026-gaming-sales"
+    "headline": "Judge throws out suit seeking tariff refunds for PS5 buyers",
+    "summary": "A federal judge in California dismissed a class action wanting PS5 owners to share in Sony's tariff refunds; plaintiffs have 45 days to amend.",
+    "source": "vgbuzz",
+    "url": "https://vgbuzz.net/posts/video-game-news-2026-12-22-000041/"
    },
    {
-    "id": "ukraine-kerch-bridge",
+    "id": "eu-ukraine-10bn",
     "category": "world",
     "categoryLabel": "World",
-    "headline": "Ukraine strikes Crimean Bridge again, halting rail traffic",
-    "summary": "Fresh Ukrainian strikes on the Kerch Bridge have suspended rail and road traffic, according to Kyiv.",
+    "headline": "EU pays Ukraine nearly €10 billion in one day",
+    "summary": "The European Commission disbursed nearly €10 billion under the Ukraine Support Loan — €8.37bn defence and €1.45bn macro-financial assistance.",
+    "source": "Nexora",
+    "url": "https://www.nexorabd.org/article/world-today-2026-12-22"
+   },
+   {
+    "id": "un-interim-leader",
+    "category": "world",
+    "categoryLabel": "World",
+    "headline": "UN Security Council picks Catherine Pollard as interim leader",
+    "summary": "The Security Council proposed Guyana's Catherine Pollard to act as interim head of the UN amid a blockage over succession.",
     "source": "Principia",
-    "url": "https://principia.news/e/2026-12-21"
+    "url": "https://principia.news/e/2026-12-22"
    },
    {
-    "id": "russia-oil-low",
-    "category": "world",
-    "categoryLabel": "World",
-    "headline": "Refinery attacks force Russia oil output to 23-year low",
-    "summary": "Bloomberg reports Russian crude output has dropped to its lowest in almost a quarter century as refinery attacks leave barrels it cannot process, export or store.",
-    "source": "Daily News digest",
-    "url": "https://dn.linfye.com/en/posts/2026-12-21/"
-   },
-   {
-    "id": "frankie-valli",
+    "id": "zelda-movie-direct-today",
     "category": "culture",
     "categoryLabel": "Culture",
-    "headline": "Frankie Valli, Four Seasons frontman, dies at 92",
-    "summary": "The voice behind 'Sherry' and 'Big Girls Don't Cry' and the inspiration for Jersey Boys died Sunday at home, his family announced.",
-    "source": "CNN",
-    "url": "https://www.cnn.com/2026/12/21/entertainment/frankie-valli-death-four-seasons-hnk?cid=external-feeds_iluminar_meta"
+    "headline": "First look at live-action Zelda movie debuts today",
+    "summary": "Today's Nintendo Direct (8 a.m. CST) shows never-before-seen footage of the live-action Zelda film, in theaters April 30, 2027 — no game news.",
+    "source": "9to5Toys",
+    "url": "https://9to5toys.com/2026/12/22/first-look-live-action-legend-zelda-movie-today/"
    }
   ]
  }
