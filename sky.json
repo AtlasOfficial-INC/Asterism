@@ -2,60 +2,54 @@
  "brief": {
   "weather": {
    "place": "HAZEL GREEN, AL",
-   "tempNow": 43,
-   "condition": "Sunny",
-   "high": 64,
-   "low": 54,
+   "tempNow": 60,
+   "condition": "Cloudy",
+   "high": 67,
+   "low": 31,
    "hourly": [
     {
      "label": "NOW",
-     "temp": 43
-    },
-    {
-     "label": "9 AM",
-     "temp": 50
-    },
-    {
-     "label": "12 PM",
      "temp": 60
     },
     {
-     "label": "3 PM",
+     "label": "9 AM",
      "temp": 62
     },
     {
+     "label": "12 PM",
+     "temp": 64
+    },
+    {
+     "label": "3 PM",
+     "temp": 66
+    },
+    {
      "label": "6 PM",
-     "temp": 55
+     "temp": 63
     },
     {
      "label": "9 PM",
-     "temp": 56
+     "temp": 54
     }
    ],
-   "rainChanceTodayPct": 10,
-   "rainChanceTonightPct": 100,
-   "tonightCondition": "Rain"
+   "rainChanceTodayPct": 100,
+   "rainChanceTonightPct": 10,
+   "tonightCondition": "Cloudy"
   },
   "lookingAhead": {
-   "headline": "Sunny and mild today, rain tonight into Wed thundershowers, then a chilly Christmas Eve.",
-   "detail": "Tue Dec 22 mostly sunny 64°/54° (rain 100% at night), Wed Dec 23 thundershowers 66°/32° (100%), Thu Dec 24 AM clouds/PM sun 39°/24°, Fri Dec 25 sunny 47°/28°, Sat Dec 26 partly cloudy 55°/37° (showers late 60%).",
+   "headline": "Storms this afternoon, then a hard chill for Christmas Eve — 39°/25° and dry.",
+   "detail": "Wed Dec 23 thunderstorms 67°/31° (rain 100% noon-6pm, wind advisory until midnight), Thu Dec 24 AM clouds/PM sun 39°/25°, Fri Dec 25 sunny 47°/28°, Sat Dec 26 partly cloudy 55°/37° (showers late).",
    "entries": [
     {
-     "day": "Tue Dec 22",
-     "high": 64,
-     "low": 54,
-     "note": "Mostly sunny, rain 100% night"
-    },
-    {
      "day": "Wed Dec 23",
-     "high": 66,
-     "low": 32,
-     "note": "Thundershowers 100%"
+     "high": 67,
+     "low": 31,
+     "note": "Thunderstorms, wind advisory"
     },
     {
      "day": "Thu Dec 24",
      "high": 39,
-     "low": 24,
+     "low": 25,
      "note": "AM clouds/PM sun"
     },
     {
@@ -80,16 +74,16 @@
   "inbox": {
    "state": "quiet",
    "summary": "Quiet — nothing in the inbox needs you. No security alerts, no orders or deliveries since yesterday.",
-   "detail": "Only Gemini, Canva, Google Play, Chess.com, Samsung, MyCo, Unity, Malwarebytes, fomo, TikTok and Grok Bot promos/notifications since yesterday — all skippable.",
+   "detail": "Only Blizzard, Xbox, Internet Archive, TikTok, AudioPen, Gemini, Canva and Google Play promos/notifications since yesterday — all skippable.",
    "rows": []
   },
   "flags": {
    "state": "none",
-   "text": "Nothing urgent today — 2 days to Christmas Eve, 3 days to Christmas / iPhone day.",
+   "text": "Nothing urgent today — storms this afternoon, then 1 day to Christmas Eve, 2 days to Christmas / iPhone day.",
    "nextFlag": {
     "label": "Christmas Eve / iPhone day",
     "targetDate": "2026-12-24",
-    "detail": "98% Christmas Eve per Grandma"
+    "detail": "Tomorrow"
    }
   }
  },
@@ -387,78 +381,78 @@
  },
  "meta": {
   "schemaVersion": 1,
-  "pourVersion": 33,
-  "pouredAt": "2026-12-22T07:47:00-06:00",
-  "pourLabel": "Poured Tuesday, Dec 22 — morning",
+  "pourVersion": 34,
+  "pouredAt": "2026-12-23T07:47:00-06:00",
+  "pourLabel": "Poured Wednesday, Dec 23 — morning",
   "displayDate": {
-   "weekday": "Tuesday",
-   "monthDay": "Dec 22"
+   "weekday": "Wednesday",
+   "monthDay": "Dec 23"
   }
  },
  "world": {
   "stories": [
    {
-    "id": "ios-2731-patch",
+    "id": "ftc-roblox",
     "category": "tech",
     "categoryLabel": "Tech",
-    "headline": "Apple patches suspected iPhone zero-day in iOS 27.3.1",
-    "summary": "Apple shipped iOS 27.3.1 to fix a MobileBackup flaw that allows code execution and may have been used in targeted attacks.",
-    "source": "Funnel",
-    "url": "https://funneled.news/freedigest/2026-12-22"
+    "headline": "FTC is suing Roblox over its child safety claims",
+    "summary": "The FTC suit leads today's tech brief.",
+    "source": "Trace",
+    "url": "https://www.yourtrace.online/brief/2026-12-23"
    },
    {
-    "id": "antigravity-mobile",
+    "id": "spacex-starship",
     "category": "tech",
     "categoryLabel": "Tech",
-    "headline": "Google brings Antigravity AI coding assistant to Android and iPhone",
-    "summary": "Google released native Antigravity apps for Android and iPhone on Dec 21, replacing the mobile-web workaround.",
-    "source": "GTWebs",
-    "url": "https://gtwebs.com/news/tech-science-news-december-22-2026/"
+    "headline": "SpaceX has recovered both Starship stages from the same flight",
+    "summary": "First full recovery of an orbital rocket, landing in Texas.",
+    "source": "Trace / Reuters",
+    "url": "https://www.yourtrace.online/brief/2026-12-23"
    },
    {
-    "id": "destiny-rising-shutdown",
+    "id": "zelda-trailer",
     "category": "gaming",
     "categoryLabel": "Gaming",
-    "headline": "NetEase shuts mobile game Destiny: Rising on Feb 21, 2027",
-    "summary": "NetEase told players Destiny: Rising ends service Feb 21, 2027; top-ups and new sign-ups switched off Dec 20 and the app has left stores.",
-    "source": "Wandertech",
-    "url": "https://news.thewandertech.com/tags/gaming/"
+    "headline": "Zelda live-action movie trailer out; film opens April 30, 2027",
+    "summary": "Nintendo's Direct showed Ganondorf, Impa and Beedle, plus a tribute to Sam Neill. Link still silent.",
+    "source": "Plox Games",
+    "url": "http://plox.games/news/2026-12-23"
    },
    {
-    "id": "ps5-tariff-suit",
+    "id": "xbox-outage",
     "category": "gaming",
     "categoryLabel": "Gaming",
-    "headline": "Judge throws out suit seeking tariff refunds for PS5 buyers",
-    "summary": "A federal judge in California dismissed a class action wanting PS5 owners to share in Sony's tariff refunds; plaintiffs have 45 days to amend.",
-    "source": "vgbuzz",
-    "url": "https://vgbuzz.net/posts/video-game-news-2026-12-22-000041/"
+    "headline": "Roughly 6.5-hour Xbox Live outage blocked sign-ins and digital games",
+    "summary": "Game Pass and GTA 6 included; Microsoft says it was not a cyberattack.",
+    "source": "Plox Games",
+    "url": "http://plox.games/news/2026-12-23"
    },
    {
-    "id": "eu-ukraine-10bn",
+    "id": "kotor-remake",
+    "category": "gaming",
+    "categoryLabel": "Gaming",
+    "headline": "KOTOR remake won't be day-one on Game Pass; Switch 2 version announced",
+    "summary": "Saber says it has no idea why the Game Pass logo appeared on the leaked trailer.",
+    "source": "Plox Games",
+    "url": "http://plox.games/news/2026-12-23"
+   },
+   {
+    "id": "ukraine-ceasefire",
     "category": "world",
     "categoryLabel": "World",
-    "headline": "EU pays Ukraine nearly €10 billion in one day",
-    "summary": "The European Commission disbursed nearly €10 billion under the Ukraine Support Loan — €8.37bn defence and €1.45bn macro-financial assistance.",
-    "source": "Nexora",
-    "url": "https://www.nexorabd.org/article/world-today-2026-12-22"
+    "headline": "Russia launches heavy missile attack on Ukraine hours before Christmas ceasefire",
+    "summary": "At least 14 killed in overnight attacks; 48-hour holiday ceasefire due 2100 GMT Wednesday.",
+    "source": "Reuters",
+    "url": "https://www.reuters.com/world/europe/russia-launches-heavy-missile-attack-ukraine-hours-before-christmas-ceasefire-2026-12-23/"
    },
    {
-    "id": "un-interim-leader",
-    "category": "world",
-    "categoryLabel": "World",
-    "headline": "UN Security Council picks Catherine Pollard as interim leader",
-    "summary": "The Security Council proposed Guyana's Catherine Pollard to act as interim head of the UN amid a blockage over succession.",
-    "source": "Principia",
-    "url": "https://principia.news/e/2026-12-22"
-   },
-   {
-    "id": "zelda-movie-direct-today",
+    "id": "clint-eastwood",
     "category": "culture",
     "categoryLabel": "Culture",
-    "headline": "First look at live-action Zelda movie debuts today",
-    "summary": "Today's Nintendo Direct (8 a.m. CST) shows never-before-seen footage of the live-action Zelda film, in theaters April 30, 2027 — no game news.",
-    "source": "9to5Toys",
-    "url": "https://9to5toys.com/2026/12/22/first-look-live-action-legend-zelda-movie-today/"
+    "headline": "Clint Eastwood has died at 96",
+    "summary": "Reuters' morning roundup also covers Anthropic's AI agents review and the UN heading into 2027 without a permanent leader.",
+    "source": "Reuters",
+    "url": "https://www.reuters.com/podcasts/red-cross-hq-anthropics-ai-agents-un-caretaker-clint-eastwood-2026-12-23/"
    }
   ]
  }
