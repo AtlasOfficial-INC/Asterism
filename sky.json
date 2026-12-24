@@ -2,87 +2,84 @@
  "brief": {
   "weather": {
    "place": "HAZEL GREEN, AL",
-   "tempNow": 60,
+   "tempNow": 34,
    "condition": "Cloudy",
-   "high": 67,
-   "low": 31,
+   "high": 40,
+   "low": 24,
    "hourly": [
     {
      "label": "NOW",
-     "temp": 60
+     "temp": 34
     },
     {
      "label": "9 AM",
-     "temp": 62
+     "temp": 35
     },
     {
      "label": "12 PM",
-     "temp": 64
+     "temp": 37
     },
     {
      "label": "3 PM",
-     "temp": 66
+     "temp": 39
     },
     {
      "label": "6 PM",
-     "temp": 63
+     "temp": 34
     },
     {
      "label": "9 PM",
-     "temp": 54
+     "temp": 31
     }
    ],
-   "rainChanceTodayPct": 100,
-   "rainChanceTonightPct": 10,
-   "tonightCondition": "Cloudy"
+   "rainChanceTodayPct": 50,
+   "rainChanceTonightPct": 1,
+   "tonightCondition": "Partly Cloudy"
   },
   "lookingAhead": {
-   "headline": "Storms this afternoon, then a hard chill for Christmas Eve — 39°/25° and dry.",
-   "detail": "Wed Dec 23 thunderstorms 67°/31° (rain 100% noon-6pm, wind advisory until midnight), Thu Dec 24 AM clouds/PM sun 39°/25°, Fri Dec 25 sunny 47°/28°, Sat Dec 26 partly cloudy 55°/37° (showers late).",
+   "headline": "Cold Christmas Eve with AM snow showers possible, then a sunny Christmas Day — 46°/27°.",
+   "detail": "Thu Dec 24 cloudy to partly cloudy 40°/24° (AM snow showers ~50% around 9am), Fri Dec 25 sunny 46°/27° with 0% rain.",
    "entries": [
     {
-     "day": "Wed Dec 23",
-     "high": 67,
-     "low": 31,
-     "note": "Thunderstorms, wind advisory"
-    },
-    {
      "day": "Thu Dec 24",
-     "high": 39,
-     "low": 25,
-     "note": "AM clouds/PM sun"
+     "high": 40,
+     "low": 24,
+     "note": "AM snow showers, clearing"
     },
     {
      "day": "Fri Dec 25",
-     "high": 47,
-     "low": 28,
+     "high": 46,
+     "low": 27,
      "note": "Sunny"
-    },
-    {
-     "day": "Sat Dec 26",
-     "high": 55,
-     "low": 37,
-     "note": "Partly cloudy, showers late"
     }
    ]
   },
   "calendar": {
-   "state": "clear",
-   "summary": "Nothing on the calendar — clear day, do what you want with it. Next up: Christmas Eve / iphone day Dec 24, Christmas / iphone day Dec 25.",
-   "entries": []
+   "state": "events",
+   "summary": "Christmas Eve — and iphone day, all day. Tomorrow: Christmas Day / iphone day.",
+   "entries": [
+    {
+     "title": "iphone day",
+     "startLabel": "All day"
+    },
+    {
+     "title": "Christmas Eve",
+     "startLabel": "All day"
+    }
+   ]
   },
   "inbox": {
    "state": "quiet",
    "summary": "Quiet — nothing in the inbox needs you. No security alerts, no orders or deliveries since yesterday.",
-   "detail": "Only Blizzard, Xbox, Internet Archive, TikTok, AudioPen, Gemini, Canva and Google Play promos/notifications since yesterday — all skippable.",
+   "detail": "Only Malwarebytes, Change.org, TikTok and Battle.net/Blizzard promos/notifications since yesterday — all skippable.",
    "rows": []
   },
   "flags": {
-   "state": "none",
-   "text": "Nothing urgent today — storms this afternoon, then 1 day to Christmas Eve, 2 days to Christmas / iPhone day.",
+   "state": "urgent",
+   "text": "iPhone day is today — Christmas Eve, 1 day to Christmas. Record the unboxing, crank Liquid Glass to ultra clear, KEEP THE BOX, set up Apple Cash.",
    "nextFlag": {
-    "label": "Christmas Eve / iPhone day",
-    "targetDate": "2026-12-24",
+    "label": "Christmas Day / iPhone day",
+    "targetDate": "2026-12-25",
     "detail": "Tomorrow"
    }
   }
@@ -381,78 +378,78 @@
  },
  "meta": {
   "schemaVersion": 1,
-  "pourVersion": 34,
-  "pouredAt": "2026-12-23T07:47:00-06:00",
-  "pourLabel": "Poured Wednesday, Dec 23 — morning",
+  "pourVersion": 35,
+  "pouredAt": "2026-12-24T07:47:00-06:00",
+  "pourLabel": "Poured Thursday, Dec 24 — Christmas Eve morning",
   "displayDate": {
-   "weekday": "Wednesday",
-   "monthDay": "Dec 23"
+   "weekday": "Thursday",
+   "monthDay": "Dec 24"
   }
  },
  "world": {
   "stories": [
    {
-    "id": "ftc-roblox",
+    "id": "ai-qa-square-capcom",
+    "category": "gaming",
+    "categoryLabel": "Gaming",
+    "headline": "Square Enix and Capcom put AI on QA duty but keep creative work human",
+    "summary": "AI agents handle error-checking and QA automation; design and game feel stay with people.",
+    "source": "GamerQuant",
+    "url": "https://gamerquant.com/news/"
+   },
+   {
+    "id": "crimson-desert-switch2",
+    "category": "gaming",
+    "categoryLabel": "Gaming",
+    "headline": "Crimson Desert coming to Switch 2 in first half of 2027; Fortnite FTC refunds landing",
+    "summary": "Pearl Abyss also announced a new Desert MMO, and eligible Fortnite players are getting a fresh round of settlement refunds.",
+    "source": "Dark Side Alliance",
+    "url": "https://www.darksidealliance.com/articles/holonet-news/gaming-news-updates/263547-gaming-news-updates-dec-24-2026-8-am-et"
+   },
+   {
+    "id": "ios-27-3-1",
     "category": "tech",
     "categoryLabel": "Tech",
-    "headline": "FTC is suing Roblox over its child safety claims",
-    "summary": "The FTC suit leads today's tech brief.",
-    "source": "Trace",
-    "url": "https://www.yourtrace.online/brief/2026-12-23"
+    "headline": "Apple released iOS 27.3.1 with critical security fixes",
+    "summary": "This week's tech roundup flags it as an update not to ignore.",
+    "source": "Unboxholics",
+    "url": "https://unboxholics.com/en/stories/141281-top-news-of-the-week-dec-24-2026"
    },
    {
-    "id": "spacex-starship",
-    "category": "tech",
-    "categoryLabel": "Tech",
-    "headline": "SpaceX has recovered both Starship stages from the same flight",
-    "summary": "First full recovery of an orbital rocket, landing in Texas.",
-    "source": "Trace / Reuters",
-    "url": "https://www.yourtrace.online/brief/2026-12-23"
-   },
-   {
-    "id": "zelda-trailer",
+    "id": "silksong-steelslayer",
     "category": "gaming",
     "categoryLabel": "Gaming",
-    "headline": "Zelda live-action movie trailer out; film opens April 30, 2027",
-    "summary": "Nintendo's Direct showed Ganondorf, Impa and Beedle, plus a tribute to Sam Neill. Link still silent.",
-    "source": "Plox Games",
-    "url": "http://plox.games/news/2026-12-23"
+    "headline": "Hollow Knight: Silksong's Steelslayer expansion arrives in 2027, free for all players",
+    "summary": "Team Cherry's second free expansion is led by Steel Assassin Sharpe, with new boss fights and tools.",
+    "source": "GameKove",
+    "url": "https://GameKove.com/news/"
    },
    {
-    "id": "xbox-outage",
-    "category": "gaming",
-    "categoryLabel": "Gaming",
-    "headline": "Roughly 6.5-hour Xbox Live outage blocked sign-ins and digital games",
-    "summary": "Game Pass and GTA 6 included; Microsoft says it was not a cyberattack.",
-    "source": "Plox Games",
-    "url": "http://plox.games/news/2026-12-23"
-   },
-   {
-    "id": "kotor-remake",
-    "category": "gaming",
-    "categoryLabel": "Gaming",
-    "headline": "KOTOR remake won't be day-one on Game Pass; Switch 2 version announced",
-    "summary": "Saber says it has no idea why the Game Pass logo appeared on the leaked trailer.",
-    "source": "Plox Games",
-    "url": "http://plox.games/news/2026-12-23"
-   },
-   {
-    "id": "ukraine-ceasefire",
+    "id": "us-china-truce",
     "category": "world",
     "categoryLabel": "World",
-    "headline": "Russia launches heavy missile attack on Ukraine hours before Christmas ceasefire",
-    "summary": "At least 14 killed in overnight attacks; 48-hour holiday ceasefire due 2100 GMT Wednesday.",
+    "headline": "US-China trade truce extension lends Christmas lift to stocks",
+    "summary": "The tariff-capping Busan agreement is extended six months to July 10.",
     "source": "Reuters",
-    "url": "https://www.reuters.com/world/europe/russia-launches-heavy-missile-attack-ukraine-hours-before-christmas-ceasefire-2026-12-23/"
+    "url": "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-24/"
    },
    {
-    "id": "clint-eastwood",
+    "id": "ukraine-ceasefire-monitor",
+    "category": "world",
+    "categoryLabel": "World",
+    "headline": "US to monitor Christmas ceasefire in Ukraine, Kyiv says",
+    "summary": "The monitoring mechanism sits within US European Command with Ukrainian and Russian representatives.",
+    "source": "Reuters",
+    "url": "https://www.reuters.com/world/europe/us-monitor-christmas-ceasefire-ukraine-kyiv-says-2026-12-24/"
+   },
+   {
+    "id": "kyiv-ballet",
     "category": "culture",
     "categoryLabel": "Culture",
-    "headline": "Clint Eastwood has died at 96",
-    "summary": "Reuters' morning roundup also covers Anthropic's AI agents review and the UN heading into 2027 without a permanent leader.",
+    "headline": "Ukraine premieres Christmas Eve ballet at theater hit by Russian drone",
+    "summary": "Kyiv's National Opera House debuts Shchedryk: One Song, Millions of Lives on Christmas Eve.",
     "source": "Reuters",
-    "url": "https://www.reuters.com/podcasts/red-cross-hq-anthropics-ai-agents-un-caretaker-clint-eastwood-2026-12-23/"
+    "url": "https://www.reuters.com/lifestyle/ukraine-premieres-christmas-eve-ballet-theater-hit-by-russian-drone-2026-12-23/"
    }
   ]
  }
