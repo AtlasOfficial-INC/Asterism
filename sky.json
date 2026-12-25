@@ -2,85 +2,85 @@
  "brief": {
   "weather": {
    "place": "HAZEL GREEN, AL",
-   "tempNow": 34,
-   "condition": "Cloudy",
-   "high": 40,
-   "low": 24,
+   "tempNow": 26,
+   "condition": "Sunny",
+   "high": 46,
+   "low": 27,
    "hourly": [
     {
      "label": "NOW",
-     "temp": 34
+     "temp": 26
     },
     {
      "label": "9 AM",
-     "temp": 35
+     "temp": 31
     },
     {
      "label": "12 PM",
-     "temp": 37
+     "temp": 42
     },
     {
      "label": "3 PM",
-     "temp": 39
+     "temp": 45
     },
     {
      "label": "6 PM",
-     "temp": 34
+     "temp": 37
     },
     {
      "label": "9 PM",
-     "temp": 31
+     "temp": 32
     }
    ],
-   "rainChanceTodayPct": 50,
+   "rainChanceTodayPct": 0,
    "rainChanceTonightPct": 1,
-   "tonightCondition": "Partly Cloudy"
+   "tonightCondition": "Mostly Clear"
   },
   "lookingAhead": {
-   "headline": "Cold Christmas Eve with AM snow showers possible, then a sunny Christmas Day — 46°/27°.",
-   "detail": "Thu Dec 24 cloudy to partly cloudy 40°/24° (AM snow showers ~50% around 9am), Fri Dec 25 sunny 46°/27° with 0% rain.",
+   "headline": "Sunny Christmas Day, then a warmer Saturday — 54°/39° with rain late.",
+   "detail": "Fri Dec 25 sunny 46°/27°, rain 0%. Sat Dec 26 partly cloudy 54°/39°, rain late at night.",
    "entries": [
-    {
-     "day": "Thu Dec 24",
-     "high": 40,
-     "low": 24,
-     "note": "AM snow showers, clearing"
-    },
     {
      "day": "Fri Dec 25",
      "high": 46,
      "low": 27,
      "note": "Sunny"
+    },
+    {
+     "day": "Sat Dec 26",
+     "high": 54,
+     "low": 39,
+     "note": "Partly cloudy, rain late"
     }
    ]
   },
   "calendar": {
    "state": "events",
-   "summary": "Christmas Eve — and iphone day, all day. Tomorrow: Christmas Day / iphone day.",
+   "summary": "Christmas Day — and iphone day, all day.",
    "entries": [
     {
      "title": "iphone day",
      "startLabel": "All day"
     },
     {
-     "title": "Christmas Eve",
+     "title": "Christmas Day",
      "startLabel": "All day"
     }
    ]
   },
   "inbox": {
-   "state": "quiet",
-   "summary": "Quiet — nothing in the inbox needs you. No security alerts, no orders or deliveries since yesterday.",
-   "detail": "Only Malwarebytes, Change.org, TikTok and Battle.net/Blizzard promos/notifications since yesterday — all skippable.",
+   "state": "signals",
+   "summary": "Gmail isn't connected, so the inbox couldn't be checked this morning.",
+   "detail": "Security alerts and order/delivery confirmations since yesterday are unknown until Gmail is reconnected.",
    "rows": []
   },
   "flags": {
    "state": "urgent",
-   "text": "iPhone day is today — Christmas Eve, 1 day to Christmas. Record the unboxing, crank Liquid Glass to ultra clear, KEEP THE BOX, set up Apple Cash.",
+   "text": "Christmas Day is today. Tomorrow Sat Dec 26: meeting, no set time yet. Dec 31: bbno$ VRChat concert 10:40 PM CT.",
    "nextFlag": {
-    "label": "Christmas Day / iPhone day",
-    "targetDate": "2026-12-25",
-    "detail": "Tomorrow"
+    "label": "Dec 26 meeting",
+    "targetDate": "2026-12-26",
+    "detail": "No set time yet"
    }
   }
  },
@@ -122,10 +122,10 @@
   "devices": {
    "nodes": [
     {
-     "body": "Still the daily driver — the Christmas iPhone arrived Dec 15 and sits unopened till Christmas Eve/Day, and iOS 27's translucent Liquid Glass keyboard is the thing he's most hyped for on it.",
+     "body": "Glacier 18 Pro Max in hand since Christmas Eve — ocean Liquid Glass setup, Apple Music already winning him over. The Samsung is retired.",
      "id": "phone-s26-ultra",
      "statusDot": "default",
-     "title": "Phone — S26 Ultra"
+     "title": "Phone — iPhone 18 Pro Max"
     },
     {
      "body": "~2–3 GB headroom — quota verified unchanged Nov 4.",
@@ -145,7 +145,7 @@
   "household": {
    "nodes": [
     {
-     "body": "Blue/grey pit-type, ~5 months old — little-shark teething phase in full effect.",
+     "body": "Charlee, blue/grey pit-type — finally out of his biting phase as of Dec 19, and he barks at night, which Mors finds hilarious.",
      "id": "the-puppy",
      "statusDot": "live",
      "title": "The Puppy"
@@ -235,7 +235,7 @@
      "title": "Mac Studio Fund"
     },
     {
-     "body": "Arrived Dec 15 — Glacier 18 Pro Max is in the house, unopened till Christmas Eve/Day (98% Eve per Grandma). Record the unboxing, keep the box to display, set up Apple Cash for the January mod pay.",
+     "body": "Done — Glacier 18 Pro Max opened Christmas Eve before Mom left for work. Keep the box to display, set up Apple Cash for the January mod pay.",
      "id": "iphone-day-fund",
      "statusDot": "default",
      "title": "iPhone Day Fund"
@@ -289,9 +289,9 @@
   "time": {
    "nodes": [
     {
-     "badge": "7 days",
+     "badge": "Today",
      "badgeTone": "cluster",
-     "body": "7 days to Fri Dec 25 — also iPhone 18 Pro Max day (98% Christmas Eve per Grandma).",
+     "body": "Christmas Day is today — Fri Dec 25, also iPhone day.",
      "countdown": {
       "dateLabel": "Fri Dec 25",
       "targetDate": "2026-12-25"
@@ -301,9 +301,9 @@
      "title": "Christmas"
     },
     {
-     "badge": "103 days",
+     "badge": "96 days",
      "badgeTone": "cluster",
-     "body": "March 31 — 103 days out. Quest 3 is the birthday ask.",
+     "body": "March 31 — 96 days out. Quest 3 is the birthday ask.",
      "countdown": {
       "dateLabel": "March 31",
       "targetDate": "2027-03-31"
@@ -378,78 +378,78 @@
  },
  "meta": {
   "schemaVersion": 1,
-  "pourVersion": 35,
-  "pouredAt": "2026-12-24T07:47:00-06:00",
-  "pourLabel": "Poured Thursday, Dec 24 — Christmas Eve morning",
+  "pourVersion": 36,
+  "pouredAt": "2026-12-25T07:47:00-06:00",
+  "pourLabel": "Poured Friday, Dec 25 — Christmas morning",
   "displayDate": {
-   "weekday": "Thursday",
-   "monthDay": "Dec 24"
+   "weekday": "Friday",
+   "monthDay": "Dec 25"
   }
  },
  "world": {
   "stories": [
    {
-    "id": "ai-qa-square-capcom",
-    "category": "gaming",
-    "categoryLabel": "Gaming",
-    "headline": "Square Enix and Capcom put AI on QA duty but keep creative work human",
-    "summary": "AI agents handle error-checking and QA automation; design and game feel stay with people.",
-    "source": "GamerQuant",
-    "url": "https://gamerquant.com/news/"
-   },
-   {
-    "id": "crimson-desert-switch2",
-    "category": "gaming",
-    "categoryLabel": "Gaming",
-    "headline": "Crimson Desert coming to Switch 2 in first half of 2027; Fortnite FTC refunds landing",
-    "summary": "Pearl Abyss also announced a new Desert MMO, and eligible Fortnite players are getting a fresh round of settlement refunds.",
-    "source": "Dark Side Alliance",
-    "url": "https://www.darksidealliance.com/articles/holonet-news/gaming-news-updates/263547-gaming-news-updates-dec-24-2026-8-am-et"
-   },
-   {
-    "id": "ios-27-3-1",
+    "id": "meta-smartglasses-dutch-ban",
     "category": "tech",
     "categoryLabel": "Tech",
-    "headline": "Apple released iOS 27.3.1 with critical security fixes",
-    "summary": "This week's tech roundup flags it as an update not to ignore.",
-    "source": "Unboxholics",
-    "url": "https://unboxholics.com/en/stories/141281-top-news-of-the-week-dec-24-2026"
+    "headline": "Meta to appeal Dutch ban on smartglasses sale",
+    "summary": "Dow Jones' Christmas morning headlines lead with Meta appealing the Netherlands smartglasses ban, alongside the Megaspeed charges in Singapore.",
+    "source": "Dow Jones, via Morningstar",
+    "url": "https://www.morningstar.com/news/dow-jones/20261225743/dow-jones-top-company-headlines-at-5-am-et-former-nvidia-partner-megaspeed-faces-criminal-charges-in-singapore-ford"
    },
    {
-    "id": "silksong-steelslayer",
-    "category": "gaming",
-    "categoryLabel": "Gaming",
-    "headline": "Hollow Knight: Silksong's Steelslayer expansion arrives in 2027, free for all players",
-    "summary": "Team Cherry's second free expansion is led by Steel Assassin Sharpe, with new boss fights and tools.",
-    "source": "GameKove",
-    "url": "https://GameKove.com/news/"
-   },
-   {
-    "id": "us-china-truce",
-    "category": "world",
-    "categoryLabel": "World",
-    "headline": "US-China trade truce extension lends Christmas lift to stocks",
-    "summary": "The tariff-capping Busan agreement is extended six months to July 10.",
-    "source": "Reuters",
-    "url": "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-24/"
-   },
-   {
-    "id": "ukraine-ceasefire-monitor",
-    "category": "world",
-    "categoryLabel": "World",
-    "headline": "US to monitor Christmas ceasefire in Ukraine, Kyiv says",
-    "summary": "The monitoring mechanism sits within US European Command with Ukrainian and Russian representatives.",
-    "source": "Reuters",
-    "url": "https://www.reuters.com/world/europe/us-monitor-christmas-ceasefire-ukraine-kyiv-says-2026-12-24/"
-   },
-   {
-    "id": "kyiv-ballet",
+    "id": "ai-backlash-grows",
     "category": "culture",
     "categoryLabel": "Culture",
-    "headline": "Ukraine premieres Christmas Eve ballet at theater hit by Russian drone",
-    "summary": "Kyiv's National Opera House debuts Shchedryk: One Song, Millions of Lives on Christmas Eve.",
-    "source": "Reuters",
-    "url": "https://www.reuters.com/lifestyle/ukraine-premieres-christmas-eve-ballet-theater-hit-by-russian-drone-2026-12-23/"
+    "headline": "AI backlash grows as the year closes",
+    "summary": "A report claims more than half of young Americans want nothing to do with AI-generated content, and Christmas markets drew criticism for AI music and posters.",
+    "source": "TolDrop",
+    "url": "https://www.toldrop.com/en/reports/UBf5mFXKlm"
+   },
+   {
+    "id": "switch2-led-november",
+    "category": "gaming",
+    "categoryLabel": "Gaming",
+    "headline": "Switch 2 led a huge November for console hardware",
+    "summary": "US console hardware spending jumped 56% in November 2026; Switch 2 led the market while Xbox Series X|S hardware revenue rose 207%.",
+    "source": "Bluff Parlor",
+    "url": "https://bluffparlor.com/en/blog/console-gaming-news-us-sales-ps-plus-dec-25-2026/"
+   },
+   {
+    "id": "nintendo-eshop-new-year-sale",
+    "category": "gaming",
+    "categoryLabel": "Gaming",
+    "headline": "Nintendo eShop New Year Sale begins Dec 28",
+    "summary": "The sale runs Dec 28 to Jan 11, with Overcooked! All You Can Eat and Minecraft Dungeons II on sale for the first time.",
+    "source": "Nintendo",
+    "url": "https://www.nintendo.com/my/news/article/6BQSVqezo0paEmDYkZcu3m"
+   },
+   {
+    "id": "lego-incredibles-delisted",
+    "category": "gaming",
+    "categoryLabel": "Gaming",
+    "headline": "LEGO The Incredibles delisted with zero warning",
+    "summary": "Pulled late Dec 23 from Steam, Switch, PlayStation and Xbox mid-Winter Sale at about $1.99, with no official statement yet.",
+    "source": "EWM Play",
+    "url": "https://ewmplay.com/lego-the-incredibles-delisted-december-2026/"
+   },
+   {
+    "id": "ukraine-christmas-ceasefire",
+    "category": "world",
+    "categoryLabel": "World",
+    "headline": "Russia and Ukraine begin two-day Christmas ceasefire",
+    "summary": "The US-brokered ceasefire took effect late Wednesday, with each side alleging violations.",
+    "source": "The Standard Edition",
+    "url": "https://standardedition.org/editions/2026-12-25/"
+   },
+   {
+    "id": "pope-leo-christmas-peace",
+    "category": "culture",
+    "categoryLabel": "Culture",
+    "headline": "Pope Leo XIV hopes Christmas peace will spread",
+    "summary": "Pope Leo used his Christmas messages and Mass at St Peter's to call for peace and service to the wounded.",
+    "source": "Principia",
+    "url": "https://principia.news/e/2026-12-25"
    }
   ]
  }
