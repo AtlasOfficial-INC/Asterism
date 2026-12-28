@@ -2,22 +2,22 @@
  "brief": {
   "weather": {
    "place": "HAZEL GREEN, AL",
-   "tempNow": 26,
-   "condition": "Sunny",
+   "tempNow": 40,
+   "condition": "Cloudy",
    "high": 46,
-   "low": 27,
+   "low": 32,
    "hourly": [
     {
      "label": "NOW",
-     "temp": 26
+     "temp": 40
     },
     {
      "label": "9 AM",
-     "temp": 31
+     "temp": 41
     },
     {
      "label": "12 PM",
-     "temp": 42
+     "temp": 44
     },
     {
      "label": "3 PM",
@@ -25,62 +25,71 @@
     },
     {
      "label": "6 PM",
-     "temp": 37
+     "temp": 40
     },
     {
      "label": "9 PM",
-     "temp": 32
+     "temp": 37
     }
    ],
-   "rainChanceTodayPct": 0,
-   "rainChanceTonightPct": 1,
-   "tonightCondition": "Mostly Clear"
+   "rainChanceTodayPct": 10,
+   "rainChanceTonightPct": 10,
+   "tonightCondition": "Mostly Cloudy"
   },
   "lookingAhead": {
-   "headline": "Sunny Christmas Day, then a warmer Saturday — 54°/39° with rain late.",
-   "detail": "Fri Dec 25 sunny 46°/27°, rain 0%. Sat Dec 26 partly cloudy 54°/39°, rain late at night.",
+   "headline": "Cold and cloudy today, then a dry slow warm-up into New Year's — sunny 54° Thursday.",
+   "detail": "Mon Dec 28 cloudy 46°/32°, rain 10%. Tue Dec 29 partly cloudy 49°/25°. Wed Dec 30 mostly cloudy 51°/24°. Thu Dec 31 sunny 54°/32° for New Year's Eve. Fri Jan 1 cloudy 56°/43°, rain 20%.",
    "entries": [
     {
-     "day": "Fri Dec 25",
+     "day": "Mon Dec 28",
      "high": 46,
-     "low": 27,
+     "low": 32,
+     "note": "Cloudy"
+    },
+    {
+     "day": "Tue Dec 29",
+     "high": 49,
+     "low": 25,
+     "note": "Partly cloudy"
+    },
+    {
+     "day": "Wed Dec 30",
+     "high": 51,
+     "low": 24,
+     "note": "Mostly cloudy"
+    },
+    {
+     "day": "Thu Dec 31",
+     "high": 54,
+     "low": 32,
      "note": "Sunny"
     },
     {
-     "day": "Sat Dec 26",
-     "high": 54,
-     "low": 39,
-     "note": "Partly cloudy, rain late"
+     "day": "Fri Jan 1",
+     "high": 56,
+     "low": 43,
+     "note": "Cloudy"
     }
    ]
   },
   "calendar": {
-   "state": "events",
-   "summary": "Christmas Day — and iphone day, all day.",
-   "entries": [
-    {
-     "title": "iphone day",
-     "startLabel": "All day"
-    },
-    {
-     "title": "Christmas Day",
-     "startLabel": "All day"
-    }
-   ]
+   "state": "clear",
+   "summary": "Nothing on the Google calendar today — clear Monday. New Year's Eve Thursday, New Year's Day Friday.",
+   "entries": []
   },
   "inbox": {
-   "state": "signals",
-   "summary": "Gmail isn't connected, so the inbox couldn't be checked this morning.",
-   "detail": "Security alerts and order/delivery confirmations since yesterday are unknown until Gmail is reconnected.",
+   "state": "quiet",
+   "summary": "Inbox is quiet — nothing needs you.",
+   "detail": "No security alerts and no order/delivery confirmations since yesterday. Just Reddit, a MyCo tip, a TikTok Shop promo, and a PlayStation privacy-policy update — all skippable.",
    "rows": []
   },
   "flags": {
    "state": "urgent",
-   "text": "Christmas Day is today. Tomorrow Sat Dec 26: meeting, no set time yet. Dec 31: bbno$ VRChat concert 10:40 PM CT.",
+   "text": "bbno$ VRChat concert Thu Dec 31, 10:40 PM CT — the binder-clip gift codes start emailing today (Dec 28) for ticket claimers. Nitro trial charge lands Dec 30 unless canceled; reminder set Dec 29.",
    "nextFlag": {
-    "label": "Dec 26 meeting",
-    "targetDate": "2026-12-26",
-    "detail": "No set time yet"
+    "label": "bbno$ VRChat concert",
+    "targetDate": "2026-12-31",
+    "detail": "10:40 PM CT, gift codes emailing from Dec 28"
    }
   }
  },
@@ -88,13 +97,13 @@
   "deepsky": {
    "nodes": [
     {
-     "body": "Clear tonight — low 36°, wintry precip 10%.",
+     "body": "Mostly cloudy tonight — low 32°, wintry precip 10%.",
      "id": "tonight",
      "statusDot": "default",
      "title": "Tonight"
     },
     {
-     "body": "Today sunny 61/36, Tue 66/54 with rain at night, Wed rain 67/31, Christmas Eve partly cloudy 41/24, Christmas sunny 46/27.",
+     "body": "Today cloudy 46/32, Tue partly cloudy 49/25, Wed mostly cloudy 51/24, Thu sunny 54/32 for New Year's Eve, Fri cloudy 56/43.",
      "id": "the-week",
      "statusDot": "default",
      "title": "The Week"
@@ -205,7 +214,7 @@
      "title": "Minecraft"
     },
     {
-     "body": "Gilla VR is the new peak — brutal horror monkey-movement game, 'Be the Monster' mode, Backrooms, chainsaw monster. Nightclub Simulator champion ('too good at the game'); Drunken Bar Fight for chair-throwing physics. Quest 3 is now the birthday ask (Mar 31): the 3S's tracking is shot from camera damage and the 3 tracks better in his dark room — 512GB $599.99 at Best Buy. Five Gilla add-ons bought now: Pickaxe Monster ($11.99), Size Menu ($6.99), CRUSH Monster ($9.99), Cowboy Bundle ($8.99), SKEWER Monster ($9.99) — $51.79 all-in with tax. Plus the Shiesty: Grand Theft Animals Bundle bought Dec 3 ($14.99 + tax, $16.19) — he plays Shiesty. VRChat just suspended generative AI avatars from its Avatar Marketplace (Dec 11) — matters for the Amber avatar plan. bbno$ New Year's Eve VRChat concert Dec 31, 10:40 PM CT — daily countdown running.",
+     "body": "Quest 3 in hand since Christmas Day and christened Dec 26 with Gilla DRILL/GRAPPLE/BRUTE monsters, the VIP Bundle and the MonkRot Marble. Gilla VR is still the peak — brutal horror monkey-movement, 'Be the Monster' mode, Backrooms, chainsaw monster. bbno$ New Year's Eve VRChat concert Dec 31, 10:40 PM CT — countdown running.",
      "id": "vr",
      "statusDot": "default",
      "title": "VR"
@@ -289,9 +298,9 @@
   "time": {
    "nodes": [
     {
-     "badge": "Today",
+     "badge": "Done",
      "badgeTone": "cluster",
-     "body": "Christmas Day is today — Fri Dec 25, also iPhone day.",
+     "body": "Christmas was Fri Dec 25 — Quest 3 and a second monitor landed, plus more of the haul still to tell.",
      "countdown": {
       "dateLabel": "Fri Dec 25",
       "targetDate": "2026-12-25"
@@ -303,7 +312,7 @@
     {
      "badge": "96 days",
      "badgeTone": "cluster",
-     "body": "March 31 — 96 days out. Quest 3 is the birthday ask.",
+     "body": "March 31 — Quest 3 already got at Christmas, so the 5-tracker Vive Ultimate FBT setup is the headline ask now.",
      "countdown": {
       "dateLabel": "March 31",
       "targetDate": "2027-03-31"
@@ -313,7 +322,7 @@
      "title": "Birthday"
     },
     {
-     "body": "None active — the Nov 13 Google storage deadline was resolved Nov 1.",
+     "body": "Dec 29 Nitro trial reminder (auto-charge Dec 30 unless canceled); Dec 31 bbno$ VRChat concert 10:40 PM CT.",
      "id": "deadlines",
      "statusDot": "info",
      "title": "Deadlines"
@@ -378,78 +387,78 @@
  },
  "meta": {
   "schemaVersion": 1,
-  "pourVersion": 36,
-  "pouredAt": "2026-12-25T07:47:00-06:00",
-  "pourLabel": "Poured Friday, Dec 25 — Christmas morning",
+  "pourVersion": 39,
+  "pouredAt": "2026-12-28T07:47:00-06:00",
+  "pourLabel": "Poured Monday, Dec 28 — morning",
   "displayDate": {
-   "weekday": "Friday",
-   "monthDay": "Dec 25"
+   "weekday": "Monday",
+   "monthDay": "Dec 28"
   }
  },
  "world": {
   "stories": [
    {
-    "id": "meta-smartglasses-dutch-ban",
+    "id": "vrchat-steam-record",
+    "category": "gaming",
+    "categoryLabel": "Gaming",
+    "headline": "VRChat sets a new Steam concurrent-player record",
+    "summary": "VRChat hit a new peak over the holidays — 89,979 players on Dec 26 by SteamDB data, a decade after launch.",
+    "source": "PixelWire",
+    "url": "https://pixelwire.online/news/gaming-news-roundup-2026-12-28"
+   },
+   {
+    "id": "epic-mystery-game-dec28",
+    "category": "gaming",
+    "categoryLabel": "Gaming",
+    "headline": "Epic's next mystery free game unlocks today at 11 AM ET",
+    "summary": "Monument Valley 3 is the holiday giveaway until 16:00 UTC today, then a new mystery game replaces it through Dec 29.",
+    "source": "PixelWire",
+    "url": "https://pixelwire.online/news/gaming-news-roundup-2026-12-28"
+   },
+   {
+    "id": "taketwo-sixm-trademark",
+    "category": "gaming",
+    "categoryLabel": "Gaming",
+    "headline": "Take-Two trademarks 'SixM' — GTA 6 roleplay alarms go off",
+    "summary": "Filings in the UK and US reference software for administering online games, which the modding scene reads as a FiveM-style move for GTA 6.",
+    "source": "Ruocco",
+    "url": "https://ruocco.it/news/the-last-week-of-2026-gamings-quietest-days-are-hiding-its-loudest-signals/"
+   },
+   {
+    "id": "trump-chip-export-bill",
     "category": "tech",
     "categoryLabel": "Tech",
-    "headline": "Meta to appeal Dutch ban on smartglasses sale",
-    "summary": "Dow Jones' Christmas morning headlines lead with Meta appealing the Netherlands smartglasses ban, alongside the Megaspeed charges in Singapore.",
-    "source": "Dow Jones, via Morningstar",
-    "url": "https://www.morningstar.com/news/dow-jones/20261225743/dow-jones-top-company-headlines-at-5-am-et-former-nvidia-partner-megaspeed-faces-criminal-charges-in-singapore-ford"
+    "headline": "Trump says he won't sign bill tightening AI chip exports",
+    "summary": "He warned the export limits could harm US interests and embolden China over Taiwan; Singapore also charged Megaspeed over alleged Nvidia chip diversion.",
+    "source": "Principia",
+    "url": "https://principia.news/e/2026-12-28"
    },
    {
-    "id": "ai-backlash-grows",
-    "category": "culture",
-    "categoryLabel": "Culture",
-    "headline": "AI backlash grows as the year closes",
-    "summary": "A report claims more than half of young Americans want nothing to do with AI-generated content, and Christmas markets drew criticism for AI music and posters.",
-    "source": "TolDrop",
-    "url": "https://www.toldrop.com/en/reports/UBf5mFXKlm"
-   },
-   {
-    "id": "switch2-led-november",
-    "category": "gaming",
-    "categoryLabel": "Gaming",
-    "headline": "Switch 2 led a huge November for console hardware",
-    "summary": "US console hardware spending jumped 56% in November 2026; Switch 2 led the market while Xbox Series X|S hardware revenue rose 207%.",
-    "source": "Bluff Parlor",
-    "url": "https://bluffparlor.com/en/blog/console-gaming-news-us-sales-ps-plus-dec-25-2026/"
-   },
-   {
-    "id": "nintendo-eshop-new-year-sale",
-    "category": "gaming",
-    "categoryLabel": "Gaming",
-    "headline": "Nintendo eShop New Year Sale begins Dec 28",
-    "summary": "The sale runs Dec 28 to Jan 11, with Overcooked! All You Can Eat and Minecraft Dungeons II on sale for the first time.",
-    "source": "Nintendo",
-    "url": "https://www.nintendo.com/my/news/article/6BQSVqezo0paEmDYkZcu3m"
-   },
-   {
-    "id": "lego-incredibles-delisted",
-    "category": "gaming",
-    "categoryLabel": "Gaming",
-    "headline": "LEGO The Incredibles delisted with zero warning",
-    "summary": "Pulled late Dec 23 from Steam, Switch, PlayStation and Xbox mid-Winter Sale at about $1.99, with no official statement yet.",
-    "source": "EWM Play",
-    "url": "https://ewmplay.com/lego-the-incredibles-delisted-december-2026/"
-   },
-   {
-    "id": "ukraine-christmas-ceasefire",
+    "id": "serbia-student-candidate-wins",
     "category": "world",
     "categoryLabel": "World",
-    "headline": "Russia and Ukraine begin two-day Christmas ceasefire",
-    "summary": "The US-brokered ceasefire took effect late Wednesday, with each side alleging violations.",
-    "source": "The Standard Edition",
-    "url": "https://standardedition.org/editions/2026-12-25/"
+    "headline": "Serbia's student-backed candidate wins the presidency",
+    "summary": "Radomir Saičić declared victory with about 86.6% of the vote, capping the student-led movement's run.",
+    "source": "Principia",
+    "url": "https://principia.news/e/2026-12-28"
    },
    {
-    "id": "pope-leo-christmas-peace",
+    "id": "hobbit-oxfam-5200",
     "category": "culture",
     "categoryLabel": "Culture",
-    "headline": "Pope Leo XIV hopes Christmas peace will spread",
-    "summary": "Pope Leo used his Christmas messages and Mass at St Peter's to call for peace and service to the wounded.",
-    "source": "Principia",
-    "url": "https://principia.news/e/2026-12-25"
+    "headline": "Rare copy of The Hobbit found in an Oxfam shop sells for £5,200",
+    "summary": "The copy turned up among donations at a London Oxfam bookshop and sold for £5,200.",
+    "source": "One Turn",
+    "url": "https://oneturn.news/topic/culture/"
+   },
+   {
+    "id": "first-date-cliff-rescue",
+    "category": "memes",
+    "categoryLabel": "Memes",
+    "headline": "First date on Christmas Day ends with a cliff-top rescue in Kentucky",
+    "summary": "A couple on their first date got lost at the top of Indian Staircase in the Red River Gorge on Christmas evening.",
+    "source": "Gorilla Gazette",
+    "url": "https://gorillagazette.co.uk/world/"
    }
   ]
  }
