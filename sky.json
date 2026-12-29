@@ -2,14 +2,14 @@
  "brief": {
   "weather": {
    "place": "HAZEL GREEN, AL",
-   "tempNow": 40,
+   "tempNow": 38,
    "condition": "Cloudy",
-   "high": 46,
-   "low": 32,
+   "high": 47,
+   "low": 26,
    "hourly": [
     {
      "label": "NOW",
-     "temp": 40
+     "temp": 38
     },
     {
      "label": "9 AM",
@@ -21,7 +21,7 @@
     },
     {
      "label": "3 PM",
-     "temp": 45
+     "temp": 46
     },
     {
      "label": "6 PM",
@@ -29,34 +29,28 @@
     },
     {
      "label": "9 PM",
-     "temp": 37
+     "temp": 34
     }
    ],
-   "rainChanceTodayPct": 10,
+   "rainChanceTodayPct": 20,
    "rainChanceTonightPct": 10,
-   "tonightCondition": "Mostly Cloudy"
+   "tonightCondition": "Partly Cloudy"
   },
   "lookingAhead": {
-   "headline": "Cold and cloudy today, then a dry slow warm-up into New Year's — sunny 54° Thursday.",
-   "detail": "Mon Dec 28 cloudy 46°/32°, rain 10%. Tue Dec 29 partly cloudy 49°/25°. Wed Dec 30 mostly cloudy 51°/24°. Thu Dec 31 sunny 54°/32° for New Year's Eve. Fri Jan 1 cloudy 56°/43°, rain 20%.",
+   "headline": "Cold snap holds through Wednesday, then sunny and mid-50s for New Year's Eve.",
+   "detail": "Tue Dec 29 cloudy then clearing 47\u00b0/26\u00b0, rain 20%. Wed Dec 30 partly cloudy 49\u00b0/23\u00b0. Thu Dec 31 sunny for New Year's Eve (bbno$ night). Fri Jan 1 New Year's Day, cloudy and milder.",
    "entries": [
     {
-     "day": "Mon Dec 28",
-     "high": 46,
-     "low": 32,
-     "note": "Cloudy"
-    },
-    {
      "day": "Tue Dec 29",
-     "high": 49,
-     "low": 25,
-     "note": "Partly cloudy"
+     "high": 47,
+     "low": 26,
+     "note": "Cloudy, clearing"
     },
     {
      "day": "Wed Dec 30",
-     "high": 51,
-     "low": 24,
-     "note": "Mostly cloudy"
+     "high": 49,
+     "low": 23,
+     "note": "Partly cloudy"
     },
     {
      "day": "Thu Dec 31",
@@ -74,22 +68,28 @@
   },
   "calendar": {
    "state": "clear",
-   "summary": "Nothing on the Google calendar today — clear Monday. New Year's Eve Thursday, New Year's Day Friday.",
+   "summary": "Nothing on the Google calendar today \u2014 clear Tuesday. New Year's Eve Thursday, New Year's Day Friday.",
    "entries": []
   },
   "inbox": {
-   "state": "quiet",
-   "summary": "Inbox is quiet — nothing needs you.",
-   "detail": "No security alerts and no order/delivery confirmations since yesterday. Just Reddit, a MyCo tip, a TikTok Shop promo, and a PlayStation privacy-policy update — all skippable.",
-   "rows": []
+   "state": "signals",
+   "summary": "One security alert to know about; otherwise quiet.",
+   "detail": "Amazon password-recovery alert Mon Dec 28, 9:36 AM CT \u2014 someone attempted to reset your Amazon password from the iOS app in Alabama. No order/delivery confirmations since yesterday. Rest is Reddit and a Gemini notice \u2014 skippable.",
+   "rows": [
+    {
+     "label": "Amazon \u2014 password recovery",
+     "detail": "Dec 28, 9:36 AM CT, iOS app, Alabama",
+     "severity": "attention"
+    }
+   ]
   },
   "flags": {
    "state": "urgent",
-   "text": "bbno$ VRChat concert Thu Dec 31, 10:40 PM CT — the binder-clip gift codes start emailing today (Dec 28) for ticket claimers. Nitro trial charge lands Dec 30 unless canceled; reminder set Dec 29.",
+   "text": "bbno$ VRChat concert Thu Dec 31, 10:40 PM CT \u2014 binder-clip gift codes emailing now for ticket claimers. Nitro trial charge lands Dec 30 unless canceled; reminder today.",
    "nextFlag": {
     "label": "bbno$ VRChat concert",
     "targetDate": "2026-12-31",
-    "detail": "10:40 PM CT, gift codes emailing from Dec 28"
+    "detail": "10:40 PM CT"
    }
   }
  },
@@ -97,7 +97,7 @@
   "deepsky": {
    "nodes": [
     {
-     "body": "Mostly cloudy tonight — low 32°, wintry precip 10%.",
+     "body": "Mostly cloudy tonight \u2014 low 32\u00b0, wintry precip 10%.",
      "id": "tonight",
      "statusDot": "default",
      "title": "Tonight"
@@ -111,7 +111,7 @@
     {
      "badge": "Over",
      "badgeTone": "cluster",
-     "body": "Done — the Dec 15 cold snap bottomed out at 25°. Cold nights Fri Dec 18 (26°) and Sat Dec 19 (27°), then it warms up.",
+     "body": "Done \u2014 the Dec 15 cold snap bottomed out at 25\u00b0. Cold nights Fri Dec 18 (26\u00b0) and Sat Dec 19 (27\u00b0), then it warms up.",
      "countdown": {
       "dateLabel": "Fri Nov 13",
       "targetDate": "2026-11-13"
@@ -131,13 +131,13 @@
   "devices": {
    "nodes": [
     {
-     "body": "Glacier 18 Pro Max in hand since Christmas Eve — ocean Liquid Glass setup, Apple Music already winning him over. The Samsung is retired.",
+     "body": "Glacier 18 Pro Max in hand since Christmas Eve \u2014 ocean Liquid Glass setup, Apple Music already winning him over. The Samsung is retired.",
      "id": "phone-s26-ultra",
      "statusDot": "default",
-     "title": "Phone — iPhone 18 Pro Max"
+     "title": "Phone \u2014 iPhone 18 Pro Max"
     },
     {
-     "body": "~2–3 GB headroom — quota verified unchanged Nov 4.",
+     "body": "~2\u20133 GB headroom \u2014 quota verified unchanged Nov 4.",
      "id": "google-storage",
      "statusDot": "info",
      "title": "Google Storage"
@@ -154,13 +154,13 @@
   "household": {
    "nodes": [
     {
-     "body": "Charlee, blue/grey pit-type — finally out of his biting phase as of Dec 19, and he barks at night, which Mors finds hilarious.",
+     "body": "Charlee, blue/grey pit-type \u2014 finally out of his biting phase as of Dec 19, and he barks at night, which Mors finds hilarious.",
      "id": "the-puppy",
      "statusDot": "live",
      "title": "The Puppy"
     },
     {
-     "body": "Grumpy — almost 6, hates everyone including Charlee. The two are mortal enemies.",
+     "body": "Grumpy \u2014 almost 6, hates everyone including Charlee. The two are mortal enemies.",
      "id": "the-other-dog",
      "statusDot": "dim",
      "title": "The Other Dog"
@@ -178,21 +178,21 @@
   "inmotion": {
    "nodes": [
     {
-     "body": "Ordered on Amazon — delivery date not yet known.",
+     "body": "Ordered on Amazon \u2014 delivery date not yet known.",
      "id": "flolab-onetime-pro",
      "statusDot": "live",
      "statusWord": "Ordered",
      "title": "FLOLAB OneTime Pro"
     },
     {
-     "body": "Cut from the Christmas list Nov 19 — WOBKEY direct ~$140 with Cocoa switches was the build to beat, but it's off the list now. Watch parked.",
+     "body": "Cut from the Christmas list Nov 19 \u2014 WOBKEY direct ~$140 with Cocoa switches was the build to beat, but it's off the list now. Watch parked.",
      "id": "rainy-75-price-watch",
      "statusDot": "dim",
      "title": "Rainy 75 Price Watch"
     },
     {
      "badge": "~$1,581",
-     "body": "iPhone only now — ~$1,581 with tax (512GB Glacier, $1,499). Ordered Dec 11, arrived Dec 15 — unopened till Christmas. The PS5 ($649) + GTA 6 Ultimate ($99.99) are off the list as of Dec 2, by Mors’s own call.",
+     "body": "iPhone only now \u2014 ~$1,581 with tax (512GB Glacier, $1,499). Ordered Dec 11, arrived Dec 15 \u2014 unopened till Christmas. The PS5 ($649) + GTA 6 Ultimate ($99.99) are off the list as of Dec 2, by Mors\u2019s own call.",
      "id": "christmas-list-total",
      "statusDot": "default",
      "title": "Christmas List Total"
@@ -202,25 +202,25 @@
   "life": {
    "nodes": [
     {
-     "body": "“Dark Knight Dummo” — Trippie Redd ft. Travis Scott. A top-5 song, set as his Instagram profile song.",
+     "body": "\u201cDark Knight Dummo\u201d \u2014 Trippie Redd ft. Travis Scott. A top-5 song, set as his Instagram profile song.",
      "id": "spotify",
      "statusDot": "live",
      "title": "Spotify"
     },
     {
-     "body": "Java 1.20.1 with Bliss shaders + Distant Horizons — terrain for days.",
+     "body": "Java 1.20.1 with Bliss shaders + Distant Horizons \u2014 terrain for days.",
      "id": "minecraft",
      "statusDot": "default",
      "title": "Minecraft"
     },
     {
-     "body": "Quest 3 in hand since Christmas Day and christened Dec 26 with Gilla DRILL/GRAPPLE/BRUTE monsters, the VIP Bundle and the MonkRot Marble. Gilla VR is still the peak — brutal horror monkey-movement, 'Be the Monster' mode, Backrooms, chainsaw monster. bbno$ New Year's Eve VRChat concert Dec 31, 10:40 PM CT — countdown running.",
+     "body": "Quest 3 in hand since Christmas Day and christened Dec 26 with Gilla DRILL/GRAPPLE/BRUTE monsters, the VIP Bundle and the MonkRot Marble. Gilla VR is still the peak \u2014 brutal horror monkey-movement, 'Be the Monster' mode, Backrooms, chainsaw monster. bbno$ New Year's Eve VRChat concert Dec 31, 10:40 PM CT \u2014 countdown running.",
      "id": "vr",
      "statusDot": "default",
      "title": "VR"
     },
     {
-     "body": "peenleenbeen — beat the Magnus bot in 55 moves on Nov 15, plus an 11-move checkmate the same day.",
+     "body": "peenleenbeen \u2014 beat the Magnus bot in 55 moves on Nov 15, plus an 11-move checkmate the same day.",
      "id": "chess-com",
      "statusDot": "info",
      "title": "Chess.com"
@@ -231,20 +231,20 @@
    "nodes": [
     {
      "badge": "~$1,581",
-     "body": "~$1,581 — the iPhone 18 Pro Max alone now (512GB Glacier, $1,499 + tax). Ordered Dec 11, arrived Dec 15 — unopened till Christmas. The PS5 + GTA 6 Ultimate are off the list as of Dec 2. (Audio cart, Rainy 75 and Switch 2 all cut Nov 19.)",
+     "body": "~$1,581 \u2014 the iPhone 18 Pro Max alone now (512GB Glacier, $1,499 + tax). Ordered Dec 11, arrived Dec 15 \u2014 unopened till Christmas. The PS5 + GTA 6 Ultimate are off the list as of Dec 2. (Audio cart, Rainy 75 and Switch 2 all cut Nov 19.)",
      "id": "christmas-list",
      "statusDot": "default",
      "title": "Christmas List"
     },
     {
      "badge": "$4,000",
-     "body": "M5 Max, 64GB, 1TB — $4,000 out the door. Decision made, timing open — ‘depends’.",
+     "body": "M5 Max, 64GB, 1TB \u2014 $4,000 out the door. Decision made, timing open \u2014 \u2018depends\u2019.",
      "id": "mac-studio-fund",
      "statusDot": "info",
      "title": "Mac Studio Fund"
     },
     {
-     "body": "Done — Glacier 18 Pro Max opened Christmas Eve before Mom left for work. Keep the box to display, set up Apple Cash for the January mod pay.",
+     "body": "Done \u2014 Glacier 18 Pro Max opened Christmas Eve before Mom left for work. Keep the box to display, set up Apple Cash for the January mod pay.",
      "id": "iphone-day-fund",
      "statusDot": "default",
      "title": "iPhone Day Fund"
@@ -254,19 +254,19 @@
   "social": {
    "nodes": [
     {
-     "body": "@wsgimzay — 0 posts, 11 followers, 64 following. Profile made over Nov 6: new bio, Atlas link, profile song ‘Dark Knight Dummo’. The grid stays empty by choice.",
+     "body": "@wsgimzay \u2014 0 posts, 11 followers, 64 following. Profile made over Nov 6: new bio, Atlas link, profile song \u2018Dark Knight Dummo\u2019. The grid stays empty by choice.",
      "id": "instagram",
      "statusDot": "live",
      "title": "Instagram"
     },
     {
-     "body": "Profile decorating in progress. Custom pfp + banner art hunt open — shortlist ready, and the goat (favourite animal) leads. Capybara placeholder sets generated meanwhile. (Replied to Alec’s GTA 6 post Nov 19: “go home guys, the fun police said gta 6 is bad. we’ll try again in 15 years.”)",
+     "body": "Profile decorating in progress. Custom pfp + banner art hunt open \u2014 shortlist ready, and the goat (favourite animal) leads. Capybara placeholder sets generated meanwhile. (Replied to Alec\u2019s GTA 6 post Nov 19: \u201cgo home guys, the fun police said gta 6 is bad. we\u2019ll try again in 15 years.\u201d)",
      "id": "twitter-x",
      "statusDot": "default",
      "title": "Twitter / X"
     },
     {
-     "body": "The Atlas site is live at atlasofficial-inc.github.io/Atlas — and Asterism now has its own repo and Pages site, pouring daily sky.json.",
+     "body": "The Atlas site is live at atlasofficial-inc.github.io/Atlas \u2014 and Asterism now has its own repo and Pages site, pouring daily sky.json.",
      "id": "atlas-out-loud",
      "statusDot": "info",
      "title": "Atlas, Out Loud"
@@ -276,19 +276,19 @@
   "studio": {
    "nodes": [
     {
-     "body": "DaVinci Resolve 21 installed on the PC (Nov 1). First edit still ahead — learning video editing is the standing goal.",
+     "body": "DaVinci Resolve 21 installed on the PC (Nov 1). First edit still ahead \u2014 learning video editing is the standing goal.",
      "id": "video-editing",
      "statusDot": "default",
      "title": "Video Editing"
     },
     {
-     "body": "0.2.0 live on the website with the verified APK. Windows at 0.2.1 — installer rebuild pending on his PC. Sync parked.",
+     "body": "0.2.0 live on the website with the verified APK. Windows at 0.2.1 \u2014 installer rebuild pending on his PC. Sync parked.",
      "id": "atlas-the-product",
      "statusDot": "live",
      "title": "Atlas, The Product"
     },
     {
-     "body": "This app — the second product. Windows build installed and working; live weather fetch went live Nov 8 ~03:41; daily sky.json pours now live.",
+     "body": "This app \u2014 the second product. Windows build installed and working; live weather fetch went live Nov 8 ~03:41; daily sky.json pours now live.",
      "id": "asterism-the-product",
      "statusDot": "live",
      "title": "Asterism, The Product"
@@ -300,7 +300,7 @@
     {
      "badge": "Done",
      "badgeTone": "cluster",
-     "body": "Christmas was Fri Dec 25 — Quest 3 and a second monitor landed, plus more of the haul still to tell.",
+     "body": "Christmas was Fri Dec 25 \u2014 Quest 3 and a second monitor landed, plus more of the haul still to tell.",
      "countdown": {
       "dateLabel": "Fri Dec 25",
       "targetDate": "2026-12-25"
@@ -312,7 +312,7 @@
     {
      "badge": "96 days",
      "badgeTone": "cluster",
-     "body": "March 31 — Quest 3 already got at Christmas, so the 5-tracker Vive Ultimate FBT setup is the headline ask now.",
+     "body": "March 31 \u2014 Quest 3 already got at Christmas, so the 5-tracker Vive Ultimate FBT setup is the headline ask now.",
      "countdown": {
       "dateLabel": "March 31",
       "targetDate": "2027-03-31"
@@ -332,7 +332,7 @@
   "workbench": {
    "nodes": [
     {
-     "body": "Live at atlasofficial-inc.github.io/Atlas — Android 0.2.0 downloadable now.",
+     "body": "Live at atlasofficial-inc.github.io/Atlas \u2014 Android 0.2.0 downloadable now.",
      "id": "atlas",
      "statusDot": "live",
      "statusWord": "Live",
@@ -345,39 +345,39 @@
      "title": "Atlas for Windows"
     },
     {
-     "body": "Constellation UI accepted — now in its live-content phase; daily 7:47 pours publish sky.json.",
+     "body": "Constellation UI accepted \u2014 now in its live-content phase; daily 7:47 pours publish sky.json.",
      "id": "asterism",
      "statusDot": "live",
      "title": "Asterism"
     },
     {
-     "body": "ESR Classic Hybrid Magnetic with Camera Control — Clear, $16.99 at ESR — is the frontrunner now; Mors: 'the esr case is genuinely good lmao esr lowk underrated.' Spigen Ultra Hybrid S MagFit ($32.99) is the runner-up; TORRAS Q3 Air Ever Green/Midnight Blue ($65.99) and Nomad leather ($79) still in the running.",
+     "body": "ESR Classic Hybrid Magnetic with Camera Control \u2014 Clear, $16.99 at ESR \u2014 is the frontrunner now; Mors: 'the esr case is genuinely good lmao esr lowk underrated.' Spigen Ultra Hybrid S MagFit ($32.99) is the runner-up; TORRAS Q3 Air Ever Green/Midnight Blue ($65.99) and Nomad leather ($79) still in the running.",
      "id": "iphone-case-hunt",
      "statusDot": "default",
      "title": "iPhone Case Hunt"
     },
     {
-     "body": "FLOLAB OneTime Pro ordered on Amazon — saga closed.",
+     "body": "FLOLAB OneTime Pro ordered on Amazon \u2014 saga closed.",
      "id": "screen-protector",
      "statusDot": "info",
      "title": "Screen Protector"
     },
     {
-     "body": "Artist shortlist in hand — Goatz4Eva, albannastudios, elbydraws. No pick yet, ~$45 budget.",
+     "body": "Artist shortlist in hand \u2014 Goatz4Eva, albannastudios, elbydraws. No pick yet, ~$45 budget.",
      "id": "custom-pfp-banner-art",
      "statusDot": "default",
      "title": "Custom Pfp & Banner Art"
     },
     {
      "badge": "~$1,581",
-     "body": "iPhone only now — PS5 dropped Dec 2 by Mors himself. The iPhone 18 Pro Max arrived Dec 15 and sits unopened till Christmas (Grandma ordered Dec 11) — Glacier, 512GB, $1,499 / $1,581.45 with tax.",
+     "body": "iPhone only now \u2014 PS5 dropped Dec 2 by Mors himself. The iPhone 18 Pro Max arrived Dec 15 and sits unopened till Christmas (Grandma ordered Dec 11) \u2014 Glacier, 512GB, $1,499 / $1,581.45 with tax.",
      "id": "christmas-list",
      "statusDot": "default",
      "title": "Christmas List"
     },
     {
      "badge": "$4,000",
-     "body": "M5 Max / 64GB / 1TB chosen at $4,000 out the door — timing undecided.",
+     "body": "M5 Max / 64GB / 1TB chosen at $4,000 out the door \u2014 timing undecided.",
      "id": "mac-studio",
      "statusDot": "info",
      "title": "Mac Studio"
@@ -387,78 +387,78 @@
  },
  "meta": {
   "schemaVersion": 1,
-  "pourVersion": 39,
-  "pouredAt": "2026-12-28T07:47:00-06:00",
-  "pourLabel": "Poured Monday, Dec 28 — morning",
+  "pourVersion": 40,
+  "pouredAt": "2026-12-29T07:47:00-06:00",
+  "pourLabel": "Poured Tuesday, Dec 29 \u2014 morning",
   "displayDate": {
-   "weekday": "Monday",
-   "monthDay": "Dec 28"
+   "weekday": "Tuesday",
+   "monthDay": "Dec 29"
   }
  },
  "world": {
   "stories": [
    {
-    "id": "vrchat-steam-record",
+    "id": "steam-ai-releases",
     "category": "gaming",
     "categoryLabel": "Gaming",
-    "headline": "VRChat sets a new Steam concurrent-player record",
-    "summary": "VRChat hit a new peak over the holidays — 89,979 players on Dec 26 by SteamDB data, a decade after launch.",
-    "source": "PixelWire",
-    "url": "https://pixelwire.online/news/gaming-news-roundup-2026-12-28"
+    "headline": "Steam logged 35,730 new games in 2026 as AI disclosures tripled",
+    "summary": "Nearly 100 releases a day through Dec 29, with 15,860 titles disclosing generative AI.",
+    "source": "GamerQuant",
+    "url": "https://gamerquant.com/news/"
    },
    {
-    "id": "epic-mystery-game-dec28",
+    "id": "epic-alien-isolation",
     "category": "gaming",
     "categoryLabel": "Gaming",
-    "headline": "Epic's next mystery free game unlocks today at 11 AM ET",
-    "summary": "Monument Valley 3 is the holiday giveaway until 16:00 UTC today, then a new mystery game replaces it through Dec 29.",
-    "source": "PixelWire",
-    "url": "https://pixelwire.online/news/gaming-news-roundup-2026-12-28"
+    "headline": "Alien: Isolation is free on Epic Games Store today",
+    "summary": "The daily holiday mystery giveaway for Dec 29 is Creative Assembly's Alien: Isolation, free to keep for 24 hours.",
+    "source": "GAMESNEWS",
+    "url": "https://gamesnews.top/daily/"
    },
    {
-    "id": "taketwo-sixm-trademark",
+    "id": "ff7-revelation",
     "category": "gaming",
     "categoryLabel": "Gaming",
-    "headline": "Take-Two trademarks 'SixM' — GTA 6 roleplay alarms go off",
-    "summary": "Filings in the UK and US reference software for administering online games, which the modding scene reads as a FiveM-style move for GTA 6.",
-    "source": "Ruocco",
-    "url": "https://ruocco.it/news/the-last-week-of-2026-gamings-quietest-days-are-hiding-its-loudest-signals/"
+    "headline": "Final Fantasy 7 Revelation ends the trilogy April 8 on all platforms",
+    "summary": "The final chapter launches simultaneously on PlayStation, Xbox, Nintendo and PC, ending Sony timed exclusivity.",
+    "source": "GAMESNEWS",
+    "url": "https://gamesnews.top/daily/"
    },
    {
-    "id": "trump-chip-export-bill",
+    "id": "anthropic-openai-crypto",
     "category": "tech",
     "categoryLabel": "Tech",
-    "headline": "Trump says he won't sign bill tightening AI chip exports",
-    "summary": "He warned the export limits could harm US interests and embolden China over Taiwan; Singapore also charged Megaspeed over alleged Nvidia chip diversion.",
-    "source": "Principia",
-    "url": "https://principia.news/e/2026-12-28"
+    "headline": "Anthropic and OpenAI publish a joint cryptography statement",
+    "summary": "The two labs jointly flagged weaknesses their researchers separately found in recent cryptography advances.",
+    "source": "AgentLayer",
+    "url": "https://l33tagents.com/blog/daily-digest-2026-12-29"
    },
    {
-    "id": "serbia-student-candidate-wins",
+    "id": "cuba-un",
     "category": "world",
     "categoryLabel": "World",
-    "headline": "Serbia's student-backed candidate wins the presidency",
-    "summary": "Radomir Saičić declared victory with about 86.6% of the vote, capping the student-led movement's run.",
-    "source": "Principia",
-    "url": "https://principia.news/e/2026-12-28"
+    "headline": "UN Security Council to meet on US strike on Cuba as Havana cuts ties",
+    "summary": "Cuba severed diplomatic relations after Monday's strike on Havana; the Security Council holds an emergency meeting Tuesday.",
+    "source": "One Turn",
+    "url": "https://oneturn.news/day/2026-12-29/"
    },
    {
-    "id": "hobbit-oxfam-5200",
+    "id": "gaza-toll",
+    "category": "world",
+    "categoryLabel": "World",
+    "headline": "Gaza death toll reaches 75,000, health ministry says",
+    "summary": "The Palestinian death toll since October 2023 has reached 75,000, according to Gaza's health ministry.",
+    "source": "One Turn",
+    "url": "https://oneturn.news/day/2026-12-29/"
+   },
+   {
+    "id": "kh4-2027",
     "category": "culture",
     "categoryLabel": "Culture",
-    "headline": "Rare copy of The Hobbit found in an Oxfam shop sells for £5,200",
-    "summary": "The copy turned up among donations at a London Oxfam bookshop and sold for £5,200.",
-    "source": "One Turn",
-    "url": "https://oneturn.news/topic/culture/"
-   },
-   {
-    "id": "first-date-cliff-rescue",
-    "category": "memes",
-    "categoryLabel": "Memes",
-    "headline": "First date on Christmas Day ends with a cliff-top rescue in Kentucky",
-    "summary": "A couple on their first date got lost at the top of Indian Staircase in the Red River Gorge on Christmas evening.",
-    "source": "Gorilla Gazette",
-    "url": "https://gorillagazette.co.uk/world/"
+    "headline": "Kingdom Hearts 4 co-director confirms 2027 launch",
+    "summary": "Tai Yasue said in Famitsu's year-end feature that 2027 is the year development finally wraps and the game releases.",
+    "source": "GAMESNEWS",
+    "url": "https://gamesnews.top/daily/"
    }
   ]
  }
