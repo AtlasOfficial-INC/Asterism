@@ -1,19 +1,72 @@
 {
  "brief": {
+  "calendar": {
+   "entries": [],
+   "state": "clear",
+   "summary": "Nothing on the Google calendar today \u2014 clear Wednesday. New Year's Eve Thursday, New Year's Day Friday."
+  },
+  "flags": {
+   "nextFlag": {
+    "detail": "10:40 PM CT",
+    "label": "bbno$ VRChat concert",
+    "targetDate": "2026-12-31"
+   },
+   "state": "urgent",
+   "text": "Nitro trial auto-charge lands today Dec 30 ($9.99 unless canceled). bbno$ VRChat concert tomorrow Thu Dec 31, 10:40 PM CT \u2014 ticket confirmed claimed."
+  },
+  "inbox": {
+   "detail": "VRChat NYE email Tue Dec 29, 11:11 AM CT confirms your bbno$ ticket is claimed \u2014 show Thu Dec 31, 10:40 PM CT, and your invite link still works for foldy the binder clip. No account security alerts and no order/delivery confirmations since yesterday. Reddit and a TikTok Shop promo \u2014 skippable.",
+   "rows": [
+    {
+     "detail": "Dec 29, 11:11 AM CT; show Dec 31, 10:40 PM CT",
+     "label": "VRChat NYE \u2014 bbno$ ticket claimed",
+     "severity": "info"
+    }
+   ],
+   "state": "signals",
+   "summary": "No security alerts or deliveries; one VRChat NYE reminder worth knowing."
+  },
+  "lookingAhead": {
+   "detail": "Wed Dec 30 partly cloudy 49\u00b0/22\u00b0, rain 0%. Thu Dec 31 sunny 54\u00b0/31\u00b0 for New Year's Eve (bbno$ night), rain 10%. Fri Jan 1 mostly cloudy 58\u00b0/48\u00b0, showers late 60%. Sat Jan 2 AM showers 59\u00b0/45\u00b0. Sun Jan 3 cloudy 59\u00b0/45\u00b0, rain late 80%.",
+   "entries": [
+    {
+     "day": "Wed Dec 30",
+     "high": 49,
+     "low": 22,
+     "note": "Partly cloudy"
+    },
+    {
+     "day": "Thu Dec 31",
+     "high": 54,
+     "low": 31,
+     "note": "Sunny, NYE"
+    },
+    {
+     "day": "Fri Jan 1",
+     "high": 58,
+     "low": 48,
+     "note": "Mostly cloudy, showers late"
+    },
+    {
+     "day": "Sat Jan 2",
+     "high": 59,
+     "low": 45,
+     "note": "AM showers"
+    }
+   ],
+   "headline": "Sunny and 54\u00b0 for New Year's Eve, then milder with showers late New Year's Day."
+  },
   "weather": {
-   "place": "HAZEL GREEN, AL",
-   "tempNow": 38,
-   "condition": "Cloudy",
-   "high": 47,
-   "low": 26,
+   "condition": "Fair",
+   "high": 49,
    "hourly": [
     {
      "label": "NOW",
-     "temp": 38
+     "temp": 27
     },
     {
      "label": "9 AM",
-     "temp": 41
+     "temp": 32
     },
     {
      "label": "12 PM",
@@ -21,89 +74,36 @@
     },
     {
      "label": "3 PM",
-     "temp": 46
+     "temp": 47
     },
     {
      "label": "6 PM",
-     "temp": 40
+     "temp": 38
     },
     {
      "label": "9 PM",
-     "temp": 34
+     "temp": 31
     }
    ],
-   "rainChanceTodayPct": 20,
+   "low": 22,
+   "place": "HAZEL GREEN, AL",
+   "rainChanceTodayPct": 0,
    "rainChanceTonightPct": 10,
-   "tonightCondition": "Partly Cloudy"
-  },
-  "lookingAhead": {
-   "headline": "Cold snap holds through Wednesday, then sunny and mid-50s for New Year's Eve.",
-   "detail": "Tue Dec 29 cloudy then clearing 47\u00b0/26\u00b0, rain 20%. Wed Dec 30 partly cloudy 49\u00b0/23\u00b0. Thu Dec 31 sunny for New Year's Eve (bbno$ night). Fri Jan 1 New Year's Day, cloudy and milder.",
-   "entries": [
-    {
-     "day": "Tue Dec 29",
-     "high": 47,
-     "low": 26,
-     "note": "Cloudy, clearing"
-    },
-    {
-     "day": "Wed Dec 30",
-     "high": 49,
-     "low": 23,
-     "note": "Partly cloudy"
-    },
-    {
-     "day": "Thu Dec 31",
-     "high": 54,
-     "low": 32,
-     "note": "Sunny"
-    },
-    {
-     "day": "Fri Jan 1",
-     "high": 56,
-     "low": 43,
-     "note": "Cloudy"
-    }
-   ]
-  },
-  "calendar": {
-   "state": "clear",
-   "summary": "Nothing on the Google calendar today \u2014 clear Tuesday. New Year's Eve Thursday, New Year's Day Friday.",
-   "entries": []
-  },
-  "inbox": {
-   "state": "signals",
-   "summary": "One security alert to know about; otherwise quiet.",
-   "detail": "Amazon password-recovery alert Mon Dec 28, 9:36 AM CT \u2014 someone attempted to reset your Amazon password from the iOS app in Alabama. No order/delivery confirmations since yesterday. Rest is Reddit and a Gemini notice \u2014 skippable.",
-   "rows": [
-    {
-     "label": "Amazon \u2014 password recovery",
-     "detail": "Dec 28, 9:36 AM CT, iOS app, Alabama",
-     "severity": "attention"
-    }
-   ]
-  },
-  "flags": {
-   "state": "urgent",
-   "text": "bbno$ VRChat concert Thu Dec 31, 10:40 PM CT \u2014 binder-clip gift codes emailing now for ticket claimers. Nitro trial charge lands Dec 30 unless canceled; reminder today.",
-   "nextFlag": {
-    "label": "bbno$ VRChat concert",
-    "targetDate": "2026-12-31",
-    "detail": "10:40 PM CT"
-   }
+   "tempNow": 27,
+   "tonightCondition": "Mostly Clear"
   }
  },
  "clusters": {
   "deepsky": {
    "nodes": [
     {
-     "body": "Mostly cloudy tonight \u2014 low 32\u00b0, wintry precip 10%.",
+     "body": "Mostly clear tonight \u2014 low 22\u00b0, wintry precip about 10%.",
      "id": "tonight",
      "statusDot": "default",
      "title": "Tonight"
     },
     {
-     "body": "Today cloudy 46/32, Tue partly cloudy 49/25, Wed mostly cloudy 51/24, Thu sunny 54/32 for New Year's Eve, Fri cloudy 56/43.",
+     "body": "Today partly cloudy 49/22, Thu sunny 54/31 for New Year's Eve, Fri mostly cloudy 58/48 with showers late, Sat AM showers 59/45, Sun cloudy 59/45 with rain late.",
      "id": "the-week",
      "statusDot": "default",
      "title": "The Week"
@@ -214,7 +214,7 @@
      "title": "Minecraft"
     },
     {
-     "body": "Quest 3 in hand since Christmas Day and christened Dec 26 with Gilla DRILL/GRAPPLE/BRUTE monsters, the VIP Bundle and the MonkRot Marble. Gilla VR is still the peak \u2014 brutal horror monkey-movement, 'Be the Monster' mode, Backrooms, chainsaw monster. bbno$ New Year's Eve VRChat concert Dec 31, 10:40 PM CT \u2014 countdown running.",
+     "body": "Quest 3 in hand since Christmas Day and christened Dec 26 with Gilla DRILL/GRAPPLE/BRUTE monsters, the VIP Bundle and the MonkRot Marble. Gilla VR is still the peak \u2014 brutal horror monkey-movement, 'Be the Monster' mode, Backrooms, chainsaw monster. bbno$ New Year's Eve VRChat concert Dec 31, 10:40 PM CT \u2014 ticket confirmed claimed, foldy the binder clip on the invite link.",
      "id": "vr",
      "statusDot": "default",
      "title": "VR"
@@ -322,7 +322,7 @@
      "title": "Birthday"
     },
     {
-     "body": "Dec 29 Nitro trial reminder (auto-charge Dec 30 unless canceled); Dec 31 bbno$ VRChat concert 10:40 PM CT.",
+     "body": "Dec 30 Nitro trial auto-charge ($9.99 unless canceled); Dec 31 bbno$ VRChat concert 10:40 PM CT, ticket confirmed claimed.",
      "id": "deadlines",
      "statusDot": "info",
      "title": "Deadlines"
@@ -386,79 +386,79 @@
   }
  },
  "meta": {
-  "schemaVersion": 1,
-  "pourVersion": 40,
-  "pouredAt": "2026-12-29T07:47:00-06:00",
-  "pourLabel": "Poured Tuesday, Dec 29 \u2014 morning",
   "displayDate": {
-   "weekday": "Tuesday",
-   "monthDay": "Dec 29"
-  }
+   "monthDay": "Dec 30",
+   "weekday": "Wednesday"
+  },
+  "pourLabel": "Poured Wednesday, Dec 30 \u2014 morning",
+  "pourVersion": 41,
+  "pouredAt": "2026-12-30T07:47:00-06:00",
+  "schemaVersion": 1
  },
  "world": {
   "stories": [
    {
-    "id": "steam-ai-releases",
+    "category": "tech",
+    "categoryLabel": "Tech",
+    "headline": "Hacker stole code from two Google Gemini models over Christmas",
+    "id": "gemini-code-theft",
+    "source": "AI Briefing",
+    "summary": "Google says an attacker used a compromised employee credential to copy Gemini 4 Hydrogen and Carbon code from a cloud testing environment Dec 24-25.",
+    "url": "https://aibriefing.dev/2026-12-30/"
+   },
+   {
+    "category": "tech",
+    "categoryLabel": "Tech",
+    "headline": "Oracle has lined up billions to buy chips for OpenAI",
+    "id": "oracle-openai-chips",
+    "source": "Trace",
+    "summary": "Oracle would lease the chips to OpenAI, according to the report \u2014 another huge debt-funded bet on AI compute heading into 2027.",
+    "url": "https://www.yourtrace.online/brief/2026-12-30"
+   },
+   {
     "category": "gaming",
     "categoryLabel": "Gaming",
-    "headline": "Steam logged 35,730 new games in 2026 as AI disclosures tripled",
-    "summary": "Nearly 100 releases a day through Dec 29, with 15,860 titles disclosing generative AI.",
+    "headline": "VRChat hits a record 89,979 concurrent Steam players",
+    "id": "vrchat-record-concurrents",
+    "source": "Zero1 Gaming",
+    "summary": "SteamDB recorded the peak on Dec 26, about 27.6% above last December's Steam peak \u2014 right before the bbno$ NYE show.",
+    "url": "https://zero1gaming.io/news"
+   },
+   {
+    "category": "gaming",
+    "categoryLabel": "Gaming",
+    "headline": "Crab Game hits a record 84,907 Steam players after Dani's return",
+    "id": "crab-game-dani-record",
     "source": "GamerQuant",
+    "summary": "Five years on, Dani's Crab Game surged to a new concurrent peak following his comeback.",
     "url": "https://gamerquant.com/news/"
    },
    {
-    "id": "epic-alien-isolation",
-    "category": "gaming",
-    "categoryLabel": "Gaming",
-    "headline": "Alien: Isolation is free on Epic Games Store today",
-    "summary": "The daily holiday mystery giveaway for Dec 29 is Creative Assembly's Alien: Isolation, free to keep for 24 hours.",
-    "source": "GAMESNEWS",
-    "url": "https://gamesnews.top/daily/"
-   },
-   {
-    "id": "ff7-revelation",
-    "category": "gaming",
-    "categoryLabel": "Gaming",
-    "headline": "Final Fantasy 7 Revelation ends the trilogy April 8 on all platforms",
-    "summary": "The final chapter launches simultaneously on PlayStation, Xbox, Nintendo and PC, ending Sony timed exclusivity.",
-    "source": "GAMESNEWS",
-    "url": "https://gamesnews.top/daily/"
-   },
-   {
-    "id": "anthropic-openai-crypto",
-    "category": "tech",
-    "categoryLabel": "Tech",
-    "headline": "Anthropic and OpenAI publish a joint cryptography statement",
-    "summary": "The two labs jointly flagged weaknesses their researchers separately found in recent cryptography advances.",
-    "source": "AgentLayer",
-    "url": "https://l33tagents.com/blog/daily-digest-2026-12-29"
-   },
-   {
-    "id": "cuba-un",
     "category": "world",
     "categoryLabel": "World",
-    "headline": "UN Security Council to meet on US strike on Cuba as Havana cuts ties",
-    "summary": "Cuba severed diplomatic relations after Monday's strike on Havana; the Security Council holds an emergency meeting Tuesday.",
+    "headline": "US defends Cuba strike at the UN as criticism mounts",
+    "id": "us-cuba-strike-un",
     "source": "One Turn",
-    "url": "https://oneturn.news/day/2026-12-29/"
+    "summary": "The US defended its strike on Havana at the UN Security Council while Pope Leo urged talks between Washington and Cuba.",
+    "url": "https://oneturn.news/day/2026-12-30/"
    },
    {
-    "id": "gaza-toll",
     "category": "world",
     "categoryLabel": "World",
-    "headline": "Gaza death toll reaches 75,000, health ministry says",
-    "summary": "The Palestinian death toll since October 2023 has reached 75,000, according to Gaza's health ministry.",
-    "source": "One Turn",
-    "url": "https://oneturn.news/day/2026-12-29/"
+    "headline": "Russian missiles hit Kyiv hours before a New Year truce",
+    "id": "kyiv-missiles-truce",
+    "source": "Nexora",
+    "summary": "About 55 missiles and 350 drones targeted energy, heating and water infrastructure hours before a US-brokered 48-hour truce was due to start.",
+    "url": "https://www.nexorabd.org/article/world-today-2026-12-30"
    },
    {
-    "id": "kh4-2027",
-    "category": "culture",
-    "categoryLabel": "Culture",
-    "headline": "Kingdom Hearts 4 co-director confirms 2027 launch",
-    "summary": "Tai Yasue said in Famitsu's year-end feature that 2027 is the year development finally wraps and the game releases.",
-    "source": "GAMESNEWS",
-    "url": "https://gamesnews.top/daily/"
+    "category": "memes",
+    "categoryLabel": "Memes",
+    "headline": "'That weird week between Christmas and New Year's' \u2014 the Void posts surge",
+    "id": "void-week-memes",
+    "source": "MemeStand",
+    "summary": "Calendar-void memes jumped 3.5x on X, alongside an Oiia spinning cat Christmas remix at 503K views.",
+    "url": "https://memestand.com/archive/2026-12-30.html"
    }
   ]
  }
