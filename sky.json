@@ -1,103 +1,91 @@
 {
  "brief": {
-  "calendar": {
-   "entries": [],
-   "state": "clear",
-   "summary": "Nothing on the Google calendar today \u2014 clear Wednesday. New Year's Eve Thursday, New Year's Day Friday."
-  },
-  "flags": {
-   "nextFlag": {
-    "detail": "10:40 PM CT",
-    "label": "bbno$ VRChat concert",
-    "targetDate": "2026-12-31"
-   },
-   "state": "urgent",
-   "text": "Nitro trial auto-charge lands today Dec 30 ($9.99 unless canceled). bbno$ VRChat concert tomorrow Thu Dec 31, 10:40 PM CT \u2014 ticket confirmed claimed."
-  },
-  "inbox": {
-   "detail": "VRChat NYE email Tue Dec 29, 11:11 AM CT confirms your bbno$ ticket is claimed \u2014 show Thu Dec 31, 10:40 PM CT, and your invite link still works for foldy the binder clip. No account security alerts and no order/delivery confirmations since yesterday. Reddit and a TikTok Shop promo \u2014 skippable.",
-   "rows": [
+  "weather": {
+   "place": "HAZEL GREEN, AL",
+   "tempNow": 22,
+   "condition": "Sunny",
+   "high": 53,
+   "low": 30,
+   "rainChanceTodayPct": 0,
+   "rainChanceTonightPct": 1,
+   "tonightCondition": "Partly Cloudy",
+   "hourly": [
     {
-     "detail": "Dec 29, 11:11 AM CT; show Dec 31, 10:40 PM CT",
-     "label": "VRChat NYE \u2014 bbno$ ticket claimed",
-     "severity": "info"
-    }
-   ],
-   "state": "signals",
-   "summary": "No security alerts or deliveries; one VRChat NYE reminder worth knowing."
-  },
-  "lookingAhead": {
-   "detail": "Wed Dec 30 partly cloudy 49\u00b0/22\u00b0, rain 0%. Thu Dec 31 sunny 54\u00b0/31\u00b0 for New Year's Eve (bbno$ night), rain 10%. Fri Jan 1 mostly cloudy 58\u00b0/48\u00b0, showers late 60%. Sat Jan 2 AM showers 59\u00b0/45\u00b0. Sun Jan 3 cloudy 59\u00b0/45\u00b0, rain late 80%.",
-   "entries": [
-    {
-     "day": "Wed Dec 30",
-     "high": 49,
-     "low": 22,
-     "note": "Partly cloudy"
+     "label": "NOW",
+     "temp": 22
     },
     {
+     "label": "9 AM",
+     "temp": 31
+    },
+    {
+     "label": "12 PM",
+     "temp": 47
+    },
+    {
+     "label": "3 PM",
+     "temp": 51
+    },
+    {
+     "label": "6 PM",
+     "temp": 39
+    },
+    {
+     "label": "9 PM",
+     "temp": 33
+    }
+   ]
+  },
+  "lookingAhead": {
+   "headline": "Sunny 53° for New Year's Eve, milder 59° New Year's Day with showers late.",
+   "detail": "Thu Dec 31 sunny 53°/30°, rain 0%, clear/partly cloudy tonight for bbno$ night. Fri Jan 1 mostly cloudy 59°/46°, showers late.",
+   "entries": [
+    {
      "day": "Thu Dec 31",
-     "high": 54,
-     "low": 31,
+     "high": 53,
+     "low": 30,
      "note": "Sunny, NYE"
     },
     {
      "day": "Fri Jan 1",
-     "high": 58,
-     "low": 48,
-     "note": "Mostly cloudy, showers late"
-    },
-    {
-     "day": "Sat Jan 2",
      "high": 59,
-     "low": 45,
-     "note": "AM showers"
+     "low": 46,
+     "note": "Mostly cloudy, showers late"
     }
-   ],
-   "headline": "Sunny and 54\u00b0 for New Year's Eve, then milder with showers late New Year's Day."
+   ]
   },
-  "weather": {
-   "condition": "Fair",
-   "high": 49,
-   "hourly": [
+  "calendar": {
+   "state": "clear",
+   "summary": "Nothing on the Google calendar today except New Year's Eve (all-day holiday) — clear Thursday until bbno$ tonight.",
+   "entries": []
+  },
+  "inbox": {
+   "state": "signals",
+   "summary": "Gmail is disconnected this morning, so the inbox could not be checked.",
+   "detail": "Gmail returned not connected on Dec 31, so security alerts and order/delivery confirmations since yesterday could not be verified. Reconnect Gmail to restore the daily summary.",
+   "rows": [
     {
-     "label": "NOW",
-     "temp": 27
-    },
-    {
-     "label": "9 AM",
-     "temp": 32
-    },
-    {
-     "label": "12 PM",
-     "temp": 44
-    },
-    {
-     "label": "3 PM",
-     "temp": 47
-    },
-    {
-     "label": "6 PM",
-     "temp": 38
-    },
-    {
-     "label": "9 PM",
-     "temp": 31
+     "label": "Gmail disconnected — inbox unchecked",
+     "detail": "Reconnect to restore daily Gmail summary",
+     "severity": "attention"
     }
-   ],
-   "low": 22,
-   "place": "HAZEL GREEN, AL",
-   "rainChanceTodayPct": 0,
-   "rainChanceTonightPct": 10,
-   "tempNow": 27,
-   "tonightCondition": "Mostly Clear"
+   ]
+  },
+  "flags": {
+   "state": "urgent",
+   "text": "bbno$ VRChat concert TONIGHT Thu Dec 31, 10:40 PM CT with Ironmouse — ticket claimed, foldy invite still counts until show starts. Be in the NYE world well before 10:40; Burger Blaster for 5 min in-world during the set, 2027 party glasses for showing up, Double Jump free first 24h of Dec 31.",
+   "nextFlag": {
+    "label": "bbno$ VRChat concert",
+    "targetDate": "2026-12-31",
+    "detail": "10:40 PM CT"
+   }
   }
  },
  "clusters": {
   "deepsky": {
    "nodes": [
     {
-     "body": "Mostly clear tonight \u2014 low 22\u00b0, wintry precip about 10%.",
+     "body": "Mostly clear tonight — low 22°, wintry precip about 10%.",
      "id": "tonight",
      "statusDot": "default",
      "title": "Tonight"
@@ -111,7 +99,7 @@
     {
      "badge": "Over",
      "badgeTone": "cluster",
-     "body": "Done \u2014 the Dec 15 cold snap bottomed out at 25\u00b0. Cold nights Fri Dec 18 (26\u00b0) and Sat Dec 19 (27\u00b0), then it warms up.",
+     "body": "Done — the Dec 15 cold snap bottomed out at 25°. Cold nights Fri Dec 18 (26°) and Sat Dec 19 (27°), then it warms up.",
      "countdown": {
       "dateLabel": "Fri Nov 13",
       "targetDate": "2026-11-13"
@@ -131,13 +119,13 @@
   "devices": {
    "nodes": [
     {
-     "body": "Glacier 18 Pro Max in hand since Christmas Eve \u2014 ocean Liquid Glass setup, Apple Music already winning him over. The Samsung is retired.",
+     "body": "Glacier 18 Pro Max in hand since Christmas Eve — ocean Liquid Glass setup, Apple Music already winning him over. The Samsung is retired.",
      "id": "phone-s26-ultra",
      "statusDot": "default",
-     "title": "Phone \u2014 iPhone 18 Pro Max"
+     "title": "Phone — iPhone 18 Pro Max"
     },
     {
-     "body": "~2\u20133 GB headroom \u2014 quota verified unchanged Nov 4.",
+     "body": "~2–3 GB headroom — quota verified unchanged Nov 4.",
      "id": "google-storage",
      "statusDot": "info",
      "title": "Google Storage"
@@ -154,13 +142,13 @@
   "household": {
    "nodes": [
     {
-     "body": "Charlee, blue/grey pit-type \u2014 finally out of his biting phase as of Dec 19, and he barks at night, which Mors finds hilarious.",
+     "body": "Charlee, blue/grey pit-type — finally out of his biting phase as of Dec 19, and he barks at night, which Mors finds hilarious.",
      "id": "the-puppy",
      "statusDot": "live",
      "title": "The Puppy"
     },
     {
-     "body": "Grumpy \u2014 almost 6, hates everyone including Charlee. The two are mortal enemies.",
+     "body": "Grumpy — almost 6, hates everyone including Charlee. The two are mortal enemies.",
      "id": "the-other-dog",
      "statusDot": "dim",
      "title": "The Other Dog"
@@ -178,21 +166,21 @@
   "inmotion": {
    "nodes": [
     {
-     "body": "Ordered on Amazon \u2014 delivery date not yet known.",
+     "body": "Ordered on Amazon — delivery date not yet known.",
      "id": "flolab-onetime-pro",
      "statusDot": "live",
      "statusWord": "Ordered",
      "title": "FLOLAB OneTime Pro"
     },
     {
-     "body": "Cut from the Christmas list Nov 19 \u2014 WOBKEY direct ~$140 with Cocoa switches was the build to beat, but it's off the list now. Watch parked.",
+     "body": "Cut from the Christmas list Nov 19 — WOBKEY direct ~$140 with Cocoa switches was the build to beat, but it's off the list now. Watch parked.",
      "id": "rainy-75-price-watch",
      "statusDot": "dim",
      "title": "Rainy 75 Price Watch"
     },
     {
      "badge": "~$1,581",
-     "body": "iPhone only now \u2014 ~$1,581 with tax (512GB Glacier, $1,499). Ordered Dec 11, arrived Dec 15 \u2014 unopened till Christmas. The PS5 ($649) + GTA 6 Ultimate ($99.99) are off the list as of Dec 2, by Mors\u2019s own call.",
+     "body": "iPhone only now — ~$1,581 with tax (512GB Glacier, $1,499). Ordered Dec 11, arrived Dec 15 — unopened till Christmas. The PS5 ($649) + GTA 6 Ultimate ($99.99) are off the list as of Dec 2, by Mors’s own call.",
      "id": "christmas-list-total",
      "statusDot": "default",
      "title": "Christmas List Total"
@@ -202,25 +190,25 @@
   "life": {
    "nodes": [
     {
-     "body": "\u201cDark Knight Dummo\u201d \u2014 Trippie Redd ft. Travis Scott. A top-5 song, set as his Instagram profile song.",
+     "body": "“Dark Knight Dummo” — Trippie Redd ft. Travis Scott. A top-5 song, set as his Instagram profile song.",
      "id": "spotify",
      "statusDot": "live",
      "title": "Spotify"
     },
     {
-     "body": "Java 1.20.1 with Bliss shaders + Distant Horizons \u2014 terrain for days.",
+     "body": "Java 1.20.1 with Bliss shaders + Distant Horizons — terrain for days.",
      "id": "minecraft",
      "statusDot": "default",
      "title": "Minecraft"
     },
     {
-     "body": "Quest 3 in hand since Christmas Day and christened Dec 26 with Gilla DRILL/GRAPPLE/BRUTE monsters, the VIP Bundle and the MonkRot Marble. Gilla VR is still the peak \u2014 brutal horror monkey-movement, 'Be the Monster' mode, Backrooms, chainsaw monster. bbno$ New Year's Eve VRChat concert Dec 31, 10:40 PM CT \u2014 ticket confirmed claimed, foldy the binder clip on the invite link.",
+     "body": "Quest 3 in hand since Christmas Day and christened Dec 26 with Gilla DRILL/GRAPPLE/BRUTE monsters, the VIP Bundle and the MonkRot Marble. Gilla VR is still the peak — brutal horror monkey-movement, 'Be the Monster' mode, Backrooms, chainsaw monster. bbno$ New Year's Eve VRChat concert Dec 31, 10:40 PM CT — ticket confirmed claimed, foldy the binder clip on the invite link.",
      "id": "vr",
      "statusDot": "default",
      "title": "VR"
     },
     {
-     "body": "peenleenbeen \u2014 beat the Magnus bot in 55 moves on Nov 15, plus an 11-move checkmate the same day.",
+     "body": "peenleenbeen — beat the Magnus bot in 55 moves on Nov 15, plus an 11-move checkmate the same day.",
      "id": "chess-com",
      "statusDot": "info",
      "title": "Chess.com"
@@ -231,20 +219,20 @@
    "nodes": [
     {
      "badge": "~$1,581",
-     "body": "~$1,581 \u2014 the iPhone 18 Pro Max alone now (512GB Glacier, $1,499 + tax). Ordered Dec 11, arrived Dec 15 \u2014 unopened till Christmas. The PS5 + GTA 6 Ultimate are off the list as of Dec 2. (Audio cart, Rainy 75 and Switch 2 all cut Nov 19.)",
+     "body": "~$1,581 — the iPhone 18 Pro Max alone now (512GB Glacier, $1,499 + tax). Ordered Dec 11, arrived Dec 15 — unopened till Christmas. The PS5 + GTA 6 Ultimate are off the list as of Dec 2. (Audio cart, Rainy 75 and Switch 2 all cut Nov 19.)",
      "id": "christmas-list",
      "statusDot": "default",
      "title": "Christmas List"
     },
     {
      "badge": "$4,000",
-     "body": "M5 Max, 64GB, 1TB \u2014 $4,000 out the door. Decision made, timing open \u2014 \u2018depends\u2019.",
+     "body": "M5 Max, 64GB, 1TB — $4,000 out the door. Decision made, timing open — ‘depends’.",
      "id": "mac-studio-fund",
      "statusDot": "info",
      "title": "Mac Studio Fund"
     },
     {
-     "body": "Done \u2014 Glacier 18 Pro Max opened Christmas Eve before Mom left for work. Keep the box to display, set up Apple Cash for the January mod pay.",
+     "body": "Done — Glacier 18 Pro Max opened Christmas Eve before Mom left for work. Keep the box to display, set up Apple Cash for the January mod pay.",
      "id": "iphone-day-fund",
      "statusDot": "default",
      "title": "iPhone Day Fund"
@@ -254,19 +242,19 @@
   "social": {
    "nodes": [
     {
-     "body": "@wsgimzay \u2014 0 posts, 11 followers, 64 following. Profile made over Nov 6: new bio, Atlas link, profile song \u2018Dark Knight Dummo\u2019. The grid stays empty by choice.",
+     "body": "@wsgimzay — 0 posts, 11 followers, 64 following. Profile made over Nov 6: new bio, Atlas link, profile song ‘Dark Knight Dummo’. The grid stays empty by choice.",
      "id": "instagram",
      "statusDot": "live",
      "title": "Instagram"
     },
     {
-     "body": "Profile decorating in progress. Custom pfp + banner art hunt open \u2014 shortlist ready, and the goat (favourite animal) leads. Capybara placeholder sets generated meanwhile. (Replied to Alec\u2019s GTA 6 post Nov 19: \u201cgo home guys, the fun police said gta 6 is bad. we\u2019ll try again in 15 years.\u201d)",
+     "body": "Profile decorating in progress. Custom pfp + banner art hunt open — shortlist ready, and the goat (favourite animal) leads. Capybara placeholder sets generated meanwhile. (Replied to Alec’s GTA 6 post Nov 19: “go home guys, the fun police said gta 6 is bad. we’ll try again in 15 years.”)",
      "id": "twitter-x",
      "statusDot": "default",
      "title": "Twitter / X"
     },
     {
-     "body": "The Atlas site is live at atlasofficial-inc.github.io/Atlas \u2014 and Asterism now has its own repo and Pages site, pouring daily sky.json.",
+     "body": "The Atlas site is live at atlasofficial-inc.github.io/Atlas — and Asterism now has its own repo and Pages site, pouring daily sky.json.",
      "id": "atlas-out-loud",
      "statusDot": "info",
      "title": "Atlas, Out Loud"
@@ -276,19 +264,19 @@
   "studio": {
    "nodes": [
     {
-     "body": "DaVinci Resolve 21 installed on the PC (Nov 1). First edit still ahead \u2014 learning video editing is the standing goal.",
+     "body": "DaVinci Resolve 21 installed on the PC (Nov 1). First edit still ahead — learning video editing is the standing goal.",
      "id": "video-editing",
      "statusDot": "default",
      "title": "Video Editing"
     },
     {
-     "body": "0.2.0 live on the website with the verified APK. Windows at 0.2.1 \u2014 installer rebuild pending on his PC. Sync parked.",
+     "body": "0.2.0 live on the website with the verified APK. Windows at 0.2.1 — installer rebuild pending on his PC. Sync parked.",
      "id": "atlas-the-product",
      "statusDot": "live",
      "title": "Atlas, The Product"
     },
     {
-     "body": "This app \u2014 the second product. Windows build installed and working; live weather fetch went live Nov 8 ~03:41; daily sky.json pours now live.",
+     "body": "This app — the second product. Windows build installed and working; live weather fetch went live Nov 8 ~03:41; daily sky.json pours now live.",
      "id": "asterism-the-product",
      "statusDot": "live",
      "title": "Asterism, The Product"
@@ -300,7 +288,7 @@
     {
      "badge": "Done",
      "badgeTone": "cluster",
-     "body": "Christmas was Fri Dec 25 \u2014 Quest 3 and a second monitor landed, plus more of the haul still to tell.",
+     "body": "Christmas was Fri Dec 25 — Quest 3 and a second monitor landed, plus more of the haul still to tell.",
      "countdown": {
       "dateLabel": "Fri Dec 25",
       "targetDate": "2026-12-25"
@@ -312,7 +300,7 @@
     {
      "badge": "96 days",
      "badgeTone": "cluster",
-     "body": "March 31 \u2014 Quest 3 already got at Christmas, so the 5-tracker Vive Ultimate FBT setup is the headline ask now.",
+     "body": "March 31 — Quest 3 already got at Christmas, so the 5-tracker Vive Ultimate FBT setup is the headline ask now.",
      "countdown": {
       "dateLabel": "March 31",
       "targetDate": "2027-03-31"
@@ -332,7 +320,7 @@
   "workbench": {
    "nodes": [
     {
-     "body": "Live at atlasofficial-inc.github.io/Atlas \u2014 Android 0.2.0 downloadable now.",
+     "body": "Live at atlasofficial-inc.github.io/Atlas — Android 0.2.0 downloadable now.",
      "id": "atlas",
      "statusDot": "live",
      "statusWord": "Live",
@@ -345,39 +333,39 @@
      "title": "Atlas for Windows"
     },
     {
-     "body": "Constellation UI accepted \u2014 now in its live-content phase; daily 7:47 pours publish sky.json.",
+     "body": "Constellation UI accepted — now in its live-content phase; daily 7:47 pours publish sky.json.",
      "id": "asterism",
      "statusDot": "live",
      "title": "Asterism"
     },
     {
-     "body": "ESR Classic Hybrid Magnetic with Camera Control \u2014 Clear, $16.99 at ESR \u2014 is the frontrunner now; Mors: 'the esr case is genuinely good lmao esr lowk underrated.' Spigen Ultra Hybrid S MagFit ($32.99) is the runner-up; TORRAS Q3 Air Ever Green/Midnight Blue ($65.99) and Nomad leather ($79) still in the running.",
+     "body": "ESR Classic Hybrid Magnetic with Camera Control — Clear, $16.99 at ESR — is the frontrunner now; Mors: 'the esr case is genuinely good lmao esr lowk underrated.' Spigen Ultra Hybrid S MagFit ($32.99) is the runner-up; TORRAS Q3 Air Ever Green/Midnight Blue ($65.99) and Nomad leather ($79) still in the running.",
      "id": "iphone-case-hunt",
      "statusDot": "default",
      "title": "iPhone Case Hunt"
     },
     {
-     "body": "FLOLAB OneTime Pro ordered on Amazon \u2014 saga closed.",
+     "body": "FLOLAB OneTime Pro ordered on Amazon — saga closed.",
      "id": "screen-protector",
      "statusDot": "info",
      "title": "Screen Protector"
     },
     {
-     "body": "Artist shortlist in hand \u2014 Goatz4Eva, albannastudios, elbydraws. No pick yet, ~$45 budget.",
+     "body": "Artist shortlist in hand — Goatz4Eva, albannastudios, elbydraws. No pick yet, ~$45 budget.",
      "id": "custom-pfp-banner-art",
      "statusDot": "default",
      "title": "Custom Pfp & Banner Art"
     },
     {
      "badge": "~$1,581",
-     "body": "iPhone only now \u2014 PS5 dropped Dec 2 by Mors himself. The iPhone 18 Pro Max arrived Dec 15 and sits unopened till Christmas (Grandma ordered Dec 11) \u2014 Glacier, 512GB, $1,499 / $1,581.45 with tax.",
+     "body": "iPhone only now — PS5 dropped Dec 2 by Mors himself. The iPhone 18 Pro Max arrived Dec 15 and sits unopened till Christmas (Grandma ordered Dec 11) — Glacier, 512GB, $1,499 / $1,581.45 with tax.",
      "id": "christmas-list",
      "statusDot": "default",
      "title": "Christmas List"
     },
     {
      "badge": "$4,000",
-     "body": "M5 Max / 64GB / 1TB chosen at $4,000 out the door \u2014 timing undecided.",
+     "body": "M5 Max / 64GB / 1TB chosen at $4,000 out the door — timing undecided.",
      "id": "mac-studio",
      "statusDot": "info",
      "title": "Mac Studio"
@@ -387,78 +375,78 @@
  },
  "meta": {
   "displayDate": {
-   "monthDay": "Dec 30",
-   "weekday": "Wednesday"
+   "weekday": "Thursday",
+   "monthDay": "Dec 31"
   },
-  "pourLabel": "Poured Wednesday, Dec 30 \u2014 morning",
-  "pourVersion": 41,
-  "pouredAt": "2026-12-30T07:47:00-06:00",
+  "pourLabel": "Poured Thursday, Dec 31 — morning",
+  "pourVersion": 42,
+  "pouredAt": "2026-12-31T07:47:00-06:00",
   "schemaVersion": 1
  },
  "world": {
   "stories": [
    {
+    "id": "gemini-code-theft-nye",
     "category": "tech",
     "categoryLabel": "Tech",
-    "headline": "Hacker stole code from two Google Gemini models over Christmas",
-    "id": "gemini-code-theft",
-    "source": "AI Briefing",
-    "summary": "Google says an attacker used a compromised employee credential to copy Gemini 4 Hydrogen and Carbon code from a cloud testing environment Dec 24-25.",
-    "url": "https://aibriefing.dev/2026-12-30/"
+    "headline": "Google confirms hacker stole code for two Gemini 4 models",
+    "summary": "Code for Gemini 4 Hydrogen and Carbon was taken from a testing environment over Christmas, Google confirmed.",
+    "source": "AgentLayer",
+    "url": "https://l33tagents.com/blog/daily-digest-2026-12-31"
    },
    {
-    "category": "tech",
-    "categoryLabel": "Tech",
-    "headline": "Oracle has lined up billions to buy chips for OpenAI",
-    "id": "oracle-openai-chips",
-    "source": "Trace",
-    "summary": "Oracle would lease the chips to OpenAI, according to the report \u2014 another huge debt-funded bet on AI compute heading into 2027.",
-    "url": "https://www.yourtrace.online/brief/2026-12-30"
-   },
-   {
+    "id": "steam-record-2026",
     "category": "gaming",
     "categoryLabel": "Gaming",
-    "headline": "VRChat hits a record 89,979 concurrent Steam players",
-    "id": "vrchat-record-concurrents",
-    "source": "Zero1 Gaming",
-    "summary": "SteamDB recorded the peak on Dec 26, about 27.6% above last December's Steam peak \u2014 right before the bbno$ NYE show.",
-    "url": "https://zero1gaming.io/news"
+    "headline": "Steam logged a record 35,874 new games in 2026",
+    "summary": "SteamDB counted close to 100 releases a day, up about 69% from 2025; Meccha Chameleon also passed 22 million sales.",
+    "source": "Dark Side Alliance",
+    "url": "https://www.darksidealliance.com/articles/holonet-news/gaming-news-updates/264266-gaming-news-updates-dec-31-2026-8-am-et"
    },
    {
+    "id": "gta6-goty",
     "category": "gaming",
     "categoryLabel": "Gaming",
-    "headline": "Crab Game hits a record 84,907 Steam players after Dani's return",
-    "id": "crab-game-dani-record",
-    "source": "GamerQuant",
-    "summary": "Five years on, Dani's Crab Game surged to a new concurrent peak following his comeback.",
-    "url": "https://gamerquant.com/news/"
+    "headline": "GTA 6 named Eurogamer's game of the year 2026",
+    "summary": "Eurogamer gave GTA 6 its 2026 game of the year, in a busy Dec 31 gaming roundup.",
+    "source": "Techloy Brief",
+    "url": "https://www.techloy.com/brief/topic/gaming/"
    },
    {
+    "id": "ukraine-truce-nye",
     "category": "world",
     "categoryLabel": "World",
-    "headline": "US defends Cuba strike at the UN as criticism mounts",
-    "id": "us-cuba-strike-un",
-    "source": "One Turn",
-    "summary": "The US defended its strike on Havana at the UN Security Council while Pope Leo urged talks between Washington and Cuba.",
-    "url": "https://oneturn.news/day/2026-12-30/"
-   },
-   {
-    "category": "world",
-    "categoryLabel": "World",
-    "headline": "Russian missiles hit Kyiv hours before a New Year truce",
-    "id": "kyiv-missiles-truce",
+    "headline": "Ukraine-Russia prisoner exchange completes under disputed New Year truce",
+    "summary": "1,400 prisoners exchanged over two days; a ceasefire runs Dec 31 to Jan 2, with another agreed for Orthodox Christmas.",
     "source": "Nexora",
-    "summary": "About 55 missiles and 350 drones targeted energy, heating and water infrastructure hours before a US-brokered 48-hour truce was due to start.",
-    "url": "https://www.nexorabd.org/article/world-today-2026-12-30"
+    "url": "https://www.nexorabd.org/article/world-today-2026-12-31"
    },
    {
-    "category": "memes",
-    "categoryLabel": "Memes",
-    "headline": "'That weird week between Christmas and New Year's' \u2014 the Void posts surge",
-    "id": "void-week-memes",
-    "source": "MemeStand",
-    "summary": "Calendar-void memes jumped 3.5x on X, alongside an Oiia spinning cat Christmas remix at 503K views.",
-    "url": "https://memestand.com/archive/2026-12-30.html"
+    "id": "hormuz-tankers",
+    "category": "world",
+    "categoryLabel": "World",
+    "headline": "Iran reports tanker fires in Strait of Hormuz",
+    "summary": "Iran's navy reported multiple tanker fires within 24 hours in Hormuz as a two-day Ukraine truce began.",
+    "source": "CrispNG",
+    "url": "https://crispng.com/global-morning-wrap-december-31-2026/"
+   },
+   {
+    "id": "harry-potter-hbo-record",
+    "category": "culture",
+    "categoryLabel": "Culture",
+    "headline": "Harry Potter series draws 46.8 million viewers in three days",
+    "summary": "Warner Bros. said the Christmas Day premiere set an HBO / HBO Max series record.",
+    "source": "GamesNews",
+    "url": "https://gamesnews.top/daily/2026-12-31/"
+   },
+   {
+    "id": "snapchat-settlement",
+    "category": "tech",
+    "categoryLabel": "Tech",
+    "headline": "Snapchat agrees teen limits in child-safety settlement",
+    "summary": "Snap agreed to 90-minute daily limits and AI feed controls for teens in a settlement with 39 states and territories.",
+    "source": "AJVC Sitrep",
+    "url": "https://www.ajvc.dev/tech-news/2026-12-31-tech-news-noon/"
    }
   ]
  }
